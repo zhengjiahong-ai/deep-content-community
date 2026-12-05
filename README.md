@@ -1,92 +1,64 @@
 # 深度内容思考与共鸣社区
 
 > 项目仓库：zhengjiahong-ai/deep-content-community  
-> 项目类型：课程需求分析与竞品生态/商业模式研究  
 > 项目负责人：M1  
-> 官方截止：2026-11-30 20:00（北京时间）
+> 当前任务：产品设计与商业模式大作业  
+> 官方提交期限：2026-12-28 20:00（北京时间）  
+> 内部推进：按交付物和阶段验收推进，不设成员内部硬截止。
 
 ## 1. 项目简介
 
-本项目课程选题为**深度内容思考与共鸣社区**，但选题名称不预设最终产品必须采用社区形态。当前价值验证优先级为P0个人观点沉淀、P1轻量主题讨论（可选增量假设）、P2完整社区生态暂缓。
+本项目围绕播客、书籍和长文章等深度内容，设计一个由**个人观点库**与**内容锚定讨论空间**组成的产品：
 
-核心命题（待验证）：
+- 个人观点库：保存内容片段、出处锚点和个人理解，支持检索、回顾、导出和返回原内容；
+- 内容锚定讨论空间：围绕具体播客、文章和书籍片段交流，并允许用户将有价值的讨论保存回个人观点库。
 
-> 帮助用户把深度内容中的有价值片段、出处和个人理解带入可持续交流的主题空间，并支持个人沉淀与回顾；先验证个人观点沉淀，再验证轻量讨论的增量价值。
+用户可以只使用个人观点库，自主决定是否公开或参与讨论。产品不自建音频播放器和音频托管分发，不以泛娱乐信息流和粉丝关系为核心。
 
-## 2. 已确认的课程研究决策
+本阶段承接上一阶段竞品与商业模式评估报告，按教师要求完成六种设计方法。
 
-- 选题：深度内容思考与共鸣社区；
-- 课程焦点竞品：小宇宙；
-- 小宇宙研究范围：播客内容、互动与社区；
-- 竞品研究方式：从单一产品扩展为竞品生态图谱；
-- SWOT 深入方向：价值主张；
-- 蓝海战略方向：价值主张；
-- 新价值阶段方向：个人观点沉淀优先；社区/讨论空间保留为产品基础形态；轻量主题讨论的增量价值待验证；完整社区生态留待后续行为验证。
-
-## 3. 竞品生态
-
-研究十个代表产品：
-- 内容平台：小宇宙、喜马拉雅、微信读书；
-- 内容捕捉：Snipd、Readwise Reader、Cubox；
-- 个人知识：flomo、Obsidian；
-- 内容社区：豆瓣、即刻。
-
-小宇宙完成课程要求的完整 BMC；其他产品用于同维度比较、商业模式快照和价值主张研究，不把所有产品都直接认定为竞品。
-
-## 4. 第一阶段：用户需求探索
-
-已归档：
-- 8 份真实同学访谈；
-- 16 份 AI 模拟访谈；
-- 第一轮需求探索总结。
-
-真实访谈与 AI 模拟必须分开使用。AI 模拟只能辅助探索，不能作为真实市场需求证据。
-
-详见：
-- research/phase1/PHASE1_FINDINGS_2026-11-08.md
-- research/user-interviews/README.md
-- research/ai-simulations/README.md
-
-## 5. 第二阶段：课程作业
+## 2. 当前阶段任务
 
 六项交付：
-1. 选题与价值创造；
-2. 竞品选择与竞品生态比较；
-3. 小宇宙完整商业模式画布；
-4. 四部分总体评估与价值主张 SWOT；
-5. 外部环境 18 个子方向；
-6. 价值主张方向 ERRC 与新商业模式画布。
+1. 客户洞察：两个典型客户群体及两张移情图；
+2. 构思：驱动因素、How Might We 问题、候选创意和最终创意；
+3. 视觉化思考：B站视频和视频中的商业模式画布；
+4. 模型构建：市场潜力、九模块画布说明及模块联系；
+5. 讲故事：团队/公司视角和客户视角故事；
+6. 场景：认知、评估、购买、使用、售后、评价及复购的客户旅程。
 
-最终提交一个整合 PDF，原则上不超过 10,000 字，由 M1 在 Moodle 对应作业发布处提交。
+## 3. 核心协作文档
 
-## 6. 关键研究文档
+- [四阶段交付计划](docs/DELIVERY_PLAN.md)
+- [四人分工与任务书](docs/TEAM_ROLES.md) / [详细任务书](docs/TASK_ASSIGNMENTS.md)
+- [固定提交路径与协作规则](docs/SUBMISSION_RULES.md)
+- [课程交付清单](docs/COURSE_DELIVERABLES.md)
+- [最终报告结构](docs/REPORT_OUTLINE.md)
+- [当前项目 Brief](docs/PROJECT_BRIEF.md)
+- [证据与引用规范](docs/EVIDENCE_GUIDELINES.md)
+- [项目决策记录](docs/DECISION_LOG.md)
 
-- docs/PROJECT_BRIEF.md：项目研究边界与论证主线
-- docs/TASK_ASSIGNMENTS.md：四人正式任务书
-- docs/COMPETITOR_LANDSCAPE.md：竞品生态研究框架
-- docs/COMPETITOR_RESEARCH_MATRIX.md：十产品比较矩阵与产品研究卡
-- docs/REPORT_OUTLINE.md：最终报告结构
-- docs/COURSE_DELIVERABLES.md：课程要求与验收清单
-- docs/TEAM_ROLES.md：团队分工
-- docs/EVIDENCE_GUIDELINES.md：研究证据与引用规范
-- docs/EVIDENCE_REGISTRY.md：全组证据登记表（正文脚注的上游，按成员号段登记）
-- docs/DECISION_LOG.md：项目决策记录
-- docs/REVIEW_STATUS.md：第二阶段交付与审阅状态
-- docs/EXTERNAL_ENVIRONMENT.md：课程课件核对的外部环境18个子方向
-- research/m1/：M1用户研究整合、阶段研究收束、宏观经济环境、ERRC与新BMC草案
-- research/bmc/xiaoyuzhou-bmc-m1.md：小宇宙价值主张与M1负责的SWOT画布标注
-- research/bmc/xiaoyuzhou-bmc-financial-assessment.md：小宇宙收入来源与成本结构评估
-- research/bmc/xiaoyuzhou-bmc-complete.md：小宇宙九模块BMC整合稿
-- research/bmc/overall-assessment.md：小宇宙四部分总体评估
-- research/m1/M1_KEY_TRENDS_2026-11-12.md：M1宏观与关键趋势补充分析
-- research/trends/key-trends-m4.md：M4正式关键趋势四项分析
-- research/audits/M4_PHASE2_AUDIT_2026-11-12.md：M4阶段交付审计
-- research/competitors/：七份产品研究卡（5 份深度研究 + 2 份补充扫描）与跨产品比较（M3：Snipd、Readwise Reader、Cubox；M4：flomo、豆瓣、Obsidian、即刻）
-- research/bmc/：小宇宙 BMC 模块与基础设施评估
-- research/errc/：给 M1 的蓝海战略模块输入
+## 4. 成员提交入口
 
-## 7. 协作原则
+- [M1：产品构思、商业模式与总整合](deliverables/M1/README.md)
+- [M2：客户洞察与客户侧复核](deliverables/M2/README.md)
+- [M3：视觉化思考与多媒体表达](deliverables/M3/README.md)
+- [M4：市场潜力、客户故事与场景设计](deliverables/M4/README.md)
+- [全部交付物目录说明](deliverables/README.md)
 
-不设置人为内部硬截止日期，按研究依赖关系推进。唯一硬期限为 2026-11-30 20:00（北京时间）。
+所有成员通过独立分支和 Pull Request 提交，不直接推送 main。M1 审阅通过后合并，并更新阶段验收状态。
 
-重要结论必须有可靠来源；区分事实、推断和假设；不编造财务数据；保留反向证据；最终报告使用团队自己的语言。
+## 5. 上一阶段研究资产
+
+上一阶段已完成：
+- 8 份真实用户访谈；
+- 16 份 AI 模拟反例探索（不得作为真实用户证据）；
+- 十款代表产品的竞品研究；
+- 小宇宙完整商业模式画布和总体评估；
+- 外部环境分析、价值主张 SWOT、ERRC 与新商业模式画布。
+
+相关材料保留在 research/、docs/ 和 reports/。本阶段优先复用已有研究，不重复开展没有明确研究问题的竞品扫描。
+
+## 6. 项目边界
+
+事实、推断和假设必须区分；不编造用户数量、市场规模、付费率、收入、成本或合作关系。真实访谈与 AI 模拟材料必须分开使用。新商业模式属于课程设计方案，不代表已上线或已验证。
