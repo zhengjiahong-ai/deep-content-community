@@ -110,12 +110,12 @@
 
 ## 8. 教师要求与组内要求的差异
 
-对照教师原始材料 [1][2][3][4] 与仓库最新文档 [5]（含 M1 阶段一 PR #20 工作稿），共识别出以下 5 项差异，按“教师原始要求优先”原则记录如下：
+对照教师原始材料 [1][2][3][4] 与仓库最新文档 [5]（含 M1 阶段一更新稿 PR #24），共识别出以下 5 项差异，按“教师原始要求优先”原则记录如下：
 
 | 编号 | 差异项 | 教师原始材料要求（FACT） | 组内文档现状（FACT） | 影响与处理建议 | 是否需 M1 裁定 |
 |---|---|---|---|---|---|
 | D01 | 构思问题类型：What if 与 HMW | [1] 第 1 页与 [2] 第 8、10 页要求 What if（从 0 到 1、调整/转向） | 原文档仅显式列出 HMW | **已裁定：两者并用。**M1 构思文档已补充两类 What if，并说明 HMW 是其面向客户任务的进一步聚焦；M3 视频按该结构呈现 | **已解决** |
-| D02 | 视频交付细则遗漏 | [3] 第 9 页明确规定：**两个视频放同一链接**、主视频 ≤ 8 分钟、全员在场讨论花絮 ≤ 5 分钟、逐模块配合绘图、B 站 `#需求与商业模式创新 2026 秋` 标签 | `COURSE_DELIVERABLES.md`、`DELIVERY_PLAN.md`、`TASK_ASSIGNMENTS.md`、`SUBMISSION_RULES.md`、`REPORT_OUTLINE.md` 仅写“B站视频和画布”，遗漏花絮视频、同一链接、时长上限、标签与逐模块绘图要求 | 属组内文档概括遗漏。M3 严格按教师原始要求执行，并建议 M1 同步更新 `COURSE_DELIVERABLES.md` 与 `REPORT_OUTLINE.md` | **是** |
+| D02 | 视频交付细则遗漏 | [3] 第 9 页规定双视频同链接、主视频 ≤8 分钟、全员讨论花絮 ≤5 分钟、逐模块绘图和指定 B 站标签 | 原有组内清单未完整记录 | **已同步：**课程交付清单、项目 Brief、四阶段计划、任务书和报告提纲均已补充；报告需标注投稿链接、附同版画布并简要说明 | **已解决** |
 | D03 | 教材参考页码差异 | [1] 第 1 页写“参考课程 ppt 上的具体要求与教材 **147 页**”；[3] 第 9 页写“本 ppt 4-8 页；教材 **149 页**” | 组内文档未记录该差异 | 当前环境无《商业模式新生代》纸质/电子教材原文，**不得编造页码内容**；两份教师材料已直接给出完整可执行的视频与画布要求，待查阅教材或向教师确认后补充核对 | 否（记录备查） |
 | D04 | 构思驱动因素口径 | [2] 第 8–9 页列出资源、供给、客户、财务、多点五类商业模式创新驱动焦点 | M1 文档中的 D1—D6 是从访谈提炼的客户侧设计驱动因素 | **已裁定：**两套概念分层保留；本产品以客户驱动为主要起点、供给驱动形成价值主张组合，多点驱动描述跨模块联动，资源与财务作为支撑条件和待验证约束 | **已解决** |
 | D05 | 组内新增协作与归档规范 | 教师未规定 Git 分支、SVG 归档、TAM/SAM/SOM 格式或 Phase 3 独立场景视觉交付文件 | [5] 新增：固定路径提交、独立分支 + PR 审阅、SVG 可编辑源文件归档、`bilibili-video-link.md` 记录、FACT/INFERENCE/HYPOTHESIS 标注、无内部硬截止 | 不与教师要求冲突，属团队工程化质量保障；M3 全部遵守 | 否 |
@@ -161,7 +161,7 @@
 | Phase 3 | 客户旅程与交互场景图（含 SVG 源文件） | `deliverables/M3/phase-3-scenario-visuals/scenario-visuals.md` | M4 交付并经 M1 确认的 `customer-story.md`、`customer-journey.md`、`scenario-design.md` | 等待 M4 阶段三交付 |
 | Phase 4 | 视觉与视频最终审查 | `deliverables/M3/phase-4-media-review/media-final-review.md` | M1 整合报告 `reports/FINAL_REPORT_DRAFT.md` 与全部终版视频/图表 | 等待 M1 阶段四整合 |
 
-注：当前（2026-12-05）仓库中 M1 已开启 Phase 1 构思工作稿 PR #20（`work/m1/phase-1-ideation`），M2 与 M4 尚未提交 Phase 1 分支或 PR。遵循仓库规范，不设成员内部硬截止，上游就绪即推进。
+注：截至 2026-12-06，M1 已提交更新后的 Phase 1 构思与课程要求同步 PR #24（`work/m1/phase-1-teacher-alignment`）；M2 与 M4 的 Phase 1 交付仍待提交。遵循仓库规范，不设成员内部硬截止，上游就绪即推进。
 
 ## 11. M1 审阅裁定与剩余事项
 
@@ -194,5 +194,5 @@
   - [4b]《4. 商业模式画布 - 理性端.pptx》，第 1、2、15、19 页；
   - [4c]《7. 商业模式战略 - 蓝海战略（了解多商业模式管理）.pptx》，第 2–4 页；
   - [4d]《8. 互联网+软件设计原理 - 商业模式类型 - 长尾 & 商业模式设计 - 客户洞察.pptx》，第 11–17 页；2026-12-05 核对。
-- [5] 项目仓库 `zhengjiahong-ai/deep-content-community`（`main` 分支 `8379bad`，2026-12-05 读取）：`README.md`、`docs/PROJECT_BRIEF.md`（v3.0）、`docs/DELIVERY_PLAN.md`、`docs/TEAM_ROLES.md`、`docs/TASK_ASSIGNMENTS.md`、`docs/SUBMISSION_RULES.md`、`docs/COURSE_DELIVERABLES.md`、`docs/REPORT_OUTLINE.md`、`docs/EVIDENCE_GUIDELINES.md`、`docs/DECISION_LOG.md`、`deliverables/M3/README.md`；以及 PR #20（`work/m1/phase-1-ideation`，`61c190e`）。
+- [5] 项目仓库 `zhengjiahong-ai/deep-content-community`（`main` 分支 `8379bad`，2026-12-05 读取）：`README.md`、`docs/PROJECT_BRIEF.md`（v3.0）、`docs/DELIVERY_PLAN.md`、`docs/TEAM_ROLES.md`、`docs/TASK_ASSIGNMENTS.md`、`docs/SUBMISSION_RULES.md`、`docs/COURSE_DELIVERABLES.md`、`docs/REPORT_OUTLINE.md`、`docs/EVIDENCE_GUIDELINES.md`、`docs/DECISION_LOG.md`、`deliverables/M3/README.md`；以及 M1 更新稿 PR #24（`work/m1/phase-1-teacher-alignment`）。
 - [6] 本组，《深度内容思考与共鸣社区：竞品选择与商业模式评估报告》（2026-11-21 修订版，文件：`深度内容思考与共鸣社区_竞品选择与商业模式评估报告_字体统一定稿.pdf`），第 1–12 页，2026-12-05 核对。
