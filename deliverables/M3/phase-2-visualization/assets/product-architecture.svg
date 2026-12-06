@@ -21,9 +21,6 @@
     <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
     </marker>
-    <marker id="arrow-stone" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7D766D"/>
-    </marker>
     <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
       <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
     </filter>
@@ -33,25 +30,24 @@
 
   <!-- Header -->
   <text x="64" y="66" class="t-title" font-size="30">产品整体结构：个人收藏室 + 内容社区</text>
-  <text x="64" y="98" class="t-sub" font-size="15">面向深度内容爱好者的个人收藏与内容交流社区 · 两个空间相互独立、又能自主连接（基线：Project Brief v3.1 / DEC-013）</text>
+  <text x="64" y="98" class="t-sub" font-size="15">面向深度内容爱好者的个人收藏与内容交流社区 · 两个空间各自独立可用，也能按需连接</text>
   
-    <rect x="1346" y="44" width="190" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
-    <text x="1441.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">M3 视觉基线 · DEC-013</text>
+    <rect x="1366" y="44" width="170" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="1451.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">双空间产品结构</text>
     
   <line x1="64" y1="120" x2="1536" y2="120" stroke="#E5DFD3" stroke-width="1.2"/>
 
   <!-- Top Layer: External Deep Content Sources -->
   <rect x="64" y="142" width="1472" height="118" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" filter="url(#soft-shadow)"/>
-  <text x="92" y="176" class="t-h3" font-size="16" fill="#3A5673">外部深度内容生态（保留链接、出处与定位信息 · 不自建音频播放器与音频托管分发）</text>
+  <text x="92" y="176" class="t-h3" font-size="16" fill="#3A5673">外部深度内容来源（只留链接、出处与位置，不自建音频播放器与音频托管）</text>
 
-  <!-- 3 source chips -->
   <rect x="92" y="192" width="440" height="50" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
   <g transform="translate(110, 205)">
     <circle cx="12" cy="12" r="10" fill="none" stroke="#3A5673" stroke-width="1.8"/>
     <path d="M9 9 L16 12 L9 15 Z" fill="#3A5673"/>
   </g>
   <text x="146" y="215" class="t-h3" font-size="14">播客节目与单集</text>
-  <text x="146" y="233" class="t-cap" font-size="12">锚点：节目页 / 单集链接 / 时间点或时间区间</text>
+  <text x="146" y="233" class="t-cap" font-size="12">保留：节目页 / 单集链接 / 时间点或时间区间</text>
 
   <rect x="560" y="192" width="440" height="50" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
   <g transform="translate(578, 205)">
@@ -59,7 +55,7 @@
     <line x1="7" y1="3" x2="7" y2="21" stroke="#3A5673" stroke-width="1.5"/>
   </g>
   <text x="614" y="215" class="t-h3" font-size="14">书籍与章节</text>
-  <text x="614" y="233" class="t-cap" font-size="12">锚点：作品条目 / 章节位置 / 页码或原句摘录</text>
+  <text x="614" y="233" class="t-cap" font-size="12">保留：作品条目 / 章节位置 / 页码或原句摘录</text>
 
   <rect x="1028" y="192" width="480" height="50" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
   <g transform="translate(1046, 205)">
@@ -69,14 +65,14 @@
     <line x1="7" y1="16" x2="12" y2="16" stroke="#3A5673" stroke-width="1.5"/>
   </g>
   <text x="1082" y="215" class="t-h3" font-size="14">长文章与专栏</text>
-  <text x="1082" y="233" class="t-cap" font-size="12">锚点：文章链接 / 段落位置 / 原文摘录</text>
+  <text x="1082" y="233" class="t-cap" font-size="12">保留：文章链接 / 段落位置 / 原文摘录</text>
 
-  <!-- Vertical connectors down into both spaces -->
+  <!-- Vertical connectors -->
   <line x1="360" y1="260" x2="360" y2="302" stroke="#2B5B56" stroke-width="2" marker-end="url(#arrow-teal)"/>
-  <text x="372" y="286" class="t-cap" font-size="12" fill="#2B5B56">轻捕捉 / 保存出处与定位</text>
+  <text x="372" y="286" class="t-cap" font-size="12" fill="#2B5B56">顺手收藏片段与出处</text>
 
   <line x1="1240" y1="260" x2="1240" y2="302" stroke="#B85A3A" stroke-width="2" marker-end="url(#arrow-terra)"/>
-  <text x="1048" y="286" class="t-cap" font-size="12" fill="#B85A3A">按作品与具体片段直接进入讨论</text>
+  <text x="1054" y="286" class="t-cap" font-size="12" fill="#B85A3A">按作品或具体片段直接进入讨论</text>
 
   <!-- Left Space: 个人收藏室 -->
   <rect x="64" y="310" width="600" height="476" rx="14" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="2" filter="url(#soft-shadow)"/>
@@ -84,31 +80,30 @@
   <rect x="64" y="368" width="600" height="14" fill="#EEF5F4"/>
   <line x1="64" y1="382" x2="664" y2="382" stroke="#B8D3CF" stroke-width="1"/>
   <text x="94" y="346" class="t-h2" font-size="22" fill="#2B5B56">空间一：个人收藏室</text>
-  <text x="94" y="370" class="t-muted" font-size="13">私人沉淀空间 · 可完全独立使用，不强制公开或参与讨论</text>
+  <text x="94" y="370" class="t-muted" font-size="13">私人空间 · 可单独使用，默认仅自己可见，不强迫公开</text>
   
     <rect x="524" y="330" width="118" height="28" rx="14.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
     <text x="583.0" y="348.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">P0 独立可用</text>
     
 
-  <!-- Left Space Modules -->
-  <rect x="92" y="404" width="544" height="74" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="112" y="431" class="t-h3" font-size="15">1. 跨来源片段收藏与出处定位</text>
-  <text x="112" y="454" class="t-muted" font-size="13">收藏播客、书籍、长文章片段，清晰区分“外部原文 + 出处定位”与“我的理解”</text>
+  <rect x="92" y="404" width="544" height="72" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="431" class="t-h3" font-size="15">1. 跨来源片段收藏与出处记录</text>
+  <text x="112" y="454" class="t-muted" font-size="13">保存播客、书籍、长文章里的片段和位置，把原文和“我的理解”分开记录</text>
 
-  <rect x="92" y="492" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="112" y="519" class="t-h3" font-size="15">2. 轻量独立随记与札记</text>
-  <text x="112" y="542" class="t-muted" font-size="13">支持随时写下生活灵感、疑问与思考，不要求每条记录都绑定外部作品</text>
+  <rect x="92" y="490" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="517" class="t-h3" font-size="15">2. 轻量随记与日常札记</text>
+  <text x="112" y="540" class="t-muted" font-size="13">随时写下想法、疑问或灵感，不要求每条记录都绑定外部作品</text>
 
-  <rect x="92" y="574" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="112" y="601" class="t-h3" font-size="15">3. 收藏社区讨论并保留原入口</text>
-  <text x="112" y="624" class="t-muted" font-size="13">保存单条评论、回复或完整讨论，附原讨论上下文入口，可补充个人想法</text>
+  <rect x="92" y="572" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="599" class="t-h3" font-size="15">3. 收藏社区讨论并保留原入口</text>
+  <text x="112" y="622" class="t-muted" font-size="13">保存单条评论、回复或完整讨论，随时点回原讨论上下文，也可补写想法</text>
 
-  <rect x="92" y="656" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="112" y="683" class="t-h3" font-size="15">4. 检索、回顾、导出与返回原内容</text>
-  <text x="112" y="706" class="t-muted" font-size="13">跨来源搜索旧记录并一键回到原文/原时间点；支持数据导出，尊重既有工具链</text>
+  <rect x="92" y="654" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="681" class="t-h3" font-size="15">4. 找回、回顾、导出与回到原内容</text>
+  <text x="112" y="704" class="t-muted" font-size="13">按作品或关键词搜索旧记录，一键回到原文或原时间点；支持导出带走</text>
 
   <rect x="92" y="736" width="544" height="34" rx="6" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
-  <text x="108" y="758" class="t-cap" font-size="12" fill="#7D766D">边界：非通用笔记或知识管理软件，首版不做复杂编辑器、知识图谱与繁复标签体系</text>
+  <text x="108" y="758" class="t-cap" font-size="12" fill="#7D766D">边界：不做通用笔记或重型知识管理软件（首版不做复杂编辑器与知识图谱）</text>
 
   <!-- Right Space: 内容社区 -->
   <rect x="936" y="310" width="600" height="476" rx="14" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="2" filter="url(#soft-shadow)"/>
@@ -116,63 +111,61 @@
   <rect x="936" y="368" width="600" height="14" fill="#FDF2EE"/>
   <line x1="936" y1="382" x2="1536" y2="382" stroke="#E6C1B3" stroke-width="1"/>
   <text x="966" y="346" class="t-h2" font-size="22" fill="#B85A3A">空间二：内容社区</text>
-  <text x="966" y="370" class="t-muted" font-size="13">公共交流空间 · 可直接进入浏览与讨论，无需先建个人记录</text>
+  <text x="966" y="370" class="t-muted" font-size="13">公共交流空间 · 可直接进入浏览与讨论，不必先建个人记录</text>
   
     <rect x="1396" y="330" width="118" height="28" rx="14.0" fill="#B85A3A" stroke="#B85A3A" stroke-width="1"/>
     <text x="1455.0" y="348.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">P0 直接进入</text>
     
 
-  <!-- Right Space Modules -->
-  <rect x="964" y="404" width="544" height="74" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="984" y="431" class="t-h3" font-size="15">1. 作品级综合讨论区</text>
-  <text x="984" y="454" class="t-muted" font-size="13">以书籍、播客节目/单集、长文章为入口，承载读后感、评价与综合提问</text>
+  <rect x="964" y="404" width="544" height="72" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="984" y="431" class="t-h3" font-size="15">1. 作品级综合讨论（P0）</text>
+  <text x="984" y="454" class="t-muted" font-size="13">围绕一本书、一档播客或一篇长文章，发表评价、读后感与综合提问</text>
 
-  <rect x="964" y="492" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="984" y="519" class="t-h3" font-size="15">2. 片段级讨论（差异化核心）</text>
-  <text x="984" y="542" class="t-muted" font-size="13">围绕具体章节、单集、段落、句子或播客时间点展开对话，清楚彼此在回应哪一段</text>
+  <rect x="964" y="490" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="984" y="517" class="t-h3" font-size="15">2. 片段级讨论（P0 核心）</text>
+  <text x="984" y="540" class="t-muted" font-size="13">围绕具体段落、句子或播客时间点发起提问和回复，看清彼此在回应哪一段</text>
 
-  <rect x="964" y="574" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="984" y="601" class="t-h3" font-size="15">3. 按需创建与上级聚合（P1 深化）</text>
-  <text x="984" y="624" class="t-muted" font-size="13">片段讨论按需发起并在作品/章节页聚合展示，避免讨论碎片化与孤岛效应</text>
+  <rect x="964" y="572" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="984" y="599" class="t-h3" font-size="15">3. 基本社区规范与举报处理（P0 必含）</text>
+  <text x="984" y="622" class="t-muted" font-size="13">首版公开讨论内置社区规范、举报入口与内容处理机制，兼顾版权与讨论秩序</text>
 
-  <rect x="964" y="656" width="544" height="68" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="984" y="683" class="t-h3" font-size="15">4. 基本社区规范与举报处理（P0 必含）</text>
-  <text x="984" y="706" class="t-muted" font-size="13">首版公开讨论内置社区规范、举报入口与内容处理机制，兼顾版权与讨论质量</text>
+  <!-- Explicitly styled as P1 enhancement -->
+  <rect x="964" y="654" width="544" height="68" rx="10" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="984" y="681" class="t-h3" font-size="14.5" fill="#3A5673">4. 多层级浏览、按需创建与上级聚合（P1 体验深化）</text>
+  <text x="984" y="704" class="t-muted" font-size="12.5">后续深化“作品 → 章节/单集/段落 → 片段”层级导航与上级聚合，避免讨论零散</text>
 
   <rect x="964" y="736" width="544" height="34" rx="6" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="980" y="758" class="t-cap" font-size="12" fill="#7D766D">边界：不以粉丝数、关注流、私信和泛娱乐信息流为核心；靠内容上下文连接同好</text>
 
-  <!-- Center Bridge: 双空间自主连接 -->
+  <!-- Center Bridge -->
   <rect x="688" y="410" width="224" height="270" rx="12" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.5"/>
-  <text x="800" y="442" text-anchor="middle" class="t-h3" font-size="15" fill="#3A5673">双空间自主连接</text>
-  <text x="800" y="464" text-anchor="middle" class="t-cap" font-size="12">用户掌握公开与收藏主动权</text>
+  <text x="800" y="442" text-anchor="middle" class="t-h3" font-size="15" fill="#3A5673">两个空间的连接</text>
+  <text x="800" y="464" text-anchor="middle" class="t-cap" font-size="12">公开与否完全由用户决定</text>
 
-  <!-- Share arrow Left -> Right -->
   <line x1="668" y1="518" x2="928" y2="518" stroke="#2B5B56" stroke-width="2.5" marker-end="url(#arrow-teal)"/>
   <rect x="706" y="484" width="188" height="28" rx="6" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="1"/>
-  <text x="800" y="502" text-anchor="middle" class="t-tag" font-size="12" fill="#2B5B56">自主分享到内容社区</text>
+  <text x="800" y="502" text-anchor="middle" class="t-tag" font-size="12" fill="#2B5B56">把收藏分享到内容社区</text>
   <text x="800" y="538" text-anchor="middle" class="t-cap" font-size="11">私人记录默认仅自己可见</text>
 
-  <!-- Collect arrow Right -> Left -->
   <line x1="932" y1="606" x2="672" y2="606" stroke="#B85A3A" stroke-width="2.5" marker-end="url(#arrow-terra)"/>
   <rect x="700" y="572" width="200" height="28" rx="6" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1"/>
   <text x="800" y="590" text-anchor="middle" class="t-tag" font-size="12" fill="#B85A3A">将讨论收藏到个人收藏室</text>
   <text x="800" y="626" text-anchor="middle" class="t-cap" font-size="11">保留原讨论入口与上下文</text>
 
-  <text x="800" y="662" text-anchor="middle" class="t-cap" font-size="11" fill="#3A5673">单向或双向皆可 · 零强制绑定</text>
+  <text x="800" y="662" text-anchor="middle" class="t-cap" font-size="11" fill="#3A5673">单用一侧或两边打通皆可</text>
 
-  <!-- Bottom Layer: P0 / P1 / P2 Roadmap & Scope -->
+  <!-- Bottom Layer: P0 / P1 / P2 -->
   <rect x="64" y="812" width="1472" height="156" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2"/>
   <text x="92" y="846" class="t-h3" font-size="15" fill="#1E2429">产品范围分层（按体验完整度分层，而非“是否建设社区”）</text>
 
   <rect x="92" y="864" width="460" height="84" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
   <text x="110" y="889" class="t-tag" font-size="14" fill="#2B5B56">P0 · 双空间最小完整体验（首版基础）</text>
-  <text x="110" y="912" class="t-muted" font-size="12.5">收藏室（跨源片段/出处/随记/找回）+ 内容社区（直接进入/</text>
-  <text x="110" y="932" class="t-muted" font-size="12.5">作品级与片段级讨论/发布回复/基本治理）+ 自主分享与收藏</text>
+  <text x="110" y="912" class="t-muted" font-size="12.5">个人收藏室（跨源片段/出处/随记/找回）+ 内容社区（直接进入/</text>
+  <text x="110" y="932" class="t-muted" font-size="12.5">作品级与片段级讨论/发布回复/基本治理）+ 分享与收藏讨论</text>
 
   <rect x="572" y="864" width="460" height="84" rx="8" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
   <text x="590" y="889" class="t-tag" font-size="14" fill="#3A5673">P1 · 组织与浏览体验深化</text>
-  <text x="590" y="912" class="t-muted" font-size="12.5">深化“作品 → 章节/单集/段落 → 具体片段”多层级浏览、</text>
+  <text x="590" y="912" class="t-muted" font-size="12.5">完善“作品 → 章节/单集/段落 → 具体片段”多层级浏览、</text>
   <text x="590" y="932" class="t-muted" font-size="12.5">片段讨论按需创建、上级页面聚合与跨作品发现回访</text>
 
   <rect x="1052" y="864" width="456" height="84" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
@@ -180,5 +173,5 @@
   <text x="1070" y="912" class="t-muted" font-size="12.5">大规模公共信息流、复杂个性化推荐、关注与粉丝关系、</text>
   <text x="1070" y="932" class="t-muted" font-size="12.5">私信、创作者生态、自研音频托管及重型 AI 摘要转录</text>
 
-  <text x="64" y="998" class="t-cap" font-size="12">注：本图为课程产品设计方案示意（HYPOTHESIS），新社区迁移意愿、讨论活跃度与付费转化仍待后续验证。</text>
+  <text x="64" y="998" class="t-cap" font-size="12">说明：本图依据 Project Brief v3.1 与 DEC-013 绘制，属课程产品设计方案（待验证假设），不代表已上线产品。</text>
 </svg>

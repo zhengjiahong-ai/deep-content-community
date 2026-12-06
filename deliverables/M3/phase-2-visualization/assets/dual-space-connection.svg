@@ -21,9 +21,6 @@
     <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
     </marker>
-    <marker id="arrow-stone" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7D766D"/>
-    </marker>
     <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
       <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
     </filter>
@@ -32,128 +29,125 @@
   <rect width="1600" height="960" fill="#FAF8F4"/>
 
   <!-- Header -->
-  <text x="64" y="66" class="t-title" font-size="30">个人收藏室与内容社区的连接关系：三种自主使用路径</text>
-  <text x="64" y="98" class="t-sub" font-size="15">两个空间均可独立形成价值闭环，也在需要时通过“分享”与“收藏讨论”自然打通（基线：Project Brief v3.1 / DEC-013）</text>
+  <text x="64" y="66" class="t-title" font-size="30">个人收藏室与内容社区的连接：三种自然的使用方式</text>
+  <text x="64" y="98" class="t-sub" font-size="15">两个空间可以分开用，也可以按需要通过“分享”和“收藏讨论”连起来，互不强迫</text>
   
-    <rect x="1354" y="44" width="182" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
-    <text x="1445.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">三种路径 · 零强制</text>
+    <rect x="1372" y="44" width="164" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="1454.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">三种使用方式</text>
     
   <line x1="64" y1="120" x2="1536" y2="120" stroke="#E5DFD3" stroke-width="1.2"/>
 
-  <!-- Path 1: 独立使用个人收藏室 -->
+  <!-- Path A -->
   <rect x="64" y="146" width="1472" height="190" rx="14" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="1.5" filter="url(#soft-shadow)"/>
   
     <rect x="90" y="166" width="250" height="30" rx="15.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="215.0" y="185.55" text-anchor="middle" class="t-tag" font-size="13" fill="#2B5B56">路径 A · 仅使用个人收藏室（全程私密）</text>
+    <text x="215.0" y="185.55" text-anchor="middle" class="t-tag" font-size="13" fill="#2B5B56">方式一 · 只用个人收藏室（全程私密）</text>
     
-  <text x="358" y="186" class="t-muted" font-size="13">适合只想安静留存片段、记录思考、不打算公开社交的用户（回应 U05/U06 隐私与低门槛顾虑）</text>
+  <text x="358" y="186" class="t-muted" font-size="13">适合只想安静留存片段和想法、暂时不打算公开参与讨论的用户</text>
 
-  <!-- Step boxes Path A -->
   <rect x="90" y="216" width="286" height="96" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="110" y="244" class="t-h3" font-size="14.5">1. 阅读 / 收听或日常触发</text>
-  <text x="110" y="268" class="t-muted" font-size="12.5">听播客、读电子书/纸书、看长文</text>
-  <text x="110" y="288" class="t-muted" font-size="12.5">或日常闪现独立想法与疑问</text>
+  <text x="110" y="244" class="t-h3" font-size="14.5">1. 阅读、收听或日常想到</text>
+  <text x="110" y="268" class="t-muted" font-size="12.5">听播客、读电子书/纸书、看长文章，</text>
+  <text x="110" y="288" class="t-muted" font-size="12.5">或者日常冒出独立想法与疑问</text>
 
   <line x1="376" y1="264" x2="424" y2="264" stroke="#2B5B56" stroke-width="2" marker-end="url(#arrow-teal)"/>
 
   <rect x="432" y="216" width="320" height="96" rx="10" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-  <text x="452" y="244" class="t-h3" font-size="14.5" fill="#2B5B56">2. 轻量存入个人收藏室</text>
-  <text x="452" y="268" class="t-muted" font-size="12.5">保留原文片段与出处（时间点/页码/链接）</text>
-  <text x="452" y="288" class="t-muted" font-size="12.5">分开写下个人理解，或直接写独立随记</text>
+  <text x="452" y="244" class="t-h3" font-size="14.5" fill="#2B5B56">2. 顺手存进个人收藏室</text>
+  <text x="452" y="268" class="t-muted" font-size="12.5">留住原文片段和出处（时间点/页码/链接），</text>
+  <text x="452" y="288" class="t-muted" font-size="12.5">把自己的理解分开记，或直接写随记</text>
 
   <line x1="752" y1="264" x2="800" y2="264" stroke="#2B5B56" stroke-width="2" marker-end="url(#arrow-teal)"/>
 
   <rect x="808" y="216" width="320" height="96" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="828" y="244" class="t-h3" font-size="14.5">3. 随时检索、回顾与导出</text>
-  <text x="828" y="268" class="t-muted" font-size="12.5">按关键词、作品或时间找回旧想法</text>
-  <text x="828" y="288" class="t-muted" font-size="12.5">支持一键跳回原内容上下文</text>
+  <text x="828" y="244" class="t-h3" font-size="14.5">3. 随时找回、回顾与导出</text>
+  <text x="828" y="268" class="t-muted" font-size="12.5">按作品或关键词搜索旧记录，</text>
+  <text x="828" y="288" class="t-muted" font-size="12.5">点一下就能回到原内容上下文</text>
 
   <line x1="1128" y1="264" x2="1176" y2="264" stroke="#2B5B56" stroke-width="2" marker-end="url(#arrow-teal)"/>
 
   <rect x="1184" y="216" width="326" height="96" rx="10" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="1204" y="244" class="t-h3" font-size="14.5" fill="#7D766D">隐私边界：默认仅自己可见</text>
-  <text x="1204" y="268" class="t-muted" font-size="12.5">不强制公开发布、不要求进入社区</text>
-  <text x="1204" y="288" class="t-muted" font-size="12.5">独立构成完整的个人沉淀闭环</text>
+  <text x="1204" y="268" class="t-muted" font-size="12.5">不要求公开发布，也不强迫进社区，</text>
+  <text x="1204" y="288" class="t-muted" font-size="12.5">个人收藏室本身就能完整使用</text>
 
-  <!-- Path 2: 直接进入内容社区 -->
+  <!-- Path B -->
   <rect x="64" y="362" width="1472" height="190" rx="14" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.5" filter="url(#soft-shadow)"/>
   
     <rect x="90" y="382" width="268" height="30" rx="15.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
-    <text x="224.0" y="401.55" text-anchor="middle" class="t-tag" font-size="13" fill="#B85A3A">路径 B · 直接进入内容社区（无需先记笔记）</text>
+    <text x="224.0" y="401.55" text-anchor="middle" class="t-tag" font-size="13" fill="#B85A3A">方式二 · 直接进入内容社区（不必先记笔记）</text>
     
-  <text x="376" y="402" class="t-muted" font-size="13">适合被某本书、某期播客触动后，想立刻看看别人怎么理解、直接提问或参与讨论的用户</text>
+  <text x="376" y="402" class="t-muted" font-size="13">适合看完某本书、听完某期播客后，想直接看看别人怎么聊、立刻发问或参与交流的用户</text>
 
   <rect x="90" y="432" width="286" height="96" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="110" y="460" class="t-h3" font-size="14.5">1. 直接进入作品或片段页</text>
-  <text x="110" y="484" class="t-muted" font-size="12.5">搜索或通过分享链直达某本书、</text>
-  <text x="110" y="504" class="t-muted" font-size="12.5">播客单集或长文章讨论区</text>
+  <text x="110" y="460" class="t-h3" font-size="14.5">1. 直接打开作品或片段页</text>
+  <text x="110" y="484" class="t-muted" font-size="12.5">通过搜索或分享链接直接进入</text>
+  <text x="110" y="504" class="t-muted" font-size="12.5">某本书、播客单集或长文章讨论区</text>
 
   <line x1="376" y1="480" x2="424" y2="480" stroke="#B85A3A" stroke-width="2" marker-end="url(#arrow-terra)"/>
 
   <rect x="432" y="432" width="320" height="96" rx="10" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
-  <text x="452" y="460" class="t-h3" font-size="14.5" fill="#B85A3A">2. 浏览作品级与片段级讨论</text>
-  <text x="452" y="484" class="t-muted" font-size="12.5">既看整体评价，也能点进具体章节、</text>
-  <text x="452" y="504" class="t-muted" font-size="12.5">段落或播客时间点看同行者解读</text>
+  <text x="452" y="460" class="t-h3" font-size="14.5" fill="#B85A3A">2. 看作品评价，也看具体片段讨论</text>
+  <text x="452" y="484" class="t-muted" font-size="12.5">既能看全书/全篇的综合感受，</text>
+  <text x="452" y="504" class="t-muted" font-size="12.5">也能点进具体段落或时间点看大家怎么解读</text>
 
   <line x1="752" y1="480" x2="800" y2="480" stroke="#B85A3A" stroke-width="2" marker-end="url(#arrow-terra)"/>
 
   <rect x="808" y="432" width="320" height="96" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-  <text x="828" y="460" class="t-h3" font-size="14.5">3. 提问、回复与上下文回看</text>
-  <text x="828" y="484" class="t-muted" font-size="12.5">围绕具体原文段落展开对话，</text>
-  <text x="828" y="504" class="t-muted" font-size="12.5">清楚彼此在回应哪一句话或哪一段</text>
+  <text x="828" y="460" class="t-h3" font-size="14.5">3. 提问、回复与回看上下文</text>
+  <text x="828" y="484" class="t-muted" font-size="12.5">围绕具体原文或片段展开对话，</text>
+  <text x="828" y="504" class="t-muted" font-size="12.5">一眼看清彼此在回应哪一句话或哪一段</text>
 
   <line x1="1128" y1="480" x2="1176" y2="480" stroke="#B85A3A" stroke-width="2" marker-end="url(#arrow-terra)"/>
 
   <rect x="1184" y="432" width="326" height="96" rx="10" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
   <text x="1204" y="460" class="t-h3" font-size="14.5" fill="#7D766D">社区边界：以内容聚人</text>
-  <text x="1204" y="484" class="t-muted" font-size="12.5">不强制先建立个人收藏室记录，</text>
+  <text x="1204" y="484" class="t-muted" font-size="12.5">不要求先在收藏室写记录，</text>
   <text x="1204" y="504" class="t-muted" font-size="12.5">也不做粉丝数、关注流和私信广场</text>
 
-  <!-- Path 3: 双空间双向连接 -->
+  <!-- Path C -->
   <rect x="64" y="578" width="1472" height="316" rx="14" fill="#FFFFFF" stroke="#C1D0E0" stroke-width="2" filter="url(#soft-shadow)"/>
   
     <rect x="90" y="598" width="286" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
-    <text x="233.0" y="617.55" text-anchor="middle" class="t-tag" font-size="13" fill="#3A5673">路径 C · 双空间双向连接（形成长期积累）</text>
+    <text x="233.0" y="617.55" text-anchor="middle" class="t-tag" font-size="13" fill="#3A5673">方式三 · 两个空间打通（阅读与交流一起积累）</text>
     
-  <text x="394" y="618" class="t-muted" font-size="13">讨论本身也是值得保存的内容：个人积累既来自阅读与收听，也来自与他人的思想交流</text>
+  <text x="394" y="618" class="t-muted" font-size="13">讨论本身也是值得留下的内容：个人积累既来自阅读和收听，也来自与他人的思想交流</text>
 
-  <!-- Left box: 个人收藏室 -->
   <rect x="104" y="652" width="420" height="214" rx="12" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.5"/>
   <text x="130" y="684" class="t-h2" font-size="18" fill="#2B5B56">个人收藏室</text>
   <text x="130" y="712" class="t-body" font-size="13.5">• 外部摘录（含出处与时间点/页码）</text>
-  <text x="130" y="738" class="t-body" font-size="13.5">• 个人理解与独立随记/札记</text>
+  <text x="130" y="738" class="t-body" font-size="13.5">• 个人理解与独立随记</text>
   <text x="130" y="764" class="t-body" font-size="13.5">• 收藏来的社区评论、回复与完整讨论</text>
-  <text x="130" y="796" class="t-cap" font-size="12.5" fill="#2B5B56">每一条收藏均保留原内容或原讨论入口，</text>
-  <text x="130" y="816" class="t-cap" font-size="12.5" fill="#2B5B56">方便数周、数月后回看与继续补充思考。</text>
+  <text x="130" y="796" class="t-cap" font-size="12.5" fill="#2B5B56">每条收藏都留着原内容或原讨论入口，</text>
+  <text x="130" y="816" class="t-cap" font-size="12.5" fill="#2B5B56">隔几周再回看也能接上当时的语境。</text>
   
     <rect x="130" y="830" width="140" height="24" rx="12.0" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="1"/>
     <text x="200.0" y="845.85" text-anchor="middle" class="t-tag" font-size="11" fill="#2B5B56">默认私密 · 自主公开</text>
     
 
-  <!-- Right box: 内容社区 -->
   <rect x="1076" y="652" width="420" height="214" rx="12" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.5"/>
   <text x="1102" y="684" class="t-h2" font-size="18" fill="#B85A3A">内容社区</text>
-  <text x="1102" y="712" class="t-body" font-size="13.5">• 作品级综合讨论（书 / 播客 / 长文）</text>
-  <text x="1102" y="738" class="t-body" font-size="13.5">• 片段级讨论（章节 / 单集 / 段落 / 时点）</text>
-  <text x="1102" y="764" class="t-body" font-size="13.5">• 提问、多轮回复与不同角度的碰撞</text>
-  <text x="1102" y="796" class="t-cap" font-size="12.5" fill="#B85A3A">以具体内容上下文为锚点组织交流，</text>
-  <text x="1102" y="816" class="t-cap" font-size="12.5" fill="#B85A3A">附基本社区规范、举报与内容治理机制。</text>
+  <text x="1102" y="712" class="t-body" font-size="13.5">• 作品级综合讨论（书 / 播客 / 长文章）</text>
+  <text x="1102" y="738" class="t-body" font-size="13.5">• 片段级讨论（段落 / 句子 / 播客时间点）</text>
+  <text x="1102" y="764" class="t-body" font-size="13.5">• 提问、回复与不同视角的交流</text>
+  <text x="1102" y="796" class="t-cap" font-size="12.5" fill="#B85A3A">围绕具体内容展开讨论，减少泛娱乐噪声，</text>
+  <text x="1102" y="816" class="t-cap" font-size="12.5" fill="#B85A3A">首版即包含基本社区规范与举报处理。</text>
   
     <rect x="1102" y="830" width="152" height="24" rx="12.0" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1"/>
     <text x="1178.0" y="845.85" text-anchor="middle" class="t-tag" font-size="11" fill="#B85A3A">公开交流 · 上下文可溯</text>
     
 
-  <!-- Top arrow: Share Left -> Right -->
+  <!-- Top arrow: Share -->
   <path d="M 532 714 C 680 680, 920 680, 1068 714" fill="none" stroke="#2B5B56" stroke-width="2.6" marker-end="url(#arrow-teal)"/>
   <rect x="646" y="660" width="308" height="58" rx="10" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="1.2"/>
-  <text x="800" y="685" text-anchor="middle" class="t-h3" font-size="13.5" fill="#2B5B56">① 自主分享个人收藏与随记 →</text>
-  <text x="800" y="706" text-anchor="middle" class="t-cap" font-size="12">带着原片段与出处进入对应作品/片段讨论区</text>
+  <text x="800" y="685" text-anchor="middle" class="t-h3" font-size="13.5" fill="#2B5B56">① 愿意时，把收藏分享到社区 →</text>
+  <text x="800" y="706" text-anchor="middle" class="t-cap" font-size="12">带着原片段与出处进入对应作品或片段讨论区</text>
 
-  <!-- Bottom arrow: Collect Right -> Left -->
+  <!-- Bottom arrow: Save discussion -->
   <path d="M 1068 806 C 920 840, 680 840, 532 806" fill="none" stroke="#B85A3A" stroke-width="2.6" marker-end="url(#arrow-terra)"/>
   <rect x="630" y="796" width="340" height="58" rx="10" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.2"/>
   <text x="800" y="821" text-anchor="middle" class="t-h3" font-size="13.5" fill="#B85A3A">← ② 将讨论收藏到个人收藏室</text>
   <text x="800" y="842" text-anchor="middle" class="t-cap" font-size="12">保存单条评论、回复或完整讨论，留住原入口并补想法</text>
 
-  <text x="64" y="932" class="t-cap" font-size="12">说明：依据 DEC-013，统一使用“个人收藏室”“内容社区”“将讨论收藏到个人收藏室”表述；双向连接的实际采用率属于待验证设计假设（HYPOTHESIS）。</text>
+  <text x="64" y="932" class="t-cap" font-size="12">注：本图依据 Project Brief v3.1 与 DEC-013 绘制；不同使用方式的真实占比与跨空间活跃度属于待验证设计假设。</text>
 </svg>
