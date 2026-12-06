@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-sub { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-h2 { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-h3 { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; fill: #1E2429; }
+      .t-body { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #1E2429; }
+      .t-muted { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-cap { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #7B848E; }
+      .t-tag { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; }
+    </style>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3A5673"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B56"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
+    </marker>
+    <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#FAF8F4"/>
+
+  <!-- Header -->
+  <text x="64" y="66" class="t-title" font-size="30">内容社区的层次组织：作品级讨论与片段级讨论</text>
+  <text x="64" y="98" class="t-sub" font-size="15">P0 先做好作品级与具体片段锚定讨论，P1 再深化多层级浏览、按需创建与上级聚合，避免讨论碎成孤岛</text>
+  
+    <rect x="1312" y="44" width="224" height="30" rx="15.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="1424.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#B85A3A">P0 核心锚定 · P1 多层级聚合</text>
+    
+  <line x1="64" y1="120" x2="1536" y2="120" stroke="#E5DFD3" stroke-width="1.2"/>
+
+  <!-- Left Level Guide Rail -->
+  <rect x="64" y="150" width="210" height="170" rx="10" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2"/>
+  <text x="84" y="182" class="t-tag" font-size="13" fill="#3A5673">第一层 · 作品层</text>
+  <text x="84" y="208" class="t-h3" font-size="16">作品级综合讨论</text>
+  <text x="84" y="234" class="t-muted" font-size="12.5">全书/全篇评价与综合提问</text>
+  <text x="84" y="256" class="t-muted" font-size="12.5">P1 起聚合下级热门片段讨论</text>
+  
+    <rect x="84" y="274" width="92" height="24" rx="12.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
+    <text x="130.0" y="289.85" text-anchor="middle" class="t-tag" font-size="11" fill="#FFFFFF">P0 基础能力</text>
+    
+
+  <rect x="64" y="366" width="210" height="170" rx="10" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 3"/>
+  <text x="84" y="398" class="t-tag" font-size="13" fill="#7D766D">第二层 · 单元层</text>
+  <text x="84" y="424" class="t-h3" font-size="16">章节 / 单集 / 小节</text>
+  <text x="84" y="450" class="t-muted" font-size="12.5">连接作品整体与具体片段</text>
+  <text x="84" y="472" class="t-muted" font-size="12.5">承担多层级导航与上级聚合</text>
+  
+    <rect x="84" y="490" width="96" height="24" rx="12.0" fill="#3A5673" stroke="#3A5673" stroke-width="1"/>
+    <text x="132.0" y="505.85" text-anchor="middle" class="t-tag" font-size="11" fill="#FFFFFF">P1 体验深化</text>
+    
+
+  <rect x="64" y="582" width="210" height="218" rx="10" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.5"/>
+  <text x="84" y="614" class="t-tag" font-size="13" fill="#B85A3A">第三层 · 片段层</text>
+  <text x="84" y="640" class="t-h3" font-size="16">片段级讨论（核心）</text>
+  <text x="84" y="666" class="t-muted" font-size="12.5">绑定具体句子、段落或</text>
+  <text x="84" y="688" class="t-muted" font-size="12.5">播客时间点/时间区间</text>
+  <text x="84" y="714" class="t-muted" font-size="12.5">P0 支持锚定讨论与回复；</text>
+  <text x="84" y="736" class="t-muted" font-size="12.5">P1 深化按需创建与聚合</text>
+  
+    <rect x="84" y="756" width="160" height="24" rx="12.0" fill="#B85A3A" stroke="#B85A3A" stroke-width="1"/>
+    <text x="164.0" y="771.85" text-anchor="middle" class="t-tag" font-size="11" fill="#FFFFFF">P0 锚定讨论 · P1 聚合</text>
+    
+
+  <line x1="169" y1="320" x2="169" y2="360" stroke="#3A5673" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+  <line x1="169" y1="536" x2="169" y2="576" stroke="#B85A3A" stroke-width="1.8" marker-end="url(#arrow-terra)"/>
+
+  <!-- Column 1: 书籍 -->
+  <g transform="translate(302, 0)">
+    <rect x="0" y="150" width="388" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="168" width="72" height="24" rx="12.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="56.0" y="184.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">书籍</text>
+    
+    <text x="104" y="185" class="t-h3" font-size="15">全书讨论区（作品主页）</text>
+    <text x="20" y="216" class="t-muted" font-size="13">• 全书评价、读后感与跨章提问（P0）</text>
+    <text x="20" y="240" class="t-muted" font-size="13">• 聚合各章节热门片段讨论（P1 深化）</text>
+    <rect x="20" y="260" width="348" height="42" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="34" y="286" class="t-cap" font-size="12">设计示例：讨论整本书的核心观点与阅读感受</text>
+
+    <line x1="194" y1="320" x2="194" y2="360" stroke="#3A5673" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+
+    <rect x="0" y="366" width="388" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="20" y="398" class="t-h3" font-size="15">章节讨论（P1 多层级深化）</text>
+    <text x="20" y="426" class="t-muted" font-size="13">• 围绕某一章的主题集中交流</text>
+    <text x="20" y="450" class="t-muted" font-size="13">• 汇总本章内被多次讨论的页码与段落</text>
+    <rect x="20" y="470" width="348" height="46" rx="6" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="34" y="490" class="t-cap" font-size="12" fill="#3A5673">向上聚合 ↑ 热门片段讨论浮现至全书页</text>
+    <text x="34" y="508" class="t-cap" font-size="12" fill="#3A5673">向下展开 ↓ 按章节定位到具体段落讨论</text>
+
+    <line x1="194" y1="536" x2="194" y2="576" stroke="#B85A3A" stroke-width="1.8" marker-end="url(#arrow-terra)"/>
+
+    <rect x="0" y="582" width="388" height="218" rx="12" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.6" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="600" width="174" height="24" rx="12.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="107.0" y="616.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#B85A3A">示例位置：某章 · 某页段落</text>
+    
+    <rect x="20" y="636" width="348" height="54" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <line x1="20" y1="636" x2="20" y2="690" stroke="#B85A3A" stroke-width="3.5"/>
+    <text x="34" y="658" class="t-body" font-size="12.5">设计示例（非真实书摘）：围绕书中某一段</text>
+    <text x="34" y="678" class="t-body" font-size="12.5">核心论述留下的原文摘录与定位信息</text>
+    <text x="20" y="716" class="t-muted" font-size="12.5">• 读者围绕同一段话提问与多轮回复（P0）</text>
+    <text x="20" y="740" class="t-muted" font-size="12.5">• 支持：回看上下文 / 收藏到个人收藏室</text>
+    
+    <rect x="20" y="758" width="138" height="26" rx="13.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="89.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">收藏到个人收藏室</text>
+    
+    
+    <rect x="170" y="758" width="108" height="26" rx="13.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="224.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#7D766D">回看原文位置</text>
+    
+  </g>
+
+  <!-- Column 2: 播客 -->
+  <g transform="translate(718, 0)">
+    <rect x="0" y="150" width="388" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="168" width="72" height="24" rx="12.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="56.0" y="184.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">播客</text>
+    
+    <text x="104" y="185" class="t-h3" font-size="15">播客节目主页</text>
+    <text x="20" y="216" class="t-muted" font-size="13">• 节目整体话题、听后感与综合讨论（P0）</text>
+    <text x="20" y="240" class="t-muted" font-size="13">• 聚合各单集里的热门时间点讨论（P1 深化）</text>
+    <rect x="20" y="260" width="348" height="42" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="34" y="286" class="t-cap" font-size="12">不托管音频，保留外部播客平台的单集链接</text>
+
+    <line x1="194" y1="320" x2="194" y2="360" stroke="#3A5673" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+
+    <rect x="0" y="366" width="388" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="20" y="398" class="t-h3" font-size="15">单集讨论（P1 多层级深化）</text>
+    <text x="20" y="426" class="t-muted" font-size="13">• 围绕当期主题交流感受与延伸资料</text>
+    <text x="20" y="450" class="t-muted" font-size="13">• 按时间顺序聚合本期已有片段讨论</text>
+    <rect x="20" y="470" width="348" height="46" rx="6" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="34" y="490" class="t-cap" font-size="12" fill="#3A5673">按需创建（P1）：有人想聊某一段时才生成</text>
+    <text x="34" y="508" class="t-cap" font-size="12" fill="#3A5673">单集页可一眼看到被反复讨论的时间点</text>
+
+    <line x1="194" y1="536" x2="194" y2="576" stroke="#B85A3A" stroke-width="1.8" marker-end="url(#arrow-terra)"/>
+
+    <rect x="0" y="582" width="388" height="218" rx="12" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.6" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="600" width="184" height="24" rx="12.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="112.0" y="616.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#B85A3A">示例位置：某期 · 14:20–15:05</text>
+    
+    <rect x="20" y="636" width="348" height="54" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <line x1="20" y1="636" x2="20" y2="690" stroke="#B85A3A" stroke-width="3.5"/>
+    <text x="34" y="658" class="t-body" font-size="12.5">设计示例（非真实节目原话）：标记这一时间</text>
+    <text x="34" y="678" class="t-body" font-size="12.5">区间里引起共鸣的观点要点与原播客链接</text>
+    <text x="20" y="716" class="t-muted" font-size="12.5">• 听众围绕这段内容交换理解与经历（P0）</text>
+    <text x="20" y="740" class="t-muted" font-size="12.5">• 支持：跳回外部播客时点 / 收藏回复</text>
+    
+    <rect x="20" y="758" width="138" height="26" rx="13.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="89.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">收藏到个人收藏室</text>
+    
+    
+    <rect x="170" y="758" width="118" height="26" rx="13.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="229.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#7D766D">回到原播客时点</text>
+    
+  </g>
+
+  <!-- Column 3: 长文章 -->
+  <g transform="translate(1134, 0)">
+    <rect x="0" y="150" width="402" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="168" width="84" height="24" rx="12.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="62.0" y="184.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">长文章</text>
+    
+    <text x="116" y="185" class="t-h3" font-size="15">文章讨论区（作品页）</text>
+    <text x="20" y="216" class="t-muted" font-size="13">• 围绕整篇长文的论点与反方视角交流（P0）</text>
+    <text x="20" y="240" class="t-muted" font-size="13">• 聚合文章内重点段落的讨论（P1 深化）</text>
+    <rect x="20" y="260" width="362" height="42" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="34" y="286" class="t-cap" font-size="12">默认只存来源链接、定位与原创表达，不复制全文</text>
+
+    <line x1="201" y1="320" x2="201" y2="360" stroke="#3A5673" stroke-width="1.8" marker-end="url(#arrow-slate)"/>
+
+    <rect x="0" y="366" width="402" height="170" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2" stroke-dasharray="5 3"/>
+    <text x="20" y="398" class="t-h3" font-size="15">小节 / 段落讨论（P1 多层级深化）</text>
+    <text x="20" y="426" class="t-muted" font-size="13">• 聚焦文章某个分论点或关键案例段落</text>
+    <text x="20" y="450" class="t-muted" font-size="13">• 保留阅读脉络，减少评论区跑题与噪声</text>
+    <rect x="20" y="470" width="362" height="46" rx="6" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="34" y="490" class="t-cap" font-size="12" fill="#3A5673">语境清晰：参与者一眼看清在回应哪一节</text>
+    <text x="34" y="508" class="t-cap" font-size="12" fill="#3A5673">若原网页失效，仍保留摘录并提示失效</text>
+
+    <line x1="201" y1="536" x2="201" y2="576" stroke="#B85A3A" stroke-width="1.8" marker-end="url(#arrow-terra)"/>
+
+    <rect x="0" y="582" width="402" height="218" rx="12" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.6" filter="url(#soft-shadow)"/>
+    
+    <rect x="20" y="600" width="174" height="24" rx="12.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="107.0" y="616.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#B85A3A">示例位置：某节 · 第 2 段</text>
+    
+    <rect x="20" y="636" width="362" height="54" rx="6" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <line x1="20" y1="636" x2="20" y2="690" stroke="#B85A3A" stroke-width="3.5"/>
+    <text x="34" y="658" class="t-body" font-size="12.5">设计示例（非真实文章原文）：摘录长文中</text>
+    <text x="34" y="678" class="t-body" font-size="12.5">某一段引人思考的论点并保留原文链接</text>
+    <text x="20" y="716" class="t-muted" font-size="12.5">• 针对该段补充案例、反例与延伸阅读（P0）</text>
+    <text x="20" y="740" class="t-muted" font-size="12.5">• 支持：回到原文链接 / 收藏单条回复</text>
+    
+    <rect x="20" y="758" width="138" height="26" rx="13.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="89.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">收藏到个人收藏室</text>
+    
+    
+    <rect x="170" y="758" width="108" height="26" rx="13.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="224.0" y="775.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#7D766D">回看原文链接</text>
+    
+  </g>
+
+  <!-- Bottom Mechanism Summary Bar -->
+  <rect x="64" y="828" width="1472" height="122" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2"/>
+  <text x="92" y="860" class="t-h3" font-size="15" fill="#1E2429">P0 与 P1 分工说明（先跑通锚定讨论与治理，再深化层级与聚合）</text>
+  <text x="92" y="888" class="t-muted" font-size="13">1. <tspan font-weight="700" fill="#1E2429">P0 基础能力</tspan>：支持作品级讨论与具体片段锚定讨论、发布与回复、上下文回看，以及基本社区规范、举报与内容处理。</text>
+  <text x="92" y="912" class="t-muted" font-size="13">2. <tspan font-weight="700" fill="#1E2429">P1 体验深化</tspan>：完善“作品 → 章节/单集/段落 → 片段”多层级浏览；片段讨论按需创建（不预设空讨论区），并在上级页面聚合展示。</text>
+  <text x="92" y="936" class="t-cap" font-size="12">注：图中具体作品段落、时间点与文本均为设计示例，不代表真实出版物或播客原文。</text>
+</svg>

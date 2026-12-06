@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-sub { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-h2 { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-h3 { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; fill: #1E2429; }
+      .t-body { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #1E2429; }
+      .t-muted { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-cap { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #7B848E; }
+      .t-tag { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; }
+    </style>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3A5673"/>
+    </marker>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B56"/>
+    </marker>
+    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
+    </marker>
+    <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="960" fill="#FAF8F4"/>
+
+  <!-- Header -->
+  <text x="64" y="66" class="t-title" font-size="30">关键产品界面示意图（设计示例 · 概念原型）</text>
+  <text x="64" y="98" class="t-sub" font-size="15">展示个人收藏室、内容社区与跨空间分享/收藏的核心操作画面 · 界面文案面向真实使用场景，简洁克制</text>
+  
+    <rect x="1352" y="44" width="184" height="30" rx="15.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="1444.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">概念界面（设计示例）</text>
+    
+  <line x1="64" y1="120" x2="1536" y2="120" stroke="#E5DFD3" stroke-width="1.2"/>
+
+  <!-- Screen 1: 个人收藏室 -->
+  <g transform="translate(64, 148)">
+    <text x="0" y="20" class="t-h3" font-size="16" fill="#2B5B56">界面 A · 个人收藏室（私人收藏与随记）</text>
+    <rect x="0" y="34" width="468" height="726" rx="18" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="2" filter="url(#soft-shadow)"/>
+    <rect x="0" y="34" width="468" height="58" rx="18" fill="#EEF5F4"/>
+    <rect x="0" y="76" width="468" height="16" fill="#EEF5F4"/>
+    <line x1="0" y1="92" x2="468" y2="92" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="24" y="70" class="t-h2" font-size="18" fill="#2B5B56">个人收藏室</text>
+    
+    <rect x="334" y="50" width="110" height="26" rx="13.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
+    <text x="389.0" y="67.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#FFFFFF">+ 写随记 / 摘录</text>
+    
+
+    <rect x="22" y="108" width="424" height="36" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="38" y="131" class="t-cap" font-size="12.5">搜索摘录、我的想法、作品名或收藏的讨论...</text>
+    
+    <rect x="22" y="156" width="62" height="26" rx="13.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
+    <text x="53.0" y="173.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#FFFFFF">全部</text>
+    
+    
+    <rect x="94" y="156" width="84" height="26" rx="13.0" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="136.0" y="173.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#525C66">外部摘录</text>
+    
+    
+    <rect x="188" y="156" width="68" height="26" rx="13.0" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="222.0" y="173.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#525C66">随记</text>
+    
+    
+    <rect x="266" y="156" width="98" height="26" rx="13.0" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="315.0" y="173.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#525C66">收藏的讨论</text>
+    
+
+    <!-- Card 1: 播客摘录（明确设计示例） -->
+    <rect x="22" y="198" width="424" height="196" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    
+    <rect x="36" y="212" width="186" height="22" rx="11.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="129.0" y="226.85" text-anchor="middle" class="t-tag" font-size="11" fill="#3A5673">示例播客 · 第 12 期 · 23:15</text>
+    
+    
+    <rect x="354" y="212" width="76" height="22" rx="11.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="392.0" y="226.675" text-anchor="middle" class="t-tag" font-size="10.5" fill="#7D766D">仅自己可见</text>
+    
+    <rect x="36" y="244" width="396" height="48" rx="6" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+    <line x1="36" y1="244" x2="36" y2="292" stroke="#2B5B56" stroke-width="3"/>
+    <text x="48" y="264" class="t-body" font-size="12">片段摘录（示例）：嘉宾聊到，很多长节目听完</text>
+    <text x="48" y="282" class="t-body" font-size="12">当下很有感触，隔两周却很难找回那段上下文。</text>
+    <text x="36" y="314" class="t-h3" font-size="12" fill="#2B5B56">我的理解：</text>
+    <text x="36" y="334" class="t-muted" font-size="12">如果收藏时顺手留住时间点，回头找会省事很多。</text>
+    <line x1="36" y1="350" x2="432" y2="350" stroke="#E5DFD3" stroke-width="0.8"/>
+    <text x="36" y="374" class="t-tag" font-size="11.5" fill="#3A5673">← 回到原播客 23:15</text>
+    <text x="336" y="374" class="t-tag" font-size="11.5" fill="#B85A3A">分享到社区 →</text>
+
+    <!-- Card 2: 随记 -->
+    <rect x="22" y="408" width="424" height="122" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    
+    <rect x="36" y="422" width="92" height="22" rx="11.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="82.0" y="436.85" text-anchor="middle" class="t-tag" font-size="11" fill="#2B5B56">随记（示例）</text>
+    
+    
+    <rect x="354" y="422" width="76" height="22" rx="11.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+    <text x="392.0" y="436.675" text-anchor="middle" class="t-tag" font-size="10.5" fill="#7D766D">仅自己可见</text>
+    
+    <text x="36" y="468" class="t-body" font-size="12.5">今天下课路上想到：很多书读完记不住全貌，</text>
+    <text x="36" y="488" class="t-body" font-size="12.5">反而是和朋友反复讨论过的那一段一直忘不了。</text>
+    <text x="36" y="514" class="t-cap" font-size="11">不必绑定外部作品 · 随时补充或导出</text>
+
+    <!-- Card 3: 收藏的社区讨论 -->
+    <rect x="22" y="544" width="424" height="148" rx="10" fill="#FAF8F4" stroke="#E6C1B3" stroke-width="1"/>
+    
+    <rect x="36" y="558" width="198" height="22" rx="11.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="135.0" y="572.85" text-anchor="middle" class="t-tag" font-size="11" fill="#B85A3A">收藏的讨论 · 示例书籍第 3 章</text>
+    
+    <text x="36" y="602" class="t-body" font-size="12">@示例读者甲 回复：把不同的理解摆在同一段话</text>
+    <text x="36" y="620" class="t-body" font-size="12">下面，比在评论区各自喊话容易看懂得多。</text>
+    <text x="36" y="646" class="t-muted" font-size="12"><tspan font-weight="700" fill="#2B5B56">补充想法：</tspan>留着这条回复，周末重读这一章时再看。</text>
+    <text x="36" y="676" class="t-tag" font-size="11.5" fill="#B85A3A">← 返回原讨论上下文（12 条回复）</text>
+
+    <line x1="0" y1="712" x2="468" y2="712" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="117" y="742" text-anchor="middle" class="t-tag" font-size="13" fill="#2B5B56">个人收藏室 ●</text>
+    <text x="351" y="742" text-anchor="middle" class="t-muted" font-size="13">内容社区</text>
+  </g>
+
+  <!-- Screen 2: 内容社区（作品页与片段级讨论） -->
+  <g transform="translate(566, 148)">
+    <text x="0" y="20" class="t-h3" font-size="16" fill="#B85A3A">界面 B · 内容社区（直接进入 · 作品与片段讨论）</text>
+    <rect x="0" y="34" width="468" height="726" rx="18" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="2" filter="url(#soft-shadow)"/>
+    <rect x="0" y="34" width="468" height="58" rx="18" fill="#FDF2EE"/>
+    <rect x="0" y="76" width="468" height="16" fill="#FDF2EE"/>
+    <line x1="0" y1="92" x2="468" y2="92" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="24" y="70" class="t-h2" font-size="18" fill="#B85A3A">内容社区 · 作品页</text>
+    
+    <rect x="326" y="50" width="120" height="26" rx="13.0" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="386.0" y="66.85" text-anchor="middle" class="t-tag" font-size="11" fill="#B85A3A">无需先建收藏</text>
+    
+
+    <!-- Generic Fictional Work Header -->
+    <rect x="22" y="108" width="424" height="86" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <rect x="36" y="122" width="46" height="58" rx="4" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="59" y="156" text-anchor="middle" class="t-tag" font-size="11" fill="#3A5673">示例书</text>
+    <text x="98" y="142" class="t-h3" font-size="15">《城市阅读与思考札记》（设计示例）</text>
+    <text x="98" y="162" class="t-cap" font-size="12">作品综合讨论 · 具体片段讨论（示例数据）</text>
+    <text x="98" y="180" class="t-cap" font-size="11" fill="#3A5673">P1 层级路径示意：全书 › 第三章 › 某段摘录</text>
+
+    
+    <rect x="22" y="208" width="96" height="26" rx="13.0" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="70.0" y="225.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#525C66">综合讨论</text>
+    
+    
+    <rect x="128" y="208" width="114" height="26" rx="13.0" fill="#B85A3A" stroke="#B85A3A" stroke-width="1"/>
+    <text x="185.0" y="225.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#FFFFFF">片段级讨论</text>
+    
+    
+    <rect x="334" y="208" width="112" height="26" rx="13.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="390.0" y="225.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#B85A3A">+ 发起片段讨论</text>
+    
+
+    <!-- Fragment Discussion Post (explicitly design example) -->
+    <rect x="22" y="248" width="424" height="316" rx="10" fill="#FAF8F4" stroke="#E6C1B3" stroke-width="1.2"/>
+    
+    <rect x="36" y="262" width="152" height="22" rx="11.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="112.0" y="276.85" text-anchor="middle" class="t-tag" font-size="11" fill="#B85A3A">示例位置：第 3 章某段</text>
+    
+    <text x="348" y="277" class="t-cap" font-size="11" fill="#3A5673">回看上下文 ↗</text>
+
+    <rect x="36" y="294" width="396" height="52" rx="6" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+    <line x1="36" y1="294" x2="36" y2="346" stroke="#B85A3A" stroke-width="3"/>
+    <text x="48" y="315" class="t-body" font-size="12">示例摘录（非真实书文）：作者在本段讨论了</text>
+    <text x="48" y="334" class="t-body" font-size="12">为什么慢阅读往往需要留白和反复回看。</text>
+
+    <text x="36" y="372" class="t-h3" font-size="12.5">发起人 @示例读者乙：</text>
+    <text x="36" y="392" class="t-body" font-size="12">我以前读完书只画线，过一个月就忘了当时</text>
+    <text x="36" y="410" class="t-body" font-size="12">为什么被这段打动，大家都是怎么留住语境的？</text>
+
+    <rect x="36" y="426" width="396" height="84" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="48" y="448" class="t-h3" font-size="12">@示例读者甲 回复：</text>
+    <text x="48" y="468" class="t-muted" font-size="12">我会顺手写一句当时联想到的小事，比只留</text>
+    <text x="48" y="486" class="t-muted" font-size="12">一句金句有用得多，回头一看就能想起来。</text>
+    <text x="328" y="502" class="t-tag" font-size="11" fill="#2B5B56">☆ 收藏这条回复</text>
+
+    <line x1="36" y1="524" x2="432" y2="524" stroke="#E5DFD3" stroke-width="0.8"/>
+    <text x="36" y="548" class="t-tag" font-size="11.5" fill="#2B5B56">☆ 收藏完整讨论到收藏室</text>
+    <text x="278" y="548" class="t-muted" font-size="11.5">回复 (12)</text>
+    <text x="366" y="548" class="t-cap" font-size="11.5">举报/规范</text>
+
+    <!-- Second compact item -->
+    <rect x="22" y="578" width="424" height="114" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1" stroke-dasharray="4 3"/>
+    
+    <rect x="36" y="592" width="174" height="22" rx="11.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="123.0" y="606.85" text-anchor="middle" class="t-tag" font-size="11" fill="#3A5673">P1 上级聚合示意 · 第 4 章</text>
+    
+    <text x="36" y="636" class="t-body" font-size="12.5">示例讨论：同一章节下多个片段讨论，后续可在</text>
+    <text x="36" y="656" class="t-body" font-size="12.5">作品主页和章节页聚合展示，方便新访客发现。</text>
+    <text x="36" y="678" class="t-cap" font-size="11.5">注：多层级导航、按需创建与上级聚合属于 P1 体验深化</text>
+
+    <line x1="0" y1="712" x2="468" y2="712" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="117" y="742" text-anchor="middle" class="t-muted" font-size="13">个人收藏室</text>
+    <text x="351" y="742" text-anchor="middle" class="t-tag" font-size="13" fill="#B85A3A">内容社区 ●</text>
+  </g>
+
+  <!-- Screen 3: 跨空间分享与收藏 -->
+  <g transform="translate(1068, 148)">
+    <text x="0" y="20" class="t-h3" font-size="16" fill="#3A5673">界面 C · 随时分享与收藏（保留上下文）</text>
+    <rect x="0" y="34" width="468" height="726" rx="18" fill="#FFFFFF" stroke="#C1D0E0" stroke-width="2" filter="url(#soft-shadow)"/>
+    <rect x="0" y="34" width="468" height="58" rx="18" fill="#EFF3F8"/>
+    <rect x="0" y="76" width="468" height="16" fill="#EFF3F8"/>
+    <line x1="0" y1="92" x2="468" y2="92" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="24" y="70" class="t-h2" font-size="18" fill="#3A5673">分享与收藏 · 保留原出处</text>
+
+    <!-- Panel 1: Share -->
+    <rect x="22" y="114" width="424" height="278" rx="12" fill="#FAF8F4" stroke="#B8D3CF" stroke-width="1.4"/>
+    
+    <rect x="38" y="130" width="210" height="24" rx="12.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="143.0" y="146.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">操作 1 · 个人收藏室 → 内容社区</text>
+    
+    <text x="38" y="180" class="t-h3" font-size="14">把这条收藏分享到社区讨论</text>
+    <rect x="38" y="194" width="392" height="56" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="52" y="216" class="t-body" font-size="12">自动带入：示例播客 第 12 期 23:15 摘录与链接</text>
+    <text x="52" y="236" class="t-muted" font-size="12">附带：我的理解（发布前可修改或删减）</text>
+    <text x="38" y="276" class="t-muted" font-size="12.5">• 私人收藏默认仅自己可见，手动确认后才公开</text>
+    <text x="38" y="300" class="t-muted" font-size="12.5">• 自动关联对应作品或具体片段位置</text>
+    <text x="38" y="324" class="t-muted" font-size="12.5">• 发布前提示社区规范与版权引用边界</text>
+    
+    <rect x="296" y="344" width="134" height="32" rx="16.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
+    <text x="363.0" y="364.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">确认分享到社区</text>
+    
+
+    <!-- Panel 2: Collect discussion -->
+    <rect x="22" y="416" width="424" height="278" rx="12" fill="#FAF8F4" stroke="#E6C1B3" stroke-width="1.4"/>
+    
+    <rect x="38" y="432" width="224" height="24" rx="12.0" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+    <text x="150.0" y="448.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#B85A3A">操作 2 · 内容社区 → 个人收藏室</text>
+    
+    <text x="38" y="482" class="t-h3" font-size="14">将社区讨论收藏到个人收藏室</text>
+    <rect x="38" y="496" width="392" height="72" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1"/>
+    <text x="52" y="518" class="t-body" font-size="12">选择收藏范围：◉ 单条回复   ○ 完整讨论</text>
+    <text x="52" y="540" class="t-muted" font-size="12">自动保留：原作品位置 + 原讨论链接</text>
+    <text x="52" y="558" class="t-cap" font-size="11.5">（日后随时点回社区继续看新回复）</text>
+    <rect x="38" y="582" width="392" height="44" rx="8" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="52" y="609" class="t-cap" font-size="12">可选：顺手补记一句我此刻的想法...</text>
+    
+    <rect x="282" y="644" width="148" height="32" rx="16.0" fill="#B85A3A" stroke="#B85A3A" stroke-width="1"/>
+    <text x="356.0" y="664.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">保存到个人收藏室</text>
+    
+
+    <text x="234" y="732" text-anchor="middle" class="t-cap" font-size="12" fill="#3A5673">不堆叠花哨功能，专注把原文、想法和交流自然接在一起</text>
+  </g>
+
+  <text x="64" y="936" class="t-cap" font-size="12">注：本图为概念界面草稿（待验证设计方案），非已上线 App；界面中所有作品名、段落摘要、评论与用户名均为虚构设计示例，不代表真实出版物或访谈原话。</text>
+</svg>
