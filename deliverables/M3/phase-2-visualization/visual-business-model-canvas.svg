@@ -15,12 +15,6 @@
     <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3A5673"/>
     </marker>
-    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B56"/>
-    </marker>
-    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
-    </marker>
     <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
       <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
     </filter>
@@ -29,12 +23,12 @@
   <rect width="1600" height="1060" fill="#FAF8F4"/>
 
   <!-- Header -->
-  <text x="52" y="58" class="t-title" font-size="28">商业模式画布（九模块可编辑 SVG 框架 · 草稿 v0.2）</text>
-  <text x="52" y="86" class="t-sub" font-size="14">深度内容思考与共鸣社区（个人收藏室 + 内容社区）· 正式模块内容待 M1 冻结画布后填充</text>
+  <text x="52" y="58" class="t-title" font-size="28">商业模式画布（九模块可编辑 SVG 框架 · 草稿 v0.3）</text>
+  <text x="52" y="86" class="t-sub" font-size="14">已对齐 M2 移情图（PR #27）与 M4 商业机会分析 v1.1（PR #23）· 其余正式细项待 M1 冻结画布后填充</text>
 
   
     <rect x="1042" y="34" width="152" height="26" rx="13.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="1118.0" y="51.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">■ 已确认设计基线</text>
+    <text x="1118.0" y="51.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">■ 已对齐阶段一成果</text>
     
   
     <rect x="1204" y="34" width="174" height="26" rx="13.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
@@ -46,7 +40,7 @@
     
 
   <rect x="52" y="106" width="596" height="28" rx="6" fill="#EFF3F8"/>
-  <text x="350" y="125" text-anchor="middle" class="t-tag" font-size="12.5" fill="#3A5673">左侧 · 理性端 / 成本与基础设施侧（支撑条件与轻资产取舍）</text>
+  <text x="350" y="125" text-anchor="middle" class="t-tag" font-size="12.5" fill="#3A5673">左侧 · 理性端 / 成本与基础设施侧（成本重心：从播放带宽转向解析与治理）</text>
 
   <rect x="656" y="106" width="892" height="28" rx="6" fill="#FDF2EE"/>
   <text x="1102" y="125" text-anchor="middle" class="t-tag" font-size="12.5" fill="#B85A3A">右侧 · 感性端 / 价值与客户侧（客户驱动起点 → 供给驱动价值主张 → 多点驱动联动）</text>
@@ -65,12 +59,12 @@
       <circle cx="28" cy="14" r="10" fill="none" stroke="#3A5673" stroke-width="1.8"/>
     </g>
     <text x="136" y="236" class="t-h3" font-size="12.5" fill="#3A5673">轻资产外部协作</text>
-    <text x="136" y="256" class="t-cap" font-size="11.5">配图位：外部内容生态与云服务</text>
+    <text x="136" y="256" class="t-cap" font-size="11.5">配图位：外部内容生态与云基础</text>
 
     <rect x="68" y="292" width="264" height="92" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
     <text x="80" y="314" class="t-tag" font-size="11.5" fill="#2B5B56">已确认边界</text>
     <text x="80" y="336" class="t-muted" font-size="12">• 不自建音频托管与分发链路</text>
-    <text x="80" y="356" class="t-muted" font-size="12">• 尊重既有内容平台与工具链</text>
+    <text x="80" y="356" class="t-muted" font-size="12">• 不引入品牌广告代理与商单</text>
     <text x="80" y="374" class="t-cap" font-size="11">（不虚构未确认的商业合作方）</text>
 
     <rect x="68" y="400" width="264" height="320" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
@@ -90,17 +84,17 @@
     <text x="368" y="172" class="t-h3" font-size="15" fill="#3A5673">关键业务 KA</text>
     <text x="632" y="171" text-anchor="end" class="t-cap" font-size="11">Key Activities</text>
 
-    <rect x="368" y="200" width="264" height="92" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <rect x="368" y="200" width="264" height="96" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
     <text x="380" y="220" class="t-tag" font-size="11.5" fill="#2B5B56">已确认方向（P0 基础）</text>
-    <text x="380" y="241" class="t-muted" font-size="12">• 跨来源片段收藏与定位维护</text>
+    <text x="380" y="241" class="t-muted" font-size="12">• 跨平台解析、锚点维护与失效处理</text>
     <text x="380" y="260" class="t-muted" font-size="12">• 作品级与片段级讨论组织</text>
-    <text x="380" y="279" class="t-muted" font-size="12">• 基本社区规范、举报与内容治理</text>
+    <text x="380" y="279" class="t-muted" font-size="12">• P0 不可延期的基本社区治理</text>
 
-    <rect x="368" y="304" width="264" height="120" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="500" y="332" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
-    <text x="382" y="358" class="t-cap" font-size="11.5">• 最终关键业务条目与优先级</text>
-    <text x="382" y="380" class="t-cap" font-size="11.5">• 社区冷启动与治理执行方式</text>
-    <text x="382" y="402" class="t-cap" font-size="11.5">• 配图位：业务流程简图</text>
+    <rect x="368" y="308" width="264" height="116" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="500" y="334" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
+    <text x="382" y="360" class="t-cap" font-size="11.5">• 最终关键业务条目与优先级</text>
+    <text x="382" y="382" class="t-cap" font-size="11.5">• 社区冷启动与治理执行方式</text>
+    <text x="382" y="404" class="t-cap" font-size="11.5">• 配图位：解析与治理简图</text>
   </g>
 
   <!-- KR -->
@@ -111,19 +105,19 @@
     <text x="368" y="472" class="t-h3" font-size="15" fill="#3A5673">核心资源 KR</text>
     <text x="632" y="471" text-anchor="end" class="t-cap" font-size="11">Key Resources</text>
 
-    <rect x="368" y="500" width="264" height="82" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <rect x="368" y="500" width="264" height="86" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
     <text x="380" y="520" class="t-tag" font-size="11.5" fill="#2B5B56">已确认方向</text>
-    <text x="380" y="541" class="t-muted" font-size="12">• 来源定位索引与双空间数据架构</text>
-    <text x="380" y="560" class="t-muted" font-size="12">• 属支撑条件，尚未形成独占资产</text>
+    <text x="380" y="541" class="t-muted" font-size="12">• 跨媒介锚点索引与双空间架构</text>
+    <text x="380" y="560" class="t-muted" font-size="12">• 跨平台“最后一跳”仍需工程验证</text>
 
-    <rect x="368" y="594" width="264" height="130" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="500" y="622" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
-    <text x="382" y="648" class="t-cap" font-size="11.5">• 技术/数据/社区核心资源清单</text>
-    <text x="382" y="670" class="t-cap" font-size="11.5">• 明确不拥有：自有音频库与播放器</text>
-    <text x="382" y="692" class="t-cap" font-size="11.5">• 配图位：索引与资产简图</text>
+    <rect x="368" y="598" width="264" height="126" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="500" y="624" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
+    <text x="382" y="650" class="t-cap" font-size="11.5">• 技术/数据/社区核心资源清单</text>
+    <text x="382" y="672" class="t-cap" font-size="11.5">• 明确不拥有：自有音频库与播放器</text>
+    <text x="382" y="694" class="t-cap" font-size="11.5">• 配图位：索引与资产简图</text>
   </g>
 
-  <!-- VP (Strict P0 vs P1) -->
+  <!-- VP -->
   <g id="bmc-vp">
     <rect x="652" y="144" width="296" height="596" rx="10" fill="#FFFFFF" stroke="#B85A3A" stroke-width="2.2" filter="url(#soft-shadow)"/>
     <rect x="652" y="144" width="296" height="44" rx="10" fill="#FDF2EE"/>
@@ -131,32 +125,33 @@
     <text x="668" y="172" class="t-h3" font-size="15.5" fill="#B85A3A">价值主张 VP（核心）</text>
     <text x="932" y="171" text-anchor="end" class="t-cap" font-size="11">Value Propositions</text>
 
-    <rect x="668" y="202" width="264" height="142" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
-    <text x="682" y="224" class="t-h3" font-size="13.5" fill="#2B5B56">① 个人收藏室（P0 独立可用）</text>
-    <text x="682" y="247" class="t-muted" font-size="12">• 跨来源片段收藏与出处定位</text>
-    <text x="682" y="266" class="t-muted" font-size="12">• 原文与个人理解分开记录</text>
-    <text x="682" y="285" class="t-muted" font-size="12">• 轻量独立随记与札记</text>
-    <text x="682" y="304" class="t-muted" font-size="12">• 检索、回顾、导出与回到原内容</text>
-    <text x="682" y="330" class="t-cap" font-size="11" fill="#2B5B56">默认私密 · 非通用重型笔记软件</text>
+    <rect x="668" y="200" width="264" height="138" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
+    <text x="682" y="222" class="t-h3" font-size="13.5" fill="#2B5B56">① 个人收藏室（P0 独立可用）</text>
+    <text x="682" y="244" class="t-muted" font-size="12">• 减少跨工具搬运与出处丢失</text>
+    <text x="682" y="263" class="t-muted" font-size="12">• 原文、出处与个人理解分开记录</text>
+    <text x="682" y="282" class="t-muted" font-size="12">• 轻量独立随记，随时找回与导出</text>
+    <text x="682" y="302" class="t-cap" font-size="11" fill="#2B5B56">默认私密 · 不替代重型专业笔记</text>
+    <text x="682" y="320" class="t-cap" font-size="11" fill="#2B5B56">对应 M4 断点 1、2（捕捉与出处）</text>
 
-    <rect x="668" y="356" width="264" height="156" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
-    <text x="682" y="378" class="t-h3" font-size="13.5" fill="#B85A3A">② 内容社区（P0 直接进入）</text>
-    <text x="682" y="401" class="t-muted" font-size="12">• 无需先记笔记即可直接浏览交流</text>
-    <text x="682" y="420" class="t-muted" font-size="12">• 作品级综合讨论 + 片段级讨论</text>
-    <text x="682" y="439" class="t-muted" font-size="12">• 围绕具体上下文提问与回复</text>
-    <text x="682" y="460" class="t-cap" font-size="11.5" fill="#3A5673">• P1 深化：多层级浏览、按需创建</text>
-    <text x="692" y="476" class="t-cap" font-size="11.5" fill="#3A5673">与上级聚合，减少碎片化</text>
-    <text x="682" y="498" class="t-cap" font-size="11" fill="#B85A3A">不含粉丝关注流、私信与泛娱乐流</text>
+    <rect x="668" y="350" width="264" height="154" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
+    <text x="682" y="372" class="t-h3" font-size="13.5" fill="#B85A3A">② 内容社区（P0 直接进入）</text>
+    <text x="682" y="394" class="t-muted" font-size="12">• 不必先记笔记即可直接浏览交流</text>
+    <text x="682" y="413" class="t-muted" font-size="12">• 作品级综合讨论 + 片段级讨论</text>
+    <text x="682" y="432" class="t-muted" font-size="12">• 围绕具体上下文，减少噪声</text>
+    <text x="682" y="454" class="t-cap" font-size="11.5" fill="#3A5673">• P1 深化：多层级浏览、按需创建</text>
+    <text x="692" y="470" class="t-cap" font-size="11.5" fill="#3A5673">与上级聚合，避免讨论零散</text>
+    <text x="682" y="492" class="t-cap" font-size="11" fill="#B85A3A">不含粉丝关注流、私信与泛娱乐流</text>
 
-    <rect x="668" y="524" width="264" height="84" rx="8" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2"/>
-    <text x="682" y="546" class="t-h3" font-size="13" fill="#3A5673">③ 两个空间的自主连接（P0）</text>
-    <text x="682" y="568" class="t-muted" font-size="12">• 愿意时将个人收藏分享到社区</text>
-    <text x="682" y="588" class="t-muted" font-size="12">• 将讨论收藏到个人收藏室并留入口</text>
+    <rect x="668" y="516" width="264" height="90" rx="8" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2"/>
+    <text x="682" y="538" class="t-h3" font-size="13" fill="#3A5673">③ 双空间连接（对应 M4 断点 5）</text>
+    <text x="682" y="560" class="t-muted" font-size="12">• 愿意时将个人收藏分享到社区</text>
+    <text x="682" y="579" class="t-muted" font-size="12">• 将讨论收藏到个人收藏室并留入口</text>
+    <text x="682" y="598" class="t-cap" font-size="11" fill="#3A5673">核心机会在“衔接”，不在单点堆功能</text>
 
-    <rect x="668" y="620" width="264" height="104" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="800" y="648" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布校准]</text>
-    <text x="682" y="674" class="t-cap" font-size="11.5">• 对应两类客户细分的最终价值主张</text>
-    <text x="682" y="694" class="t-cap" font-size="11.5">  精确文案与 M2 证据复核结论</text>
+    <rect x="668" y="618" width="264" height="106" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="800" y="646" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布校准]</text>
+    <text x="682" y="672" class="t-cap" font-size="11.5">• 最终价值主张精炼表述</text>
+    <text x="682" y="692" class="t-cap" font-size="11.5">• M2 阶段二客户侧证据复核结论</text>
   </g>
 
   <!-- CR -->
@@ -175,8 +170,8 @@
     <rect x="968" y="298" width="264" height="126" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
     <text x="1100" y="326" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
     <text x="982" y="352" class="t-cap" font-size="11.5">• 对应两类客户的关系维系机制</text>
-    <text x="982" y="374" class="t-cap" font-size="11.5">• 社区规范/举报/申诉与留存机制</text>
-    <text x="982" y="396" class="t-cap" font-size="11.5">• 配图位：关系与隐私控制简图</text>
+    <text x="982" y="374" class="t-cap" font-size="11.5">• 社区规范/举报/申诉与留存预期</text>
+    <text x="982" y="396" class="t-cap" font-size="11.5">• 配图位：隐私控制与治理简图</text>
   </g>
 
   <!-- CH -->
@@ -194,12 +189,12 @@
 
     <rect x="968" y="584" width="264" height="140" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
     <text x="1100" y="612" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
-    <text x="982" y="638" class="t-cap" font-size="11.5">• 获客触达方式（作品分享链等）</text>
-    <text x="982" y="660" class="t-cap" font-size="11.5">• 产品承载端（Web/移动/扩展等）</text>
+    <text x="982" y="638" class="t-cap" font-size="11.5">• 获客触达方式（链接分享/作品页等）</text>
+    <text x="982" y="660" class="t-cap" font-size="11.5">• 产品承载端（降低安装门槛，回应 U06）</text>
     <text x="982" y="682" class="t-cap" font-size="11.5">• 配图位：多端触达与导入简图</text>
   </g>
 
-  <!-- CS -->
+  <!-- CS (Synced with M2 PR #27 & M4 PR #23) -->
   <g id="bmc-cs">
     <rect x="1252" y="144" width="296" height="596" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
     <rect x="1252" y="144" width="296" height="44" rx="10" fill="#FDF2EE"/>
@@ -207,30 +202,33 @@
     <text x="1268" y="172" class="t-h3" font-size="15" fill="#B85A3A">客户细分 CS</text>
     <text x="1532" y="171" text-anchor="end" class="t-cap" font-size="11">Customer Segments</text>
 
-    <rect x="1268" y="202" width="264" height="144" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
-    <text x="1282" y="224" class="t-h3" font-size="13" fill="#2B5B56">群体一：个人收藏与思考型</text>
-    <text x="1282" y="246" class="t-muted" font-size="12">• 常消费播客、书籍与长文章</text>
-    <text x="1282" y="266" class="t-muted" font-size="12">• 希望低成本留住片段与出处</text>
-    <text x="1282" y="286" class="t-muted" font-size="12">• 重视日后检索、回顾与复用</text>
-    <text x="1282" y="314" class="t-cap" font-size="11" fill="#2B5B56">初步按行为划分 · 待 M2 移情图复核</text>
+    <rect x="1268" y="200" width="264" height="148" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
+    <text x="1282" y="222" class="t-h3" font-size="13" fill="#2B5B56">群体一：个人收藏与思考型</text>
+    <text x="1282" y="244" class="t-muted" font-size="12">• 行为证据较直接（U03/05/06/07）</text>
+    <text x="1282" y="264" class="t-muted" font-size="12">• 想少步骤留住片段、出处与想法</text>
+    <text x="1282" y="284" class="t-muted" font-size="12">• 更可能是留存与付费验证起点</text>
+    <text x="1282" y="310" class="t-cap" font-size="11" fill="#2B5B56">反例：部分人现有笔记已够用（U02）</text>
+    <text x="1282" y="328" class="t-cap" font-size="11" fill="#2B5B56">详见配图：assets/customer-segments.svg</text>
 
-    <rect x="1268" y="360" width="264" height="144" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
+    <rect x="1268" y="360" width="264" height="148" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
     <text x="1282" y="382" class="t-h3" font-size="13" fill="#B85A3A">群体二：内容交流与共鸣型</text>
-    <text x="1282" y="404" class="t-muted" font-size="12">• 易被具体作品或片段触动</text>
-    <text x="1282" y="424" class="t-muted" font-size="12">• 希望围绕具体上下文交流共鸣</text>
-    <text x="1282" y="444" class="t-muted" font-size="12">• 愿意留存有启发的讨论记录</text>
-    <text x="1282" y="472" class="t-cap" font-size="11" fill="#B85A3A">初步按行为划分 · 待 M2 移情图复核</text>
+    <text x="1282" y="404" class="t-muted" font-size="12">• 兼含低负担浏览者与即时共鸣者</text>
+    <text x="1282" y="424" class="t-muted" font-size="12">• 围绕作品/片段看不同看法与回应</text>
+    <text x="1282" y="444" class="t-muted" font-size="12">• 同一个人可按情境在两类间切换</text>
+    <text x="1282" y="470" class="t-cap" font-size="11" fill="#B85A3A">反例：浏览≠发帖，迁移意愿待验证</text>
+    <text x="1282" y="488" class="t-cap" font-size="11" fill="#B85A3A">运营预期保守，但不移出 P0</text>
 
-    <rect x="1268" y="518" width="264" height="206" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="1400" y="546" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M2 复核 &amp; M1 冻结]</text>
-    <text x="1282" y="574" class="t-cap" font-size="11.5">• 最终客户细分边界与不服务对象</text>
-    <text x="1282" y="596" class="t-cap" font-size="11.5">  （如：首版不引入品牌广告主）</text>
-    <text x="1282" y="622" class="t-cap" font-size="11.5">• 证据边界：8 份真实访谈仅作</text>
-    <text x="1282" y="642" class="t-cap" font-size="11.5">  定性线索，不推算总体市场比例</text>
-    <text x="1282" y="672" class="t-cap" font-size="11.5">• 配图位：两类典型人物简画</text>
+    <rect x="1268" y="520" width="264" height="204" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="1400" y="546" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">明确不服务 &amp; 待 M1 冻结</text>
+    <text x="1282" y="574" class="t-muted" font-size="11.5">• 不做：纯消费者、泛娱乐粉丝社交、</text>
+    <text x="1294" y="592" class="t-muted" font-size="11.5">专业文献管理（Zotero 类）</text>
+    <text x="1282" y="618" class="t-cap" font-size="11.5">• 已对齐 M2 移情图（PR #27）与</text>
+    <text x="1294" y="636" class="t-cap" font-size="11.5">M4 机会分析 v1.1（PR #23）</text>
+    <text x="1282" y="662" class="t-cap" font-size="11.5">• 8 份访谈仅作定性线索，不推比例</text>
+    <text x="1282" y="686" class="t-cap" font-size="11.5">• [待 M1 冻结画布最终确认]</text>
   </g>
 
-  <!-- C$ -->
+  <!-- C$ (Synced with M4 §6.3) -->
   <g id="bmc-cs-cost">
     <rect x="52" y="744" width="746" height="252" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
     <rect x="52" y="744" width="746" height="42" rx="10" fill="#EFF3F8"/>
@@ -238,23 +236,23 @@
     <text x="68" y="771" class="t-h3" font-size="15" fill="#3A5673">成本结构 C$</text>
     <text x="782" y="770" text-anchor="end" class="t-cap" font-size="11">Cost Structure</text>
 
-    <rect x="68" y="798" width="346" height="182" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="82" y="820" class="t-tag" font-size="12" fill="#2B5B56">已确认蓝海成本取舍</text>
-    <text x="82" y="844" class="t-muted" font-size="12.5">• 删减：自有音频大文件存储与播放带宽</text>
-    <text x="82" y="866" class="t-muted" font-size="12.5">• 消减：首版自研重型 AI 转录与推荐算力</text>
-    <text x="82" y="888" class="t-muted" font-size="12.5">• 必含：文本/索引存储、来源解析与同步</text>
-    <text x="82" y="910" class="t-muted" font-size="12.5">• 必含：P0 社区规范、审核治理与版权合规</text>
+    <rect x="68" y="798" width="366" height="182" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="82" y="820" class="t-tag" font-size="12" fill="#2B5B56">已对齐成本重心转移（M4 §6.3）</text>
+    <text x="82" y="844" class="t-muted" font-size="12.5">• 省掉最大项：音频原生托管、CDN 带宽与内容采购</text>
+    <text x="82" y="866" class="t-muted" font-size="12.5">• 新增重点项：跨平台解析、锚点维护与失效处理</text>
+    <text x="82" y="888" class="t-muted" font-size="12.5">• P0 不可延期：社区规范、举报与内容治理成本</text>
+    <text x="82" y="910" class="t-muted" font-size="12.5">• 规模特征：带宽不线性暴涨，解析与治理随规模升</text>
     <text x="82" y="942" class="t-cap" font-size="11.5" fill="#2B5B56">原则：无实际运营数据，不编造具体成本金额</text>
 
-    <rect x="428" y="798" width="354" height="182" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="605" y="828" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
-    <text x="444" y="856" class="t-cap" font-size="12">• 固定成本与可变成本结构说明</text>
-    <text x="444" y="880" class="t-cap" font-size="12">• 社区冷启动与治理投入边界</text>
-    <text x="444" y="904" class="t-cap" font-size="12">• 成本驱动 / 价值驱动取向定性</text>
-    <text x="444" y="934" class="t-cap" font-size="11.5" fill="#7B848E">• 配图位：轻重资产对比简图</text>
+    <rect x="448" y="798" width="334" height="182" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="615" y="828" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布填充]</text>
+    <text x="464" y="856" class="t-cap" font-size="12">• 固定成本与可变成本结构说明</text>
+    <text x="464" y="880" class="t-cap" font-size="12">• 社区冷启动与治理投入边界</text>
+    <text x="464" y="904" class="t-cap" font-size="12">• 成本驱动 / 价值驱动取向定性</text>
+    <text x="464" y="934" class="t-cap" font-size="11.5" fill="#7B848E">• 配图位：播放带宽 vs 解析治理对比</text>
   </g>
 
-  <!-- R$ -->
+  <!-- R$ (Synced with M4 §6.1–6.2 & M2) -->
   <g id="bmc-rs">
     <rect x="802" y="744" width="746" height="252" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
     <rect x="802" y="744" width="746" height="42" rx="10" fill="#FDF2EE"/>
@@ -262,23 +260,23 @@
     <text x="818" y="771" class="t-h3" font-size="15" fill="#B85A3A">收入来源 R$</text>
     <text x="1532" y="770" text-anchor="end" class="t-cap" font-size="11">Revenue Streams</text>
 
-    <rect x="818" y="798" width="366" height="182" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="832" y="820" class="t-tag" font-size="12" fill="#2B5B56">已确认商业模式基线（待验证假设）</text>
-    <text x="832" y="844" class="t-muted" font-size="12.5">• 免费层：基础收藏、轻量随记、社区浏览、</text>
-    <text x="844" y="864" class="t-muted" font-size="12.5">作品/片段级讨论回复、收藏讨论到收藏室</text>
-    <text x="832" y="888" class="t-muted" font-size="12.5">• 个人会员候选权益：高级跨源检索、</text>
-    <text x="844" y="908" class="t-muted" font-size="12.5">跨设备同步、批量导出、更大归档空间</text>
-    <text x="832" y="942" class="t-cap" font-size="11.5" fill="#2B5B56">严格边界：定价、付费率与收入均待验证，不虚构数字</text>
+    <rect x="818" y="798" width="386" height="182" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+    <text x="832" y="820" class="t-tag" font-size="12" fill="#2B5B56">已对齐收入边界（M4 §6.1–6.2 · 待验证假设）</text>
+    <text x="832" y="844" class="t-muted" font-size="12.5">• 免费层：P0 双空间基础收藏、随记、讨论与收藏讨论</text>
+    <text x="832" y="866" class="t-muted" font-size="12.5">• 个人会员候选：高级跨源检索、跨端同步、批量导出、空间</text>
+    <text x="832" y="888" class="t-muted" font-size="12.5">• 明确不进入：付费内容分成、听众赞赏、品牌广告/商单</text>
+    <text x="832" y="912" class="t-cap" font-size="11.5" fill="#2B5B56">• 竞品价格仅作历史参考，不构成本方案定价约束</text>
+    <text x="832" y="932" class="t-cap" font-size="11.5" fill="#2B5B56">• M2 提示：认可功能≠愿意付费，定价与转化率待验证</text>
 
-    <rect x="1198" y="798" width="334" height="182" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
-    <text x="1365" y="828" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结画布 &amp; M4 口径对齐]</text>
-    <text x="1214" y="856" class="t-cap" font-size="12">• M1 冻结版免费/会员最终权益边界</text>
-    <text x="1214" y="880" class="t-cap" font-size="12">• M4 市场潜力估算（事实与假设分离）</text>
-    <text x="1214" y="904" class="t-cap" font-size="12">• 定价验证路径说明</text>
-    <text x="1214" y="934" class="t-cap" font-size="11.5" fill="#7B848E">• 配图位：免费层 + 会员层分层简图</text>
+    <rect x="1218" y="798" width="314" height="182" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="1375" y="828" text-anchor="middle" class="t-tag" font-size="12" fill="#7D766D">[待 M1 冻结 &amp; M4 阶段二]</text>
+    <text x="1234" y="856" class="t-cap" font-size="12">• M1 冻结版免费/会员最终权益</text>
+    <text x="1234" y="880" class="t-cap" font-size="12">• M4 阶段二 TAM/SAM/SOM 口径</text>
+    <text x="1234" y="904" class="t-cap" font-size="12">  （区分用户规模与付费用户数）</text>
+    <text x="1234" y="934" class="t-cap" font-size="11.5" fill="#7B848E">• 配图位：免费层 + 会员层分层图</text>
   </g>
 
   <!-- Footer -->
-  <text x="52" y="1026" class="t-cap" font-size="12">版本说明：本文件依据 Project Brief v3.1、DEC-012 与 DEC-013 绘制（草稿 v0.2）。在 M1 冻结 business-model-canvas.md 前，所有虚线槽位保持待填充状态。</text>
-  <text x="52" y="1046" class="t-cap" font-size="11.5">视频呈现提示：主视频（≤8 分钟）按叙事顺序逐模块展开并配合业务图形，预留约 4 分 40 秒讲清九模块商业模式及模块间联系。</text>
+  <text x="52" y="1026" class="t-cap" font-size="12">版本说明：本文件依据 main（7be994e）、Project Brief v3.1、M2 移情图（PR #27）与 M4 商业机会分析 v1.1（PR #23）更新为草稿 v0.3；在 M1 冻结画布前，虚线槽位保持待填充。</text>
+  <text x="52" y="1046" class="t-cap" font-size="11.5">视频呈现提示：主视频（7 分 20 秒，≤8 分钟）预留 4 分 40 秒按叙事顺序逐模块配图讲清九模块及模块间联系。</text>
 </svg>

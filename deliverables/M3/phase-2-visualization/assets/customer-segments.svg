@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960">
+
+  <defs>
+    <style>
+      .t-title { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-sub { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-h2 { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
+      .t-h3 { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; fill: #1E2429; }
+      .t-body { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #1E2429; }
+      .t-muted { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
+      .t-cap { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #7B848E; }
+      .t-tag { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; }
+    </style>
+    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3A5673"/>
+    </marker>
+    <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="960" fill="#FAF8F4"/>
+
+  <!-- Header -->
+  <text x="64" y="66" class="t-title" font-size="30">两类典型客户示意：按当次任务划分，而非人群标签</text>
+  <text x="64" y="98" class="t-sub" font-size="15">同一个人会在不同情境下切换两种状态——有时只想安静留住想法，有时想围绕某段内容看看别人的理解</text>
+  
+    <rect x="1366" y="44" width="170" height="30" rx="15.0" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
+    <text x="1451.0" y="63.2" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">两类典型客户示意</text>
+    
+  <line x1="64" y1="120" x2="1536" y2="120" stroke="#E5DFD3" stroke-width="1.2"/>
+
+  <!-- Left Card: 个人收藏与思考型 -->
+  <rect x="64" y="148" width="690" height="584" rx="14" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="2" filter="url(#soft-shadow)"/>
+  <rect x="64" y="148" width="690" height="88" rx="14" fill="#EEF5F4"/>
+  <rect x="64" y="220" width="690" height="16" fill="#EEF5F4"/>
+  <line x1="64" y1="236" x2="754" y2="236" stroke="#B8D3CF" stroke-width="1"/>
+
+  <!-- Minimalist line avatar icon (Book + Pen) -->
+  <g transform="translate(94, 168)">
+    <circle cx="24" cy="24" r="23" fill="#FFFFFF" stroke="#B8D3CF" stroke-width="1.5"/>
+    <circle cx="24" cy="18" r="7" fill="none" stroke="#2B5B56" stroke-width="1.8"/>
+    <path d="M12 36 C12 29, 36 29, 36 36" fill="none" stroke="#2B5B56" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="158" y="190" class="t-h2" font-size="22" fill="#2B5B56">群体一：个人收藏与思考型</text>
+  <text x="158" y="216" class="t-muted" font-size="13">核心任务：把值得保留的内容与个人理解顺手记下，日后找得回</text>
+  
+    <rect x="604" y="176" width="128" height="28" rx="14.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
+    <text x="668.0" y="194.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">对应：个人收藏室</text>
+    
+
+  <!-- Rows inside Left Card -->
+  <rect x="92" y="256" width="634" height="86" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="282" class="t-h3" font-size="14" fill="#2B5B56">触发情境与常见做法</text>
+  <text x="112" y="306" class="t-body" font-size="13">• 听播客、读专业书或文章时被触动，习惯独自琢磨、慢慢消化</text>
+  <text x="112" y="328" class="t-muted" font-size="12.5">• 目前常靠备忘录、OneNote、WPS、平台收藏或截图应付</text>
+
+  <rect x="92" y="356" width="634" height="106" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="112" y="382" class="t-h3" font-size="14" fill="#1E2429">主要痛点与摩擦</text>
+  <text x="112" y="406" class="t-body" font-size="13">• 切换软件记笔记会打断当下灵感，补链接或配图觉得麻烦</text>
+  <text x="112" y="428" class="t-body" font-size="13">• 跨平台攒多了之后旧记录杂乱，出处和自己的想法容易分家</text>
+  <text x="112" y="450" class="t-muted" font-size="12.5">• 抵触复杂字段、重复整理和把全部旧笔记迁进新工具</text>
+
+  <rect x="92" y="476" width="634" height="94" rx="10" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
+  <text x="112" y="502" class="t-h3" font-size="14" fill="#2B5B56">期望获得的体验</text>
+  <text x="112" y="526" class="t-body" font-size="13">• 少点几步就能留住片段、出处和一句自己的话，也支持独立随记</text>
+  <text x="112" y="548" class="t-body" font-size="13">• 过几周再翻看，一眼明白当时为什么记，且默认私密不强迫公开</text>
+
+  <rect x="92" y="586" width="634" height="124" rx="10" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="112" y="612" class="t-h3" font-size="13.5" fill="#7D766D">必须保留的反向提醒（不夸大痛点）</text>
+  <text x="112" y="636" class="t-muted" font-size="12.5">• 并非所有记录者都回找困难：已有稳定笔记流或朋友圈搜索的用户觉得够用</text>
+  <text x="112" y="658" class="t-muted" font-size="12.5">• 偶尔记录时，专门装一个新 App 会被觉得“小题大做”</text>
+  <text x="112" y="680" class="t-muted" font-size="12.5">• 认可保存与出处功能，不等于愿意迁移或为会员付费（均待验证）</text>
+
+  <!-- Right Card: 内容交流与共鸣型 -->
+  <rect x="846" y="148" width="690" height="584" rx="14" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="2" filter="url(#soft-shadow)"/>
+  <rect x="846" y="148" width="690" height="88" rx="14" fill="#FDF2EE"/>
+  <rect x="846" y="220" width="690" height="16" fill="#FDF2EE"/>
+  <line x1="846" y1="236" x2="1536" y2="236" stroke="#E6C1B3" stroke-width="1"/>
+
+  <!-- Minimalist line avatar icon (Two people / dialogue) -->
+  <g transform="translate(876, 168)">
+    <circle cx="24" cy="24" r="23" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1.5"/>
+    <circle cx="18" cy="19" r="5.5" fill="none" stroke="#B85A3A" stroke-width="1.7"/>
+    <path d="M9 35 C9 29, 27 29, 27 35" fill="none" stroke="#B85A3A" stroke-width="1.7" stroke-linecap="round"/>
+    <circle cx="31" cy="17" r="4.5" fill="none" stroke="#B85A3A" stroke-width="1.5"/>
+    <path d="M26 32 C28 27, 39 27, 40 33" fill="none" stroke="#B85A3A" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+  <text x="940" y="190" class="t-h2" font-size="22" fill="#B85A3A">群体二：内容交流与共鸣型</text>
+  <text x="940" y="216" class="t-muted" font-size="13">核心任务：围绕感兴趣的作品或片段看不同看法、表达感受并获得回应</text>
+  
+    <rect x="1386" y="176" width="128" height="28" rx="14.0" fill="#B85A3A" stroke="#B85A3A" stroke-width="1"/>
+    <text x="1450.0" y="194.2" text-anchor="middle" class="t-tag" font-size="12" fill="#FFFFFF">对应：内容社区</text>
+    
+
+  <!-- Rows inside Right Card -->
+  <rect x="874" y="256" width="634" height="86" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="894" y="282" class="t-h3" font-size="14" fill="#B85A3A">触发情境与常见做法</text>
+  <text x="894" y="306" class="t-body" font-size="13">• 既包括爱逛观点、表达欲不强的浏览者，也包括被片段触动想立刻聊的人</text>
+  <text x="894" y="328" class="t-muted" font-size="12.5">• 目前常在原平台评论区留言、截图发微信/QQ 或找朋友线下聊</text>
+
+  <rect x="874" y="356" width="634" height="106" rx="10" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
+  <text x="894" y="382" class="t-h3" font-size="14" fill="#1E2429">主要痛点与摩擦</text>
+  <text x="894" y="406" class="t-body" font-size="13">• 泛社交平台噪声大，熟人聊天有时收不到认真回应</text>
+  <text x="894" y="428" class="t-body" font-size="13">• 截图分享脱离原文上下文，讨论留在原平台后很难再找回</text>
+  <text x="894" y="450" class="t-muted" font-size="12.5">• 情绪共鸣窗口短，若新社区人少或回应慢，容易流失动力</text>
+
+  <rect x="874" y="476" width="634" height="94" rx="10" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
+  <text x="894" y="502" class="t-h3" font-size="14" fill="#B85A3A">期望获得的体验</text>
+  <text x="894" y="526" class="t-body" font-size="13">• 不用先写笔记就能直接进入作品或片段讨论，低负担看懂别人怎么想</text>
+  <text x="894" y="548" class="t-body" font-size="13">• 遇到懂同一段内容的人并产生回应，有需要时把好讨论存回收藏室</text>
+
+  <rect x="874" y="586" width="634" height="124" rx="10" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="894" y="612" class="t-h3" font-size="13.5" fill="#7D766D">必须保留的反向提醒（不预设社区热启动）</text>
+  <text x="894" y="636" class="t-muted" font-size="12.5">• 浏览者不等于发帖者：很多人只看观点就能获得价值</text>
+  <text x="894" y="658" class="t-muted" font-size="12.5">• 瞬时共鸣不等于持续参与陌生人社群，熟人渠道仍具强替代性</text>
+  <text x="894" y="680" class="t-muted" font-size="12.5">• 新社区迁移意愿与“收藏讨论”的长期回访价值均待后续验证</text>
+
+  <!-- Center bidirectional badge between the two cards -->
+  <rect x="762" y="388" width="76" height="118" rx="10" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2"/>
+  <text x="800" y="418" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">同一用户</text>
+  <text x="800" y="440" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">按情境</text>
+  <text x="800" y="462" text-anchor="middle" class="t-tag" font-size="12" fill="#3A5673">自由切换</text>
+  <text x="800" y="490" text-anchor="middle" class="t-tag" font-size="15" fill="#3A5673">↔</text>
+
+  <!-- Bottom Bar: Non-target users & evidence note -->
+  <rect x="64" y="756" width="1472" height="142" rx="12" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.2"/>
+  <text x="92" y="788" class="t-h3" font-size="15" fill="#1E2429">明确不服务的人群与设计边界</text>
+  <rect x="92" y="804" width="446" height="72" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+  <text x="110" y="828" class="t-h3" font-size="13" fill="#7D766D">1. 纯内容消费者</text>
+  <text x="110" y="852" class="t-muted" font-size="12.5">只需要收听或阅读、既不想保存也不想交流的用户</text>
+
+  <rect x="562" y="804" width="464" height="72" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+  <text x="580" y="828" class="t-h3" font-size="13" fill="#7D766D">2. 泛娱乐与强关系社交用户</text>
+  <text x="580" y="852" class="t-muted" font-size="12.5">以粉丝数、关注流、私信交友或娱乐刷屏为核心诉求</text>
+
+  <rect x="1050" y="804" width="458" height="72" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
+  <text x="1068" y="828" class="t-h3" font-size="13" fill="#7D766D">3. 重型学术文献管理用户</text>
+  <text x="1068" y="852" class="t-muted" font-size="12.5">需要 Zotero 类专业引文排版或复杂知识图谱的科研场景</text>
+
+  <text x="64" y="932" class="t-cap" font-size="12">说明：本图依据 M2《两类典型客户移情图》《客户洞察、需求差异与反向证据》（PR #27）及 M4《客户与商业机会初步分析》v1.1（PR #23）整理；基于 8 份真实访谈定性线索（U01–U08），不推算总体市场比例。</text>
+</svg>
