@@ -2,7 +2,7 @@
 
 > 项目仓库：zhengjiahong-ai/deep-content-community  
 > 项目负责人：M1  
-> 当前任务：产品设计与商业模式大作业  
+> 当前任务：Phase 2 商业模式构建与视觉化表达（Phase 1 已验收）  
 > 官方提交期限：2026-12-28 20:00（北京时间）  
 > 内部推进：按交付物和阶段验收推进，不设成员内部硬截止。
 
@@ -19,6 +19,9 @@
 本阶段承接上一阶段竞品与商业模式评估报告，按教师要求完成六种设计方法。
 
 ## 2. 当前阶段任务
+
+- [阶段一验收与冻结记录](deliverables/M1/phase-1-ideation/phase-1-acceptance.md)（2026-12-08，PASS）
+- [九模块商业模式画布 v0.1](deliverables/M1/phase-2-business-model/business-model-canvas.md) / [商业模式说明 v0.1](deliverables/M1/phase-2-business-model/business-model-explanation.md)：M1 工作稿，供 M2 客户侧复核、M3 视觉化及 M4 市场潜力估算并行使用。
 
 六项交付：
 1. 客户洞察：两个典型客户群体及两张移情图；
