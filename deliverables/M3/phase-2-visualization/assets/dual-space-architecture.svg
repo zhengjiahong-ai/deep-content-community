@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="360" viewBox="0 0 920 360" fill="none">
+  <rect width="920" height="360" rx="20" fill="#FAF7F2" />
+  <rect x="290" y="24" width="340" height="58" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4" />
+  <text x="460" y="50" text-anchor="middle" fill="#1E293B" font-size="18" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">同一段内容 · 共享来源出处</text>
+  <text x="460" y="70" text-anchor="middle" fill="#D97706" font-size="13" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">播客时间点 · 书籍页码 · 长文段落</text>
+  <path d="M 460 82 L 460 108 L 210 108 L 210 132" stroke="#2563EB" stroke-width="2.6" />
+  <path d="M 460 82 L 460 108 L 710 108 L 710 132" stroke="#0D9488" stroke-width="2.6" />
+  <rect x="44" y="134" width="332" height="196" rx="18" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.6" />
+  <text x="210" y="176" text-anchor="middle" fill="#2563EB" font-size="24" font-weight="800" font-family="Noto Serif CJK SC, serif">个人收藏室</text>
+  <text x="210" y="214" text-anchor="middle" fill="#1E293B" font-size="15.5" font-weight="600" font-family="Noto Sans CJK SC, sans-serif">默认私密 · 轻量随记 · 保留出处</text>
+  <text x="210" y="244" text-anchor="middle" fill="#475569" font-size="14.5" font-weight="600" font-family="Noto Sans CJK SC, sans-serif">随时检索回顾 · 基础数据免费导出</text>
+  <text x="210" y="298" text-anchor="middle" fill="#2563EB" font-size="14" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">✓ 不参与社交也可独立闭环</text>
+  <path d="M 384 205 L 536 205" stroke="#D97706" stroke-width="3" stroke-dasharray="8 5" />
+  <polyline points="526,197 538,205 526,213" stroke="#D97706" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="460" y="193" text-anchor="middle" fill="#D97706" font-size="13.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">愿意时分享思考 →</text>
+  <path d="M 536 258 L 384 258" stroke="#0D9488" stroke-width="3" stroke-dasharray="8 5" />
+  <polyline points="394,250 382,258 394,266" stroke="#0D9488" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="460" y="282" text-anchor="middle" fill="#0D9488" font-size="13.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">← 收藏有启发的讨论</text>
+  <rect x="544" y="134" width="332" height="196" rx="18" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.6" />
+  <text x="710" y="176" text-anchor="middle" fill="#0D9488" font-size="24" font-weight="800" font-family="Noto Serif CJK SC, serif">内容社区</text>
+  <text x="710" y="214" text-anchor="middle" fill="#1E293B" font-size="15.5" font-weight="600" font-family="Noto Sans CJK SC, sans-serif">围绕作品与具体片段展开交流</text>
+  <text x="710" y="244" text-anchor="middle" fill="#475569" font-size="14.5" font-weight="600" font-family="Noto Sans CJK SC, sans-serif">以共同内容连接 · 静默浏览亦是用户</text>
+  <text x="710" y="298" text-anchor="middle" fill="#0D9488" font-size="14" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">✓ 直接进入阅读讨论，浏览后可安静离开</text>
+</svg>

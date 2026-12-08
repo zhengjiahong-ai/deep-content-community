@@ -1,346 +1,272 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080">
-
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1500" viewBox="0 0 2400 1500" fill="none">
   <defs>
-    <style>
-      .t-title { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
-      .t-sub { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
-      .t-h2 { font-family: 'Noto Serif CJK SC', 'Source Han Serif SC', serif; font-weight: 700; fill: #1E2429; }
-      .t-h3 { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; fill: #1E2429; }
-      .t-body { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #1E2429; }
-      .t-muted { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #525C66; }
-      .t-cap { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 400; fill: #7B848E; }
-      .t-tag { font-family: 'Noto Sans CJK SC', 'Source Han Sans SC', sans-serif; font-weight: 700; }
-    </style>
-    <marker id="arrow-slate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#3A5673"/>
-    </marker>
-    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2B5B56"/>
-    </marker>
-    <marker id="arrow-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#B85A3A"/>
-    </marker>
-    <filter id="soft-shadow" x="-4%" y="-4%" width="108%" height="112%">
-      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#1E2429" flood-opacity="0.06"/>
-    </filter>
+    <pattern id="dotGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="rgba(30,41,59,0.08)" />
+    </pattern>
+    <marker id="arrGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#D97706" /></marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0D9488" /></marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#2563EB" /></marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#DC2626" /></marker>
   </defs>
+  <rect width="2400" height="1500" fill="#FAF7F2" />
+  <rect width="2400" height="1500" fill="url(#dotGrid)" />
 
-  <rect width="1600" height="1080" fill="#FAF8F4"/>
+  <!-- Header -->
+  <g transform="translate(158, 96)">
+    <circle cx="0" cy="0" r="35" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.6" />
+    <path d="M -8 -16 A 17 17 0 0 0 -8 16" fill="none" stroke="#2563EB" stroke-width="4" stroke-linecap="round" />
+    <path d="M -17 -23 A 25 25 0 0 0 -17 23" fill="none" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round" opacity="0.65" />
+    <circle cx="0" cy="0" r="5.8" fill="#D97706" stroke="#1E293B" stroke-width="1.8" />
+    <path d="M 8 -16 A 17 17 0 0 1 8 16" fill="none" stroke="#0D9488" stroke-width="4" stroke-linecap="round" />
+    <path d="M 17 -23 A 25 25 0 0 1 17 23" fill="none" stroke="#0D9488" stroke-width="2.6" stroke-linecap="round" opacity="0.65" />
+  </g>
+  <text x="220" y="96" fill="#1E293B" font-size="44" font-weight="700" font-family="Noto Serif CJK SC, serif">Echo · 商业模式画布（Business Model Canvas）</text>
+  <text x="220" y="134" fill="#475569" font-size="22" font-weight="500" font-family="Noto Sans CJK SC, sans-serif">一段内容在自己心中留下回音，一种思考在他人那里得到回应 · 个人收藏室 + 内容社区</text>
 
-  <!-- Header with Echo Mark -->
+  <rect x="1916" y="56" width="364" height="82" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+  <text x="2258" y="90" text-anchor="end" fill="#1E293B" font-size="18.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">南京大学 · 需求与商业模式创新</text>
+  <text x="2258" y="120" text-anchor="end" fill="#D97706" font-size="17.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">M1 工作稿 v0.1 · 视觉化商业模式定稿</text>
+
+  <!-- Main 9-Module Board Container -->
+  <rect x="132" y="322" width="2160" height="858" rx="22" fill="rgba(30,41,59,0.12)" />
+  <rect x="120" y="310" width="2160" height="858" rx="22" fill="#FFFFFF" stroke="#1E293B" stroke-width="3" />
   
-    <g transform="translate(78,58) scale(0.85)">
-      <circle cx="0" cy="0" r="28" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-      <!-- Left inner arc: 个人收藏室 (松烟青) -->
-      <path d="M -6 -13 A 14 14 0 0 0 -6 13" fill="none" stroke="#2B5B56" stroke-width="3.2" stroke-linecap="round"/>
-      <path d="M -13 -18 A 20 20 0 0 0 -13 18" fill="none" stroke="#2B5B56" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
-      <!-- Center spark: 一段内容 / 一次思考 -->
-      <circle cx="0" cy="0" r="4.2" fill="#1E2429"/>
-      <!-- Right outer echo arcs: 内容社区 (陶土暖橙) -->
-      <path d="M 6 -13 A 14 14 0 0 1 6 13" fill="none" stroke="#B85A3A" stroke-width="3.2" stroke-linecap="round"/>
-      <path d="M 13 -18 A 20 20 0 0 1 13 18" fill="none" stroke="#B85A3A" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+    <g id="bmc-kp">
+      <rect x="146.0" y="336.0" width="407.2" height="602" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+      <text x="166.0" y="376.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">重要合作 KP</text>
+      <rect x="435.2" y="354.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.3" />
+      <text x="485.2" y="372.0" text-anchor="middle" fill="#7C3AED" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">轻资产生态</text>
+      <g transform="translate(186.8, 491.0) scale(1.55)">
+      <circle cx="105" cy="46" r="18" fill="#1E293B" stroke="#7C3AED" stroke-width="2.4" />
+      <text x="105" y="50" text-anchor="middle" fill="#FAF7F2" font-size="11" font-weight="800" font-family="Noto Serif CJK SC, serif">Echo</text>
+      <line x1="56" y1="24" x2="88" y2="38" stroke="#2563EB" stroke-width="1.9" stroke-dasharray="4 3" />
+      <rect x="6" y="10" width="54" height="24" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8" />
+      <text x="33" y="25.5" text-anchor="middle" fill="#2563EB" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">RSS/链接</text>
+      <line x1="56" y1="68" x2="88" y2="54" stroke="#0D9488" stroke-width="1.9" stroke-dasharray="4 3" />
+      <rect x="6" y="58" width="54" height="24" rx="7" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.8" />
+      <text x="33" y="73.5" text-anchor="middle" fill="#0D9488" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">云/搜索</text>
+      <line x1="123" y1="46" x2="148" y2="46" stroke="#7C3AED" stroke-width="1.9" stroke-dasharray="4 3" />
+      <rect x="148" y="28" width="56" height="36" rx="9" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.9" />
+      <text x="176" y="44" text-anchor="middle" fill="#7C3AED" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">创作者</text>
+      <text x="176" y="57" text-anchor="middle" fill="#7C3AED" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">与社群</text>
+    </g>
+      <text x="166.0" y="716" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#7C3AED" font-weight="900">• </tspan>公开链接 / RSS / 授权接口</text>
+<text x="166.0" y="746" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#7C3AED" font-weight="900">• </tspan>云存储 · 搜索 · 支付 · 创作者</text>
     </g>
     
-  <text x="118" y="54" class="t-title" font-size="28">Echo 商业模式画布（九模块完整版 · 对齐 M1 v0.1）</text>
-  <text x="118" y="82" class="t-sub" font-size="14">让每一次思考，都有回音 · 个人收藏室 + 内容社区 · 基线：main 1d250ca / DEC-013 / DEC-014 / DEC-015</text>
-
-  
-    <rect x="1168" y="36" width="174" height="28" rx="14.0" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="1255.0" y="54.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#2B5B56">M1 画布 v0.1 完整视觉稿</text>
-    
-  
-    <rect x="1354" y="36" width="194" height="28" rx="14.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
-    <text x="1451.0" y="54.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#7D766D">课程设计方案 · 经营假设待验</text>
-    
-
-  <!-- Top Side Labels -->
-  <rect x="52" y="104" width="596" height="28" rx="6" fill="#EFF3F8"/>
-  <text x="350" y="123" text-anchor="middle" class="t-tag" font-size="12.5" fill="#3A5673">左侧 · 理性端（基础设施与成本：省音频托管，投跨平台解析与 P0 社区治理）</text>
-
-  <rect x="656" y="104" width="892" height="28" rx="6" fill="#FDF2EE"/>
-  <text x="1102" y="123" text-anchor="middle" class="t-tag" font-size="12.5" fill="#B85A3A">右侧 · 感性端（客户与价值：客户驱动起点 → 供给重组双空间 → 多点驱动联动）</text>
-
-  <!-- ==================== 9-BLOCK STANDARD BMC ==================== -->
-
-  <!-- KP: 重要合作 (x=52, w=296, y=142, h=604) -->
-  <g id="bmc-kp">
-    <rect x="52" y="142" width="296" height="604" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="52" y="142" width="296" height="44" rx="10" fill="#EFF3F8"/>
-    <rect x="52" y="174" width="296" height="12" fill="#EFF3F8"/>
-    <text x="68" y="170" class="t-h3" font-size="15" fill="#3A5673">重要合作 KP</text>
-    <text x="332" y="169" text-anchor="end" class="t-cap" font-size="11">Key Partners</text>
-
-    <!-- Bespoke icon: linked rings -->
-    <rect x="68" y="200" width="264" height="58" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <g transform="translate(84, 215)">
-      <circle cx="12" cy="14" r="9" fill="none" stroke="#3A5673" stroke-width="1.8"/>
-      <circle cx="26" cy="14" r="9" fill="none" stroke="#2B5B56" stroke-width="1.8"/>
+    <g id="bmc-ka">
+      <rect x="571.2" y="336.0" width="407.2" height="292" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+      <text x="591.2" y="376.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">关键业务 KA</text>
+      <rect x="860.4" y="354.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.3" />
+      <text x="910.4" y="372.0" text-anchor="middle" fill="#2563EB" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">双线核心能力</text>
+      <g transform="translate(654.1, 402.0) scale(1.15)">
+      <rect x="6" y="22" width="42" height="44" rx="9" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+      <text x="27" y="48" text-anchor="middle" fill="#D97706" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">导入</text>
+      <path d="M 49 44 L 62 44" stroke="#1E293B" stroke-width="2" />
+      <rect x="58" y="22" width="42" height="44" rx="9" fill="#DBEAFE" stroke="#2563EB" stroke-width="2" />
+      <text x="79" y="48" text-anchor="middle" fill="#2563EB" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">解析</text>
+      <path d="M 101 44 L 114 44" stroke="#1E293B" stroke-width="2" />
+      <rect x="110" y="22" width="42" height="44" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" />
+      <text x="131" y="48" text-anchor="middle" fill="#0D9488" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">找回</text>
+      <path d="M 153 44 L 166 44" stroke="#1E293B" stroke-width="2" />
+      <rect x="162" y="22" width="42" height="44" rx="9" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" />
+      <text x="183" y="48" text-anchor="middle" fill="#DC2626" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">治理</text>
+      <text x="105" y="83" text-anchor="middle" fill="#475569" font-size="10" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">工具打磨 + 讨论组织与失效降级</text>
     </g>
-    <text x="132" y="226" class="t-h3" font-size="12.5" fill="#3A5673">区分“来源依赖”与“候选合作”</text>
-    <text x="132" y="245" class="t-cap" font-size="11">首版不依赖排他内容采购</text>
-
-    <rect x="68" y="270" width="264" height="114" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="82" y="292" class="t-h3" font-size="12.5" fill="#2B5B56">1. 内容来源依赖（非已签约）</text>
-    <text x="82" y="314" class="t-muted" font-size="12">• 公开链接、RSS 与合法授权接口</text>
-    <text x="82" y="334" class="t-muted" font-size="12">• 无接口时优先公开链接 + 手工记录</text>
-    <text x="82" y="354" class="t-muted" font-size="12">• 不复制传播未授权全文或完整音频</text>
-    <text x="82" y="373" class="t-cap" font-size="11" fill="#2B5B56">降低版权与重资产风险</text>
-
-    <rect x="68" y="396" width="264" height="114" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="82" y="418" class="t-h3" font-size="12.5" fill="#1E2429">2. 创作者与兴趣社群（候选）</text>
-    <text x="82" y="440" class="t-muted" font-size="12">• 深度内容创作者、播客主播</text>
-    <text x="82" y="460" class="t-muted" font-size="12">• 读书会与垂直兴趣社群</text>
-    <text x="82" y="480" class="t-muted" font-size="12">• 作用：集中触达与早期主题供给</text>
-    <text x="82" y="499" class="t-cap" font-size="11">合作意愿与形式均待验证</text>
-
-    <rect x="68" y="522" width="264" height="96" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="82" y="544" class="t-h3" font-size="12.5" fill="#1E2429">3. 基础技术服务商（候选）</text>
-    <text x="82" y="566" class="t-muted" font-size="12">• 云存储、全文检索服务商</text>
-    <text x="82" y="586" class="t-muted" font-size="12">• 支付通道与合规安全支持</text>
-    <text x="82" y="605" class="t-cap" font-size="11">具体供应商与费率待核实</text>
-
-    <rect x="68" y="630" width="264" height="98" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="82" y="654" class="t-tag" font-size="11.5" fill="#7D766D">明确不引入</text>
-    <text x="82" y="676" class="t-muted" font-size="12">• 品牌广告主与商单代理机构</text>
-    <text x="82" y="696" class="t-muted" font-size="12">• 重资产音频托管分发链路</text>
-    <text x="82" y="716" class="t-cap" font-size="11">保持轻资产与私人空间纯净</text>
-  </g>
-
-  <!-- KA: 关键业务 (x=352, w=296, y=142, h=300) -->
-  <g id="bmc-ka">
-    <rect x="352" y="142" width="296" height="300" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="352" y="142" width="296" height="44" rx="10" fill="#EFF3F8"/>
-    <rect x="352" y="174" width="296" height="12" fill="#EFF3F8"/>
-    <text x="368" y="170" class="t-h3" font-size="15" fill="#3A5673">关键业务 KA</text>
-    <text x="632" y="169" text-anchor="end" class="t-cap" font-size="11">Key Activities</text>
-
-    <rect x="368" y="198" width="264" height="74" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="380" y="218" class="t-h3" font-size="12.5" fill="#2B5B56">技术与数据业务</text>
-    <text x="380" y="238" class="t-muted" font-size="11.8">• 轻量捕捉、可得元数据解析与定位</text>
-    <text x="380" y="257" class="t-muted" font-size="11.8">• 个人记录检索、同步与失效链接降级</text>
-
-    <rect x="368" y="282" width="264" height="74" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
-    <text x="380" y="302" class="t-h3" font-size="12.5" fill="#B85A3A">社区与治理业务（P0 不延期）</text>
-    <text x="380" y="322" class="t-muted" font-size="11.8">• 作品/片段讨论组织与精选主题冷启动</text>
-    <text x="380" y="341" class="t-muted" font-size="11.8">• 审核、举报处理、版权投诉与用户支持</text>
-
-    <rect x="368" y="366" width="264" height="62" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="380" y="386" class="t-h3" font-size="12.5" fill="#3A5673">产品迭代与会员服务</text>
-    <text x="380" y="406" class="t-muted" font-size="11.8">• 真实任务验证、会员权益迭代；P1 深化</text>
-    <text x="380" y="421" class="t-cap" font-size="11">层级浏览、按需创建与上级聚合</text>
-  </g>
-
-  <!-- KR: 核心资源 (x=352, w=296, y=446, h=300) -->
-  <g id="bmc-kr">
-    <rect x="352" y="446" width="296" height="300" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="352" y="446" width="296" height="44" rx="10" fill="#EFF3F8"/>
-    <rect x="352" y="478" width="296" height="12" fill="#EFF3F8"/>
-    <text x="368" y="474" class="t-h3" font-size="15" fill="#3A5673">核心资源 KR</text>
-    <text x="632" y="473" text-anchor="end" class="t-cap" font-size="11">Key Resources</text>
-
-    <rect x="368" y="502" width="264" height="74" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="380" y="522" class="t-h3" font-size="12.5" fill="#3A5673">内容定位与数据资产</text>
-    <text x="380" y="542" class="t-muted" font-size="11.8">• 合法可得的作品/片段元数据与定位</text>
-    <text x="380" y="561" class="t-muted" font-size="11.8">• 个人记录、检索索引、讨论及连接关系</text>
-
-    <rect x="368" y="586" width="264" height="74" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="380" y="606" class="t-h3" font-size="12.5" fill="#3A5673">团队能力与治理机制</text>
-    <text x="380" y="626" class="t-muted" font-size="11.8">• 解析、检索与运营研发团队能力</text>
-    <text x="380" y="645" class="t-muted" font-size="11.8">• 私密/公开权限隔离、撤回与审核机制</text>
-
-    <rect x="368" y="670" width="264" height="62" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="380" y="690" class="t-tag" font-size="11.5" fill="#7D766D">不持有的重资产</text>
-    <text x="380" y="710" class="t-muted" font-size="11.8">• 不持有外部作品完整音频或全文；</text>
-    <text x="380" y="725" class="t-cap" font-size="11">早期靠少量高质量话题而非虚构规模</text>
-  </g>
-
-  <!-- VP: 价值主张 (x=652, w=296, y=142, h=604) -->
-  <g id="bmc-vp">
-    <rect x="652" y="142" width="296" height="604" rx="10" fill="#FFFFFF" stroke="#B85A3A" stroke-width="2.2" filter="url(#soft-shadow)"/>
-    <rect x="652" y="142" width="296" height="44" rx="10" fill="#FDF2EE"/>
-    <rect x="652" y="174" width="296" height="12" fill="#FDF2EE"/>
-    <text x="668" y="170" class="t-h3" font-size="15.5" fill="#B85A3A">价值主张 VP（核心）</text>
-    <text x="932" y="169" text-anchor="end" class="t-cap" font-size="11">Value Propositions</text>
-
-    <!-- Echo brand tagline inside VP -->
-    <rect x="668" y="198" width="264" height="52" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="800" y="220" text-anchor="middle" class="t-h2" font-size="13.5" fill="#1E2429">让每一次思考，都有回音</text>
-    <text x="800" y="239" text-anchor="middle" class="t-cap" font-size="11">聚焦跨工具衔接，保留内容上下文</text>
-
-    <!-- Space 1 -->
-    <rect x="668" y="262" width="264" height="142" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
-    <text x="682" y="284" class="t-h3" font-size="13.5" fill="#2B5B56">① 个人收藏室（P0 独立可用）</text>
-    <text x="682" y="306" class="t-muted" font-size="12">• 轻量收藏跨来源片段与可得出处</text>
-    <text x="682" y="325" class="t-muted" font-size="12">• 原文与个人理解分开，支持独立随记</text>
-    <text x="682" y="344" class="t-muted" font-size="12">• 基本检索、回顾、导出与返回原内容</text>
-    <text x="682" y="366" class="t-cap" font-size="11" fill="#2B5B56">只写一句或只存来源即可结束任务</text>
-    <text x="682" y="384" class="t-cap" font-size="11" fill="#2B5B56">默认私密 · 非通用重型笔记软件</text>
-
-    <!-- Space 2 -->
-    <rect x="668" y="416" width="264" height="148" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
-    <text x="682" y="438" class="t-h3" font-size="13.5" fill="#B85A3A">② 内容社区（P0 直接进入）</text>
-    <text x="682" y="460" class="t-muted" font-size="12">• 从作品/讨论链接直达，不必先记笔记</text>
-    <text x="682" y="479" class="t-muted" font-size="12">• 作品级综合讨论 + 片段级锚定讨论</text>
-    <text x="682" y="498" class="t-muted" font-size="12">• 仅浏览即可离开，愿意时再回复发布</text>
-    <text x="682" y="520" class="t-cap" font-size="11.5" fill="#3A5673">• P1 深化：多层级浏览、按需创建与聚合</text>
-    <text x="682" y="542" class="t-cap" font-size="11" fill="#B85A3A">不以粉丝数、关注流和泛娱乐流为核心</text>
-
-    <!-- Connection -->
-    <rect x="668" y="576" width="264" height="84" rx="8" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1.2"/>
-    <text x="682" y="598" class="t-h3" font-size="13" fill="#3A5673">③ 双空间自主连接（非强制前置）</text>
-    <text x="682" y="620" class="t-muted" font-size="12">• 自愿将个人收藏/随记分享到社区</text>
-    <text x="682" y="639" class="t-muted" font-size="12">• 自愿将社区讨论收藏回个人收藏室</text>
-
-    <!-- Difference note -->
-    <rect x="668" y="670" width="264" height="62" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="680" y="690" class="t-tag" font-size="11" fill="#7D766D">差异化边界（不声称单项独占）</text>
-    <text x="680" y="709" class="t-cap" font-size="11">假设价值在连续体验；锚点不可得时</text>
-    <text x="680" y="724" class="t-cap" font-size="11">保留可用链接或手工定位，不夸大回跳</text>
-  </g>
-
-  <!-- CR: 客户关系 (x=952, w=296, y=142, h=300) -->
-  <g id="bmc-cr">
-    <rect x="952" y="142" width="296" height="300" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="952" y="142" width="296" height="44" rx="10" fill="#FDF2EE"/>
-    <rect x="952" y="174" width="296" height="12" fill="#FDF2EE"/>
-    <text x="968" y="170" class="t-h3" font-size="15" fill="#B85A3A">客户关系 CR</text>
-    <text x="1232" y="169" text-anchor="end" class="t-cap" font-size="11">Customer Relationships</text>
-
-    <rect x="968" y="198" width="264" height="72" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="980" y="218" class="t-h3" font-size="12.5" fill="#2B5B56">私人空间关系</text>
-    <text x="980" y="238" class="t-muted" font-size="11.8">• 自助管理、默认私密、自主决定公开</text>
-    <text x="980" y="257" class="t-muted" font-size="11.8">• 支持数据导出，避免平台锁定顾虑</text>
-
-    <rect x="968" y="280" width="264" height="82" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
-    <text x="980" y="300" class="t-h3" font-size="12.5" fill="#B85A3A">内容导向社区关系</text>
-    <text x="980" y="320" class="t-muted" font-size="11.8">• 初期精选少量作品/主题冷启动防空页</text>
-    <text x="980" y="339" class="t-muted" font-size="11.8">• 明确区分团队策划与真实用户发言</text>
-    <text x="980" y="355" class="t-cap" font-size="11">不靠粉丝数、关注网络或私信维系</text>
-
-    <rect x="968" y="372" width="264" height="56" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="980" y="392" class="t-h3" font-size="12.5" fill="#3A5673">治理与反馈闭环</text>
-    <text x="980" y="412" class="t-muted" font-size="11.8">• 明确规范、举报处理、反馈改进定位</text>
-  </g>
-
-  <!-- CH: 渠道通路 (x=952, w=296, y=446, h=300) -->
-  <g id="bmc-ch">
-    <rect x="952" y="446" width="296" height="300" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="952" y="446" width="296" height="44" rx="10" fill="#FDF2EE"/>
-    <rect x="952" y="478" width="296" height="12" fill="#FDF2EE"/>
-    <text x="968" y="474" class="t-h3" font-size="15" fill="#B85A3A">渠道通路 CH</text>
-    <text x="1232" y="473" text-anchor="end" class="t-cap" font-size="11">Channels</text>
-
-    <rect x="968" y="502" width="264" height="68" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="980" y="522" class="t-h3" font-size="12.5" fill="#3A5673">认知与评价</text>
-    <text x="980" y="542" class="t-muted" font-size="11.8">• 兴趣社群、创作者分享、作品讨论链</text>
-    <text x="980" y="560" class="t-muted" font-size="11.8">• 公开可浏览讨论页 + 简短收藏演示</text>
-
-    <rect x="968" y="580" width="264" height="78" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="980" y="600" class="t-h3" font-size="12.5" fill="#3A5673">获取与传递（双入口）</text>
-    <text x="980" y="620" class="t-muted" font-size="11.8">• 基础免费体验，不强制迁移旧笔记</text>
-    <text x="980" y="639" class="t-muted" font-size="11.8">• 原平台分享/粘贴链接/手工录入/搜索</text>
-    <text x="980" y="654" class="t-cap" font-size="10.8">各平台分享与深链能力须逐平台实测</text>
-
-    <rect x="968" y="668" width="264" height="64" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="980" y="688" class="t-h3" font-size="12.5" fill="#3A5673">会员与售后支持</text>
-    <text x="980" y="708" class="t-muted" font-size="11.8">• 产品内会员升级；反馈、举报、数据导出</text>
-    <text x="980" y="724" class="t-cap" font-size="10.8">覆盖渠道五阶段，衔接 Phase 3 旅程</text>
-  </g>
-
-  <!-- CS: 客户细分 (x=1252, w=296, y=142, h=604) -->
-  <g id="bmc-cs">
-    <rect x="1252" y="142" width="296" height="604" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="1252" y="142" width="296" height="44" rx="10" fill="#FDF2EE"/>
-    <rect x="1252" y="174" width="296" height="12" fill="#FDF2EE"/>
-    <text x="1268" y="170" class="t-h3" font-size="15" fill="#B85A3A">客户细分 CS</text>
-    <text x="1532" y="169" text-anchor="end" class="t-cap" font-size="11">Customer Segments</text>
-
-    <rect x="1268" y="198" width="264" height="136" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1.2"/>
-    <text x="1282" y="220" class="t-h3" font-size="13" fill="#2B5B56">任务一：个人收藏与思考</text>
-    <text x="1282" y="242" class="t-muted" font-size="12">• 低负担记下片段、出处与个人理解</text>
-    <text x="1282" y="262" class="t-muted" font-size="12">• 需要时能找回并回到原内容</text>
-    <text x="1282" y="282" class="t-muted" font-size="12">• 线索：U05/U06/U03/U07</text>
-    <text x="1282" y="308" class="t-cap" font-size="11" fill="#2B5B56">反例：U02 等已有稳定工具觉得够用</text>
-    <text x="1282" y="324" class="t-cap" font-size="11" fill="#2B5B56">不假定记录者必然成为社区发帖者</text>
-
-    <rect x="1268" y="346" width="264" height="136" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1.2"/>
-    <text x="1282" y="368" class="t-h3" font-size="13" fill="#B85A3A">任务二：内容交流与共鸣</text>
-    <text x="1282" y="390" class="t-muted" font-size="12">• 直接了解他人看法、寻求回应或表达</text>
-    <text x="1282" y="410" class="t-muted" font-size="12">• 浏览者也是用户，不要求必须发帖</text>
-    <text x="1282" y="430" class="t-muted" font-size="12">• 线索：U01（浏览）、U07（共鸣）</text>
-    <text x="1282" y="456" class="t-cap" font-size="11" fill="#B85A3A">同一用户可按当下情境在两类间切换</text>
-    <text x="1282" y="472" class="t-cap" font-size="11" fill="#B85A3A">两类任务非互斥人口，不可直接相加</text>
-
-    <rect x="1268" y="494" width="264" height="118" rx="8" fill="#EFF3F8" stroke="#C1D0E0" stroke-width="1"/>
-    <text x="1282" y="516" class="t-h3" font-size="12.5" fill="#3A5673">首期切入市场（DEC-015）</text>
-    <text x="1282" y="538" class="t-muted" font-size="12">• 以中文播客情境作为首期切入候选</text>
-    <text x="1282" y="558" class="t-muted" font-size="12">• 不排除书籍与长文章，不强制多来源</text>
-    <text x="1282" y="578" class="t-cap" font-size="11">播客切入≠长期整体 TAM 同义词</text>
-    <text x="1282" y="596" class="t-cap" font-size="11">8 份真实访谈仅作定性，不推算比例</text>
-
-    <rect x="1268" y="624" width="264" height="108" rx="8" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1" stroke-dasharray="4 3"/>
-    <text x="1282" y="646" class="t-tag" font-size="11.5" fill="#7D766D">非当前重点任务</text>
-    <text x="1282" y="668" class="t-muted" font-size="12">• 只需要播放器/纯内容消费</text>
-    <text x="1282" y="688" class="t-muted" font-size="12">• 泛娱乐社交、粉丝互动与私信</text>
-    <text x="1282" y="708" class="t-muted" font-size="12">• 重型专业文献管理与知识图谱</text>
-  </g>
-
-  <!-- C$: 成本结构 (x=52, w=746, y=750, h=252) -->
+      <text x="591.2" y="548" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#2563EB" font-weight="900">• </tspan>捕捉解析 · 检索找回 · 失效降级</text>
+<text x="591.2" y="578" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#2563EB" font-weight="900">• </tspan>主题讨论组织 · 审核与版权处理</text>
+    </g>
+    
+    <g id="bmc-kr">
+      <rect x="571.2" y="646.0" width="407.2" height="292" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+      <text x="591.2" y="686.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">核心资源 KR</text>
+      <rect x="860.4" y="664.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.3" />
+      <text x="910.4" y="682.0" text-anchor="middle" fill="#2563EB" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">定位与连接底座</text>
+      <g transform="translate(654.1, 712.0) scale(1.15)">
+      <rect x="8" y="18" width="60" height="52" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2.1" />
+      <circle cx="24" cy="36" r="7" fill="#FFFFFF" stroke="#D97706" stroke-width="1.8" />
+      <path d="M 24 32 v4 l3 2" stroke="#D97706" stroke-width="1.6" stroke-linecap="round" />
+      <line x1="36" y1="34" x2="60" y2="34" stroke="#1E293B" stroke-width="1.8" />
+      <line x1="36" y1="42" x2="54" y2="42" stroke="#64748B" stroke-width="1.6" />
+      <text x="38" y="61" text-anchor="middle" fill="#D97706" font-size="9.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">出处锚点</text>
+      <line x1="68" y1="44" x2="84" y2="44" stroke="#1E293B" stroke-width="2" stroke-dasharray="3 3" />
+      <circle cx="105" cy="40" r="18" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1" />
+      <line x1="118" y1="53" x2="128" y2="63" stroke="#2563EB" stroke-width="3.2" stroke-linecap="round" />
+      <text x="105" y="44" text-anchor="middle" fill="#2563EB" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">索引</text>
+      <line x1="125" y1="44" x2="144" y2="44" stroke="#1E293B" stroke-width="2" stroke-dasharray="3 3" />
+      <path d="M 172 16 L 196 24 V 44 C 196 58 185 67 172 72 C 159 67 148 58 148 44 V 24 Z" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <polyline points="163,44 170,51 182,36" stroke="#0D9488" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="172" y="86" text-anchor="middle" fill="#0D9488" font-size="9.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">隐私与团队</text>
+    </g>
+      <text x="591.2" y="858" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#2563EB" font-weight="900">• </tspan>元数据定位锚点 · 个人记录索引</text>
+<text x="591.2" y="888" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#2563EB" font-weight="900">• </tspan>研发运营团队 · 隐私权限机制</text>
+    </g>
+    
+    <g id="bmc-vp">
+      <rect x="996.4" y="336.0" width="407.2" height="602" rx="16" fill="#FEF3C7" stroke="#D97706" stroke-width="3.0" />
+      <text x="1016.4" y="376.0" fill="#D97706" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">价值主张 VP</text>
+      <rect x="1285.6" y="354.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3" />
+      <text x="1335.6" y="372.0" text-anchor="middle" fill="#D97706" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">Echo 双空间</text>
+      <g transform="translate(1037.2, 491.0) scale(1.55)">
+      <rect x="66" y="4" width="78" height="18" rx="9" fill="#FEF3C7" stroke="#D97706" stroke-width="1.7" />
+      <text x="105" y="16.5" text-anchor="middle" fill="#D97706" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">同一内容出处</text>
+      <path d="M 85 22 L 48 34" stroke="#2563EB" stroke-width="1.8" />
+      <path d="M 125 22 L 162 34" stroke="#0D9488" stroke-width="1.8" />
+      <rect x="8" y="34" width="76" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1" />
+      <rect x="18" y="45" width="12" height="10" rx="2" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.6" />
+      <path d="M 21 45 v-3 a3 3 0 0 1 6 0 v3" stroke="#2563EB" stroke-width="1.6" />
+      <line x1="36" y1="49" x2="74" y2="49" stroke="#2563EB" stroke-width="2" stroke-linecap="round" />
+      <line x1="36" y1="57" x2="64" y2="57" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" opacity="0.65" />
+      <text x="46" y="76" text-anchor="middle" fill="#2563EB" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">个人收藏室</text>
+      <path d="M 87 52 L 123 52" stroke="#D97706" stroke-width="2.2" stroke-dasharray="4 3" />
+      <polyline points="118,48 123,52 118,56" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 123 66 L 87 66" stroke="#0D9488" stroke-width="2.2" stroke-dasharray="4 3" />
+      <polyline points="92,62 87,66 92,70" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="126" y="34" width="76" height="50" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <rect x="136" y="43" width="32" height="11" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" />
+      <rect x="154" y="57" width="38" height="11" rx="4" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" />
+      <text x="164" y="79" text-anchor="middle" fill="#0D9488" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">内容社区</text>
+    </g>
+      <text x="1016.4" y="716" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#D97706" font-weight="900">• </tspan>个人收藏室：轻量随记与出处回顾</text>
+<text x="1016.4" y="746" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#D97706" font-weight="900">• </tspan>内容社区：片段讨论 · 独立且可选连接</text>
+    </g>
+    
+    <g id="bmc-cr">
+      <rect x="1421.6" y="336.0" width="407.2" height="292" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+      <text x="1441.6" y="376.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">客户关系 CR</text>
+      <rect x="1710.8" y="354.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3" />
+      <text x="1760.8" y="372.0" text-anchor="middle" fill="#0D9488" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">私密与信任感</text>
+      <g transform="translate(1504.4, 402.0) scale(1.15)">
+      <rect x="12" y="16" width="76" height="60" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1" />
+      <rect x="36" y="36" width="28" height="20" rx="4" fill="#FFFFFF" stroke="#2563EB" stroke-width="2" />
+      <path d="M 42 36 v-6 a8 8 0 0 1 16 0 v6" stroke="#2563EB" stroke-width="2" />
+      <text x="50" y="70" text-anchor="middle" fill="#2563EB" font-size="9.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">私密可导出</text>
+      <line x1="104" y1="18" x2="104" y2="74" stroke="#CBD5E1" stroke-width="1.6" stroke-dasharray="4 4" />
+      <circle cx="156" cy="44" r="14" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <text x="156" y="48" text-anchor="middle" fill="#0D9488" font-size="10" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">作品</text>
+      <circle cx="126" cy="24" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <circle cx="188" cy="24" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <circle cx="126" cy="66" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <circle cx="188" cy="66" r="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <line x1="131" y1="28" x2="145" y2="36" stroke="#0D9488" stroke-width="1.8" />
+      <line x1="182" y1="28" x2="167" y2="36" stroke="#0D9488" stroke-width="1.8" />
+      <line x1="131" y1="62" x2="145" y2="52" stroke="#0D9488" stroke-width="1.8" />
+      <line x1="182" y1="62" x2="167" y2="52" stroke="#0D9488" stroke-width="1.8" />
+      <text x="156" y="86" text-anchor="middle" fill="#0D9488" font-size="9.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">以内容连接</text>
+    </g>
+      <text x="1441.6" y="548" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>默认私密 · 自主公开与基础导出</text>
+<text x="1441.6" y="578" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>内容导向交流 · 规范与举报治理</text>
+    </g>
+    
+    <g id="bmc-ch">
+      <rect x="1421.6" y="646.0" width="407.2" height="292" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+      <text x="1441.6" y="686.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">渠道通路 CH</text>
+      <rect x="1710.8" y="664.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3" />
+      <text x="1760.8" y="682.0" text-anchor="middle" fill="#0D9488" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">融入原有习惯</text>
+      <g transform="translate(1504.4, 712.0) scale(1.15)">
+      <rect x="8" y="10" width="44" height="20" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <text x="30" y="23.5" text-anchor="middle" fill="#1E293B" font-size="10" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">播客</text>
+      <rect x="8" y="36" width="44" height="20" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <text x="30" y="49.5" text-anchor="middle" fill="#1E293B" font-size="10" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">书籍</text>
+      <rect x="8" y="62" width="44" height="20" rx="6" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+      <text x="30" y="75.5" text-anchor="middle" fill="#1E293B" font-size="10" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">长文</text>
+      <path d="M 52 20 C 86 20, 96 28, 132 28" stroke="#2563EB" stroke-width="2.2" />
+      <path d="M 52 46 C 84 46, 98 32, 132 32" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 3" />
+      <path d="M 52 72 C 88 72, 96 64, 132 64" stroke="#0D9488" stroke-width="2.2" />
+      <circle cx="92" cy="46" r="9" fill="#FEF3C7" stroke="#D97706" stroke-width="1.8" />
+      <path d="M 88 46 h8 M 92 42 v8" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" />
+      <rect x="134" y="14" width="68" height="28" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1" />
+      <text x="168" y="32" text-anchor="middle" fill="#2563EB" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">收藏室</text>
+      <rect x="134" y="50" width="68" height="28" rx="8" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <text x="168" y="68" text-anchor="middle" fill="#0D9488" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">内容社区</text>
+    </g>
+      <text x="1441.6" y="858" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>系统分享 · 粘贴链接 · 手工记录</text>
+<text x="1441.6" y="888" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>作品讨论链接 · 兴趣社群触达</text>
+    </g>
+    
+    <g id="bmc-cs">
+      <rect x="1846.8" y="336.0" width="407.2" height="602" rx="16" fill="#FEF3C7" stroke="#D97706" stroke-width="3.0" />
+      <text x="1866.8" y="376.0" fill="#D97706" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">客户细分 CS</text>
+      <rect x="2136.0" y="354.0" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#D97706" stroke-width="1.3" />
+      <text x="2186.0" y="372.0" text-anchor="middle" fill="#D97706" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">按情境切换</text>
+      <g transform="translate(1887.6, 491.0) scale(1.55)">
+      <rect x="8" y="20" width="48" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1" />
+      <line x1="18" y1="35" x2="46" y2="35" stroke="#2563EB" stroke-width="2" stroke-linecap="round" />
+      <line x1="18" y1="45" x2="39" y2="45" stroke="#2563EB" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+      <circle cx="46" cy="54" r="4" fill="#F59E0B" />
+      <path d="M 59 42 L 80 42" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 3" />
+      <polyline points="64,37 59,42 64,47" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="105" cy="30" r="12" fill="#FEF3C7" stroke="#1E293B" stroke-width="2.1" />
+      <path d="M 85 66 C 85 50, 125 50, 125 66" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.1" stroke-linecap="round" />
+      <text x="105" y="84" text-anchor="middle" fill="#D97706" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">同一人按情境切换</text>
+      <path d="M 130 42 L 151 42" stroke="#0D9488" stroke-width="2" stroke-dasharray="4 3" />
+      <polyline points="146,37 151,42 146,47" stroke="#0D9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="154" y="20" width="48" height="44" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <circle cx="171" cy="38" r="6" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.9" />
+      <circle cx="187" cy="46" r="6" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.9" />
+      <path d="M 176 41 L 182 44" stroke="#0D9488" stroke-width="1.8" />
+    </g>
+      <text x="1866.8" y="716" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#D97706" font-weight="900">• </tspan>个人收藏与思考 · 内容交流与共鸣</text>
+<text x="1866.8" y="746" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#D97706" font-weight="900">• </tspan>静默浏览者同样是核心用户</text>
+    </g>
+    
   <g id="bmc-cost">
-    <rect x="52" y="750" width="746" height="252" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="52" y="750" width="746" height="42" rx="10" fill="#EFF3F8"/>
-    <rect x="52" y="780" width="746" height="12" fill="#EFF3F8"/>
-    <text x="68" y="777" class="t-h3" font-size="15" fill="#3A5673">成本结构 C$</text>
-    <text x="782" y="776" text-anchor="end" class="t-cap" font-size="11">Cost Structure</text>
-
-    <rect x="68" y="804" width="352" height="182" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="82" y="826" class="t-h3" font-size="12.5" fill="#3A5673">固定 / 前置投入</text>
-    <text x="82" y="850" class="t-muted" font-size="12">• 产品设计研发与双空间权限隔离建设</text>
-    <text x="82" y="872" class="t-muted" font-size="12">• 跨平台来源适配、解析与隐私安全</text>
-    <text x="82" y="894" class="t-muted" font-size="12">• 基础社区规范制定与首批精选主题组织</text>
-    <text x="82" y="924" class="t-cap" font-size="11.5" fill="#2B5B56">省掉项：不承担完整音频原生托管、</text>
-    <text x="82" y="942" class="t-cap" font-size="11.5" fill="#2B5B56">播放分发带宽与排他内容采购</text>
-    <text x="82" y="968" class="t-cap" font-size="11">注：不由此武断推出总成本一定更低</text>
-
-    <rect x="434" y="804" width="348" height="182" rx="8" fill="#FAF8F4" stroke="#E5DFD3" stroke-width="1"/>
-    <text x="448" y="826" class="t-h3" font-size="12.5" fill="#3A5673">随规模变化的持续投入</text>
-    <text x="448" y="850" class="t-muted" font-size="12">• 文本存储、全文检索索引与多端同步</text>
-    <text x="448" y="872" class="t-muted" font-size="12">• 外部链接失效监测与跨平台锚点维护</text>
-    <text x="448" y="894" class="t-muted" font-size="12">• 社区冷启动、举报审核、版权与客服</text>
-    <text x="448" y="916" class="t-muted" font-size="12">• 支付通道手续费与早期获客成本</text>
-    <text x="448" y="946" class="t-cap" font-size="11.5" fill="#7D766D">控制策略：缩小初期主题与来源范围，</text>
-    <text x="448" y="964" class="t-cap" font-size="11.5" fill="#7D766D">暂不编造未经核实的成本金额</text>
+    <rect x="146.0" y="956.0" width="832.4" height="186" rx="16" fill="#FAF9F6" stroke="#1E293B" stroke-width="1.8" />
+    <text x="166.0" y="998.0" fill="#1E293B" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">成本结构 C$</text>
+    <rect x="491.0" y="976.0" width="104" height="26" rx="13" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.3" />
+    <text x="543.0" y="994.0" text-anchor="middle" fill="#DC2626" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">轻资产取舍</text>
+    <text x="166.0" y="1044.0" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#DC2626" font-weight="900">• </tspan>省去播放器与完整音频托管重投入</text>
+    <text x="166.0" y="1076.0" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#DC2626" font-weight="900">• </tspan>聚焦研发、来源解析、存储索引与社区治理</text>
+    <g transform="translate(600.4, 992.0) scale(1.42)">
+      <rect x="6" y="12" width="96" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.1" stroke-dasharray="5 3" />
+      <text x="54" y="34" text-anchor="middle" fill="#DC2626" font-size="11" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">播放器 / 音频托管</text>
+      <text x="54" y="50" text-anchor="middle" fill="#DC2626" font-size="10" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">已主动剥离</text>
+      <line x1="14" y1="18" x2="94" y2="56" stroke="#DC2626" stroke-width="2.4" opacity="0.65" />
+      <path d="M 108 37 L 136 37" stroke="#1E293B" stroke-width="2.4" />
+      <polyline points="130,31 137,37 130,43" stroke="#1E293B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="144" y="10" width="100" height="24" rx="7" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.8" />
+      <text x="194" y="25.5" text-anchor="middle" fill="#2563EB" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">研发 · 解析 · 索引</text>
+      <rect x="144" y="40" width="100" height="24" rx="7" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.8" />
+      <text x="194" y="55.5" text-anchor="middle" fill="#0D9488" font-size="10.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">社区冷启动与治理</text>
+    </g>
+  </g>
+  <g id="bmc-revenue">
+    <rect x="996.4" y="956.0" width="1257.6" height="186" rx="16" fill="#CCFBF1" stroke="#0D9488" stroke-width="3.0" />
+    <text x="1016.4" y="998.0" fill="#0D9488" font-size="23" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">收入来源 R$</text>
+    <rect x="1686.4" y="976.0" width="160" height="26" rx="13" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.3" />
+    <text x="1766.4" y="994.0" text-anchor="middle" fill="#0D9488" font-size="13.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">免费基础 + 候选会员</text>
+    <text x="1016.4" y="1044.0" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>双空间基础免费（含社区交流与基础数据导出）</text>
+    <text x="1016.4" y="1076.0" fill="#475569" font-size="17" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#0D9488" font-weight="900">• </tspan>个人会员（候选）：高级跨来源检索 · 增强同步 · 批量导出 · 更大归档</text>
+    <g transform="translate(1874.0, 992.0) scale(1.42)">
+      <rect x="6" y="24" width="106" height="44" rx="9" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.1" />
+      <text x="59" y="43" text-anchor="middle" fill="#0D9488" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">双空间基础免费</text>
+      <text x="59" y="58" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">含社区与基础导出</text>
+      <path d="M 116 44 L 136 34" stroke="#D97706" stroke-width="2.4" />
+      <polyline points="129,31 137,34 133,41" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+      <rect x="140" y="8" width="104" height="60" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2.1" />
+      <text x="192" y="29" text-anchor="middle" fill="#D97706" font-size="11.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">个人会员（候选）</text>
+      <text x="192" y="45" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">高级检索 · 增强同步</text>
+      <text x="192" y="59" text-anchor="middle" fill="#475569" font-size="9.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">批量导出 · 更大归档</text>
+    </g>
   </g>
 
-  <!-- RS: 收入来源 (x=802, w=746, y=750, h=252) -->
-  <g id="bmc-rs">
-    <rect x="802" y="750" width="746" height="252" rx="10" fill="#FFFFFF" stroke="#E5DFD3" stroke-width="1.5"/>
-    <rect x="802" y="750" width="746" height="42" rx="10" fill="#FDF2EE"/>
-    <rect x="802" y="780" width="746" height="12" fill="#FDF2EE"/>
-    <text x="818" y="777" class="t-h3" font-size="15" fill="#B85A3A">收入来源 RS</text>
-    <text x="1532" y="776" text-anchor="end" class="t-cap" font-size="11">Revenue Streams</text>
 
-    <rect x="818" y="804" width="366" height="182" rx="8" fill="#EEF5F4" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="832" y="826" class="t-h3" font-size="12.5" fill="#2B5B56">免费基础双空间（不设收费门槛）</text>
-    <text x="832" y="850" class="t-muted" font-size="12">• 基础收藏、随记、基本检索与找回</text>
-    <text x="832" y="872" class="t-muted" font-size="12">• 作品及片段讨论浏览、发布、回复</text>
-    <text x="832" y="894" class="t-muted" font-size="12">• 自主分享、收藏讨论、基本隐私与导出</text>
-    <text x="832" y="916" class="t-muted" font-size="12">• 举报与基本治理绝不设为收费特权</text>
-    <text x="832" y="950" class="t-cap" font-size="11.5" fill="#2B5B56">原则：社区参与不是付费前置，不靠卡基础</text>
-    <text x="832" y="968" class="t-cap" font-size="11.5" fill="#2B5B56">能力逼迫用户付费</text>
-
-    <rect x="1198" y="804" width="334" height="182" rx="8" fill="#FDF2EE" stroke="#E6C1B3" stroke-width="1"/>
-    <text x="1212" y="826" class="t-h3" font-size="12.5" fill="#B85A3A">个人会员增值（订阅制候选）</text>
-    <text x="1212" y="850" class="t-muted" font-size="12">• 高级跨来源检索与增强跨设备同步</text>
-    <text x="1212" y="872" class="t-muted" font-size="12">• 批量导出与更大个人归档空间</text>
-    <text x="1212" y="898" class="t-cap" font-size="11.5" fill="#7D766D">• 明确不进入：付费内容分成、听众赞赏、</text>
-    <text x="1222" y="916" class="t-cap" font-size="11.5" fill="#7D766D">品牌广告与商单</text>
-    <text x="1212" y="944" class="t-cap" font-size="11.5" fill="#B85A3A">• 严格边界：不设定价、转化或收入承诺，</text>
-    <text x="1222" y="962" class="t-cap" font-size="11.5" fill="#B85A3A">竞品价格仅作历史参考（M4 口径审阅中）</text>
+  <!-- Gutter-Routed 4-Stage Linkage Arrows -->
+  <g id="bmc-linkages">
+    <path d="M 2040 334 L 2040 321 L 1200 321 L 1200 334" stroke="#D97706" stroke-width="4.5" stroke-dasharray="12 7" marker-end="url(#arrGold)" opacity="0.7" />
+    <path d="M 1412 637 L 1842 637" stroke="#0D9488" stroke-width="4.5" stroke-dasharray="12 7" marker-end="url(#arrTeal)" opacity="0.7" />
+    <line x1="1626" y1="637" x2="1626" y2="622" stroke="#0D9488" stroke-width="3.8" opacity="0.7" />
+    <line x1="1626" y1="637" x2="1626" y2="652" stroke="#0D9488" stroke-width="3.8" opacity="0.7" />
+    <circle cx="1626" cy="637" r="6" fill="#0D9488" opacity="0.8" />
+    <path d="M 556 637 L 986 637" stroke="#2563EB" stroke-width="4.5" stroke-dasharray="12 7" marker-end="url(#arrIndigo)" opacity="0.7" />
+    <path d="M 772 652 L 772 622" stroke="#2563EB" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#arrIndigo)" opacity="0.7" />
+    <path d="M 560 936 L 560 960" stroke="#DC2626" stroke-width="5" stroke-dasharray="8 5" marker-end="url(#arrCoral)" />
+    <path d="M 1412 936 L 1412 960" stroke="#0D9488" stroke-width="5" stroke-dasharray="8 5" marker-end="url(#arrTeal)" />
+    <path d="M 1480 1154 L 840 1154" stroke="#D97706" stroke-width="5" stroke-dasharray="12 7" marker-end="url(#arrGold)" />
   </g>
 
   <!-- Footer -->
-  <text x="52" y="1032" class="t-cap" font-size="12">版本说明：本画布内容严格对应 M1《九模块商业模式画布》与《商业模式说明》v0.1（PR #28，2026-12-08）；市场规模与客户复核完成后如 M1 修订画布，本 SVG 将同步更新至最终同版。</text>
-  <text x="52" y="1054" class="t-cap" font-size="11.5">模块联动详见配套图：assets/bmc-module-relations.svg（展示五条价值链及同一播客片段的两条独立路径）。</text>
+  <rect x="120" y="1364" width="2160" height="72" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+  <text x="148" y="1407" fill="#475569" font-size="18.5" font-weight="600" font-family="Noto Sans CJK SC, sans-serif"><tspan fill="#D97706" font-weight="800">核心模块联动：</tspan>需求驱动（CS→VP） · 价值传递（VP→CH/CR→CS） · 价值创造（KP/KR→KA→VP） · 成本与收入闭环（KA/KR/KP→C$，VP/CR→R$ 长期反哺）</text>
+  <text x="2252" y="1407" text-anchor="end" fill="#1E293B" font-size="18.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">#需求与商业模式创新 2026 秋</text>
 </svg>

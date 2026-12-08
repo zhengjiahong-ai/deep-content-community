@@ -1,0 +1,36 @@
+{
+  "style_name": "温润纸感·极简细线插画风",
+  "colors": {
+    "bg": "#FAF7F2",
+    "bgWarm": "#F3EDE2",
+    "cardBg": "#FFFFFF",
+    "ink": "#1E293B",
+    "inkSoft": "#475569",
+    "inkMuted": "#64748B",
+    "border": "#E2E8F0",
+    "borderStrong": "#CBD5E1",
+    "gold": "#D97706",
+    "goldBright": "#F59E0B",
+    "goldBg": "#FEF3C7",
+    "indigo": "#2563EB",
+    "indigoBg": "#DBEAFE",
+    "teal": "#0D9488",
+    "tealBg": "#CCFBF1",
+    "coral": "#DC2626",
+    "coralBg": "#FEE2E2",
+    "purple": "#7C3AED",
+    "purpleBg": "#EDE9FE"
+  },
+  "fonts": {
+    "serif": "Noto Serif CJK SC, Georgia, serif",
+    "sans": "Noto Sans CJK SC, system-ui, sans-serif",
+    "mono": "Noto Sans Mono CJK SC, monospace"
+  },
+  "video_spec": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "duration_sec": 465.08,
+    "total_frames": 11162
+  }
+}
