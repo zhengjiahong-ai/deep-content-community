@@ -29,7 +29,7 @@
   <rect width="1600" height="960" fill="#FAF8F4"/>
 
   <!-- Header -->
-  <text x="64" y="66" class="t-title" font-size="30">关键产品界面示意图（设计示例 · 概念原型）</text>
+  <text x="64" y="66" class="t-title" font-size="30">Echo 关键产品界面示意图（设计示例 · 概念原型）</text>
   <text x="64" y="98" class="t-sub" font-size="15">展示个人收藏室、内容社区与跨空间分享/收藏的核心操作画面 · 界面文案面向真实使用场景，简洁克制</text>
   
     <rect x="1352" y="44" width="184" height="30" rx="15.0" fill="#F3EFE9" stroke="#C8C0B4" stroke-width="1"/>
@@ -44,7 +44,7 @@
     <rect x="0" y="34" width="468" height="58" rx="18" fill="#EEF5F4"/>
     <rect x="0" y="76" width="468" height="16" fill="#EEF5F4"/>
     <line x1="0" y1="92" x2="468" y2="92" stroke="#B8D3CF" stroke-width="1"/>
-    <text x="24" y="70" class="t-h2" font-size="18" fill="#2B5B56">个人收藏室</text>
+    <text x="24" y="70" class="t-h2" font-size="18" fill="#2B5B56">Echo · 个人收藏室</text>
     
     <rect x="334" y="50" width="110" height="26" rx="13.0" fill="#2B5B56" stroke="#2B5B56" stroke-width="1"/>
     <text x="389.0" y="67.025" text-anchor="middle" class="t-tag" font-size="11.5" fill="#FFFFFF">+ 写随记 / 摘录</text>
@@ -126,7 +126,7 @@
     <rect x="0" y="34" width="468" height="58" rx="18" fill="#FDF2EE"/>
     <rect x="0" y="76" width="468" height="16" fill="#FDF2EE"/>
     <line x1="0" y1="92" x2="468" y2="92" stroke="#E6C1B3" stroke-width="1"/>
-    <text x="24" y="70" class="t-h2" font-size="18" fill="#B85A3A">内容社区 · 作品页</text>
+    <text x="24" y="70" class="t-h2" font-size="18" fill="#B85A3A">Echo · 内容社区</text>
     
     <rect x="326" y="50" width="120" height="26" rx="13.0" fill="#FFFFFF" stroke="#E6C1B3" stroke-width="1"/>
     <text x="386.0" y="66.85" text-anchor="middle" class="t-tag" font-size="11" fill="#B85A3A">无需先建收藏</text>
