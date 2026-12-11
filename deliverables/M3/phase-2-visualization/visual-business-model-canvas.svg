@@ -25,7 +25,7 @@
 
   <rect x="1916" y="56" width="364" height="82" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
   <text x="2258" y="90" text-anchor="end" fill="#1E293B" font-size="18.5" font-weight="800" font-family="Noto Sans CJK SC, sans-serif">南京大学 · 需求与商业模式创新</text>
-  <text x="2258" y="120" text-anchor="end" fill="#D97706" font-size="17.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">M1 工作稿 v0.1 · 视觉化商业模式定稿</text>
+  <text x="2258" y="120" text-anchor="end" fill="#D97706" font-size="17.5" font-weight="700" font-family="Noto Sans CJK SC, sans-serif">M1 定稿 v1.0 · 视觉化商业模式定稿</text>
 
   <!-- Main 9-Module Board Container -->
   <rect x="132" y="322" width="2160" height="858" rx="22" fill="rgba(30,41,59,0.12)" />
