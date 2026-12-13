@@ -12,3 +12,9 @@
 | 阶段四 | 视觉和视频终检 | deliverables/M3/phase-4-media-review/media-final-review.md |
 
 视频本体不强制存入 Git。必须归档脚本、分镜、画布源文件、B站链接和版本信息。视频画布以 M1 冻结的九模块画布为准。详细要求见 docs/SUBMISSION_RULES.md。
+
+## 当前交付状态（2026-12-13）
+
+- **阶段一**：已完成并经 M1 验收合并（PR #21）。
+- **阶段二**：九模块视觉画布（SVG/PNG）、12 幕脚本与字幕、关键帧总览、矢量素材及 B 站双分 P 正式投稿链接（[BV1EnyNzgEHW](https://www.bilibili.com/video/BV1EnyNzgEHW/)，P1 `07:52` + P2 `04:51`，标签 `需求与商业模式创新2026秋`）均已归档，申请 M1 进行阶段二最终验收。
+- **阶段三 / 阶段四**：待上游客户故事与客户旅程交付后启动。

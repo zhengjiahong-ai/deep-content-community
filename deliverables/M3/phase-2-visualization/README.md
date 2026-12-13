@@ -11,6 +11,7 @@
 | **分辨率与帧率** | `1920 × 1080`（16:9），`24 fps` |
 | **音视频编码** | `H.264 (yuv420p)` + `AAC 48 kHz / Stereo` |
 | **实际成片时长** | **07:45.11**（`465.11 s`，`11,162` 帧，严格不超过 8 分钟上限） |
+| **B 站正式投稿链接** | [BV1EnyNzgEHW](https://www.bilibili.com/video/BV1EnyNzgEHW/)（P1 主视频 `07:52` + P2 讨论花絮 `04:51`，共 `12:43`，2026-12-12 22:44:47 发布，详见 `bilibili-video-link.md`） |
 | **高清商业模式画布** | `2400 × 1500 px`（PNG 与可编辑 SVG 与视频内画布完全一致） |
 
 - **当前画布依据**：本目录九模块商业模式画布与旁白内容均以团队 **M1 工作稿 `v0.1`** 为准，未编造任何定价数字、转化率或成本比例（第 10 幕采用定性轻资产结构取舍图，第 11 幕个人会员明确为候选权益）。若后续 M1 冻结的最终版商业模式画布有条目调整，再对照同步更新。
@@ -21,6 +22,7 @@
 ```text
 deliverables/M3/phase-2-visualization/
 ├── README.md                              # 本说明文档
+├── bilibili-video-link.md                 # B 站正式投稿信息与双分 P 核验记录（BV1EnyNzgEHW）
 ├── video-script-and-storyboard.md         # 最终 12 幕脚本、实测时间轴（07:45.11 / 24fps）与分镜
 ├── visual-business-model-canvas.svg       # 可编辑矢量商业模式画布（2400×1500，与视频一致）
 ├── visual-business-model-canvas.png       # 高清商业模式画布 PNG（2400×1500，可直接插入课程报告）
