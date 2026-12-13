@@ -144,7 +144,7 @@ def build_s01() -> str:
     parts.append(card(p2x + 22, pry, pw - 44, 62, fill=TOKENS["bg_warm"], stroke=TOKENS["border_strong"], stroke_w=1.2, rx=10, shadow=False))
     parts.append(icon_lock(p2x + 46, pry + 31, TOKENS["indigo"], 1.05))
     parts.append(text_el(p2x + 68, pry + 28, "可见范围：仅自己可见（默认私密）", size=13, fill=TOKENS["ink"], weight="700"))
-    parts.append(text_el(p2x + 68, pry + 48, "保存不会公开，也绝不默认勾选「同步到社区」", size=11.5, fill=TOKENS["ink_muted"]))
+    parts.append(text_el(p2x + 68, pry + 48, "保存默认私密，不默认勾选「同步到社区」", size=11.5, fill=TOKENS["ink_muted"]))
 
     # Primary CTA button
     btny = pry + 86
@@ -165,7 +165,7 @@ def build_s01() -> str:
     # Light toast
     parts.append(card(p3x + 22, y0, pw - 44, 58, fill=TOKENS["teal_soft"], stroke=TOKENS["teal"], stroke_w=1.5, rx=12, shadow=False))
     parts.append(text_el(p3x + 40, y0 + 26, "✓ 已保存至个人收藏室（仅自己可见）", size=13.5, fill=TOKENS["teal"], weight="700"))
-    parts.append(text_el(p3x + 40, y0 + 46, "可立即返回播客继续收听", size=11.5, fill=TOKENS["ink_soft"]))
+    parts.append(text_el(p3x + 40, y0 + 46, "可返回播客继续收听", size=11.5, fill=TOKENS["ink_soft"]))
 
     # Saved item preview in vault
     cy = y0 + 82
@@ -208,7 +208,7 @@ def build_s01() -> str:
     p_miss, _ = pill(rx + 36, py + 134, "时间点：待补（可手工填 24:15）", TOKENS["coral_bg"], TOKENS["coral"], size=11.5, px=10, h=24)
     parts.append(p_miss)
     parts.append(text_el(rx + 36, py + 186, "原链接已保留 · 不填写时间点保存照样成立", size=12, fill=TOKENS["ink_soft"]))
-    f_a, _ = wrapped_text(rx + 20, py + 230, "原因：第三方播客 App 是否传递时间点参数需逐平台实测，系统绝不假装精确定位。", rw - 40, size=12.5, line_h=18, fill=TOKENS["ink_soft"])
+    f_a, _ = wrapped_text(rx + 20, py + 230, "原因：第三方播客 App 是否传递时间点参数需逐平台实测，系统不假装精确定位。", rw - 40, size=12.5, line_h=18, fill=TOKENS["ink_soft"])
     parts.append(f_a)
 
     parts.append(right_spec_box(rx, py + 308, rw, 224, "降级态 B · 拿不到任何元数据", TOKENS["coral"], TOKENS["coral_bg"]))
@@ -340,7 +340,7 @@ def build_s02() -> str:
     parts.append(card(p3x + 22, y0, pw - 44, 92, fill=TOKENS["coral_soft"], stroke=TOKENS["coral"], stroke_w=1.6, rx=12, shadow=False))
     parts.append(icon_warning(p3x + 48, y0 + 34, TOKENS["coral"], 1.1))
     parts.append(text_el(p3x + 68, y0 + 38, "链接可能已失效 / 无法直达 24:15", size=13.5, fill=TOKENS["coral"], weight="700"))
-    w_t, _ = wrapped_text(p3x + 36, y0 + 60, "原平台改版或内容下架时，不假装跳转成功，立即提供降级路径。", pw - 72, size=11.8, line_h=16, fill=TOKENS["ink_soft"])
+    w_t, _ = wrapped_text(p3x + 36, y0 + 60, "原平台改版或内容下架时，不假装跳转成功，提供降级路径。", pw - 72, size=11.8, line_h=16, fill=TOKENS["ink_soft"])
     parts.append(w_t)
 
     # Local Snapshot Card
@@ -363,13 +363,13 @@ def build_s02() -> str:
     parts.append(card(p3x + 22, by1 + 64, pw - 44, 48, fill=TOKENS["coral_soft"], stroke=TOKENS["coral"], stroke_w=1.6, rx=10, shadow=False))
     parts.append(text_el(p3x + pw / 2, by1 + 94, "重新绑定新链接 / 手工修改时间点", size=14, fill=TOKENS["coral"], weight="700", anchor="middle"))
 
-    parts.append(text_el(p3x + 26, by1 + 146, "数据归属保障：即使原平台下架，用户自己的思考随记绝不丢失。", size=11.8, fill=TOKENS["ink_muted"]))
+    parts.append(text_el(p3x + 26, by1 + 146, "数据归属约束：原来源失效时仍保留用户个人随记与本地快照。", size=11.8, fill=TOKENS["ink_muted"]))
 
     # Right Panel: Empty Search Fallback + Evidence
     parts.append(right_spec_box(rx, py + 36, rw, 310, "降级态 · 检索无结果不给死胡同", TOKENS["indigo"], TOKENS["indigo_bg"]))
     parts.append(card(rx + 20, py + 94, rw - 40, 174, fill=TOKENS["bg_warm"], stroke=TOKENS["border_strong"], stroke_w=1.2, rx=10, shadow=False))
     parts.append(text_el(rx + 36, py + 124, "未找到包含「某某词」的记录", size=14.5, fill=TOKENS["ink"], weight="700"))
-    parts.append(text_el(rx + 36, py + 150, "不留空白死胡同，立即提供两条备选回找路径：", size=12.5, fill=TOKENS["ink_soft"]))
+    parts.append(text_el(rx + 36, py + 150, "不留空白死胡同，提供两条备选回找路径：", size=12.5, fill=TOKENS["ink_soft"]))
     parts.append(card(rx + 36, py + 172, 200, 44, fill="#FFFFFF", stroke=TOKENS["indigo"], stroke_w=1.4, rx=8, shadow=False))
     parts.append(text_el(rx + 136, py + 199, "按保存时间浏览", size=13, fill=TOKENS["indigo"], weight="700", anchor="middle"))
     parts.append(card(rx + 252, py + 172, 200, 44, fill="#FFFFFF", stroke=TOKENS["indigo"], stroke_w=1.4, rx=8, shadow=False))
@@ -380,7 +380,7 @@ def build_s02() -> str:
     s2_m, _ = wrapped_text(
         rx + 20,
         py + 430,
-        "• 现实证据（E-340）：团队对 Cubox 的实测显示，跳回微信原网页时往往只能回到页面顶部而非精确位置，证明「锚点跳回失败必须设计降级方案」有扎实依据。\n\n• 访谈线索：U03 靠翻聊天记录找旧内容；U06 反馈旧笔记搜索不便。\n\n• 画布映射：KR（个人记录与检索索引）、KA（回跳与失效链接维护）、VP（日后能够检索并回到来源）。\n\n• 阶段归属（M1审阅确认）：回找属于路径 A「使用」阶段的核心价值闭环，链接重新绑定归属「售后」。\n\n• 产品红线：绝不自建音频播放器，绝不托管完整音频文件。",
+        "• 现实证据（E-340）：团队对 Cubox 的实测显示，跳回微信原网页时往往只能回到页面顶部而非精确位置，证明「锚点跳回失败必须设计降级方案」有扎实依据。\n\n• 访谈线索：U03 靠翻聊天记录找旧内容；U06 反馈旧笔记搜索不便。\n\n• 画布映射：KR（个人记录与检索索引）、KA（回跳与失效链接维护）、VP（日后能够检索并回到来源）。\n\n• 阶段归属（M1审阅确认）：回找属于路径 A「使用」阶段的核心价值闭环，链接重新绑定归属「售后」。\n\n• 产品边界：不自建音频播放器，不托管完整音频文件。",
         rw - 40,
         size=13,
         line_h=21,
@@ -399,7 +399,7 @@ def build_s03() -> str:
         h,
         badge="S3 · PATH B ENTRY",
         title="S3 关键交互场景：直接进入社区浏览讨论（路径 B 入口）",
-        subtitle="不装 App 免登录可读｜只看不发即完成体验｜冷启动零讨论严禁展示私人收藏数",
+        subtitle="不装 App 免登录可读｜只看不发即完成体验｜冷启动区分 0 条与 1—2 条讨论，不展示私人收藏数",
         footer_left="设计方案示意（非已上线产品）｜示例：小苏（合成）、EP.18、24:15、12 条回复均为情景示例，非真实社区运营数据",
         badge_bg=TOKENS["teal_bg"],
         badge_fg=TOKENS["teal"],
@@ -443,7 +443,7 @@ def build_s03() -> str:
     # Bottom bar reminder
     parts.append(card(p1x + 22, y0 + 590, pw - 44, 84, fill="#FFFFFF", stroke=TOKENS["border_strong"], stroke_w=1.2, rx=10, shadow=False))
     parts.append(text_el(p1x + 36, y0 + 616, "首屏克制原则", size=12.5, fill=TOKENS["teal"], weight="700"))
-    s3_n, _ = wrapped_text(p1x + 36, y0 + 636, "首屏绝不放「登录解锁全部评论」或全屏下载遮罩，把阅读当作一等公民。", pw - 72, size=11.8, line_h=16.5, fill=TOKENS["ink_soft"])
+    s3_n, _ = wrapped_text(p1x + 36, y0 + 636, "首屏不放「登录解锁全部评论」或全屏下载遮罩，把阅读当作一等公民。", pw - 72, size=11.8, line_h=16.5, fill=TOKENS["ink_soft"])
     parts.append(s3_n)
 
     # Arrow 1 -> 2
@@ -488,7 +488,7 @@ def build_s03() -> str:
     parts.append(f'<line x1="{p2x+pw+6}" y1="{py+420}" x2="{p3x-8}" y2="{py+420}" stroke="{TOKENS["coral"]}" stroke-width="2.6" stroke-dasharray="6,4" marker-end="url(#arr-coral)" />')
 
     # Phone 3: Cold-Start Zero Discussion Empty State
-    parts.append(phone_frame(p3x, py, pw, ph, "COLD START", "冷启动 0 讨论降级态", TOKENS["coral"], TOKENS["coral_bg"], app_bar="Echo · 31:20 片段（0讨论）"))
+    parts.append(phone_frame(p3x, py, pw, ph, "COLD START", "冷启动态（0 条 vs 1—2 条）", TOKENS["coral"], TOKENS["coral_bg"], app_bar="Echo · 31:20 片段（0讨论）"))
     y0 = py + 96
     parts.append(card(p3x + 22, y0, pw - 44, 88, fill=TOKENS["bg_warm"], stroke=TOKENS["border_strong"], stroke_w=1.2, rx=12, shadow=False))
     parts.append(text_el(p3x + 36, y0 + 28, "EP.18 · 31:20 片段 [示例]", size=13, fill=TOKENS["ink"], weight="700", font="mono"))
@@ -497,8 +497,8 @@ def build_s03() -> str:
     # Calm empty state card
     ey = y0 + 112
     parts.append(card(p3x + 22, ey, pw - 44, 260, fill="#FFFFFF", stroke=TOKENS["teal"], stroke_w=1.5, rx=14, shadow=True))
-    parts.append(text_el(p3x + pw / 2, ey + 56, "这个片段还没有公开讨论", size=16.5, fill=TOKENS["ink"], weight="700", font="serif", anchor="middle"))
-    et, _ = wrapped_text(p3x + 42, ey + 90, "不放置尴尬的空评论框，给出两个清晰、低压力的下一步入口：", pw - 84, size=12.5, line_h=18, fill=TOKENS["ink_soft"])
+    parts.append(text_el(p3x + pw / 2, ey + 56, "暂无公开讨论", size=16.5, fill=TOKENS["ink"], weight="700", font="serif", anchor="middle"))
+    et, _ = wrapped_text(p3x + 42, ey + 90, "0 条讨论时不放空评论框，给两个低压力入口（1—2 条时正常展示已有讨论）：", pw - 84, size=12.5, line_h=18, fill=TOKENS["ink_soft"])
     parts.append(et)
     parts.append(card(p3x + 42, ey + 144, pw - 84, 44, fill=TOKENS["teal_soft"], stroke=TOKENS["teal"], stroke_w=1.4, rx=10, shadow=False))
     parts.append(text_el(p3x + pw / 2, ey + 171, "看看其他已有讨论的片段", size=13.5, fill=TOKENS["teal"], weight="700", anchor="middle"))
@@ -509,11 +509,11 @@ def build_s03() -> str:
     ry_no = ey + 284
     parts.append(card(p3x + 22, ry_no, pw - 44, 184, fill=TOKENS["coral_soft"], stroke=TOKENS["coral"], stroke_w=1.6, rx=12, shadow=False, dash="6,4"))
     parts.append(icon_warning(p3x + 48, ry_no + 32, TOKENS["coral"], 1.1))
-    parts.append(text_el(p3x + 68, ry_no + 37, "冷启动隐私红线（M1 审阅强制）", size=13.5, fill=TOKENS["coral"], weight="700"))
+    parts.append(text_el(p3x + 68, ry_no + 37, "冷启动展示边界（M1 审阅）", size=13.5, fill=TOKENS["coral"], weight="700"))
     r_no, _ = wrapped_text(
         p3x + 36,
         ry_no + 66,
-        "× 严禁展示「已有 18 人私密收藏了此片段」\n× 严禁泄露任何未公开的个人收藏数量\n× 严禁伪造水军评论或虚构热度数值\n✓ 仅展示真实的公开讨论状态",
+        "• 0 条讨论：显示「暂无公开讨论」\n• 1—2 条讨论：正常展示已有公开内容\n× 不展示私人收藏数量或未公开互动\n× 不虚构热度数值或模拟水军评论",
         pw - 72,
         size=12.5,
         line_h=22,
@@ -558,7 +558,7 @@ def build_s04() -> str:
         badge="S4 · A → B OPTIONAL",
         title="S4 关键交互场景：从收藏室主动分享到社区（A → B 自愿连接）",
         subtitle="默认关闭、入口靠后｜发布前必须当次显式选择公开范围（默认不预选）｜取消即回到私密",
-        footer_left="设计方案示意（非已上线产品）｜隐私红线：绝不默认预选「所有可浏览者」，不自动同步，不进入泛娱乐信息流",
+        footer_left="设计方案示意（非已上线产品）｜隐私约束：不默认预选「所有可浏览者」，不自动同步，不进入泛娱乐信息流",
         badge_bg=TOKENS["purple_bg"],
         badge_fg=TOKENS["purple"],
     )
@@ -695,7 +695,7 @@ def build_s04() -> str:
     s4_m, _ = wrapped_text(
         rx + 20,
         py + 408,
-        "• 访谈依据：U01、U04、U07 有交流与期待回应的动机线索；而 U05、U06 对公开讨论兴趣较弱。\n\n• 因此 S4 必须满足四项约束：\n  1) 默认关闭：保存完成后绝不主动弹分享；\n  2) 入口靠后：置于记录详情次要区域；\n  3) 显式选择：每次发布必须手动勾选「仅链接可见」或「所有可浏览该作品的人」，默认不预选；\n  4) 随时撤回：取消即回到私密，发布后仍可改范围或删除。\n\n• 对应画布模块：VP（分享是选项）、CR（公开范围自主）、KA（作品与片段讨论组织）。",
+        "• 访谈依据：U01、U04、U07 有交流与期待回应的动机线索；而 U05、U06 对公开讨论兴趣较弱。\n\n• 因此 S4 必须满足四项约束：\n  1) 默认关闭：保存完成后不主动弹分享；\n  2) 入口靠后：置于记录详情次要区域；\n  3) 显式选择：每次发布必须手动勾选「仅链接可见」或「所有可浏览该作品的人」，默认不预选；\n  4) 随时撤回：取消即回到私密，发布后仍可改范围或删除。\n\n• 对应画布模块：VP（分享是选项）、CR（公开范围自主）、KA（作品与片段讨论组织）。",
         rw - 40,
         size=13,
         line_h=21.5,
@@ -715,7 +715,7 @@ def build_s05() -> str:
         badge="S5 · B → A OPTIONAL",
         title="S5 关键交互场景：将有启发的讨论收藏回个人收藏室（B → A 自愿连接）",
         subtitle="区分「讨论」与「片段」类型｜按需登录｜原讨论删除/隐藏后不续展完整原文，仅留用户批注与失效态",
-        footer_left="设计方案示意（非已上线产品）｜候选能力（HYPOTHESIS，M2 洞察尚无真实行为证据，不列入 P0 必需项）",
+        footer_left="设计方案示意（非已上线产品）｜P0 已确定产品设计能力，实际使用意愿和价值仍是待验证的 HYPOTHESIS",
         badge_bg=TOKENS["purple_bg"],
         badge_fg=TOKENS["purple"],
     )
@@ -730,7 +730,7 @@ def build_s05() -> str:
     parts.append(phone_frame(p1x, py, pw, ph, "STEP 1", "在讨论串点击「收藏讨论」", TOKENS["teal"], TOKENS["teal_bg"], app_bar="Echo · EP.18 讨论串"))
     y0 = py + 96
     parts.append(card(p1x + 22, y0, pw - 44, 212, fill="#FFFFFF", stroke=TOKENS["teal"], stroke_w=1.8, rx=12, shadow=True))
-    parts.append(text_el(p1x + 36, y0 + 28, "小苏 [示例] · 回复于 EP.18 · 24:15", size=12.5, fill=TOKENS["teal"], weight="700"))
+    parts.append(text_el(p1x + 36, y0 + 28, "原作者：小苏 [示例] · 回复于 EP.18 · 24:15", size=12.5, fill=TOKENS["teal"], weight="700"))
     r1t, _ = wrapped_text(p1x + 36, y0 + 58, "我们那边的庙会是反过来，平时没人去，过年返乡才想起，情绪价值大于日常实用。", pw - 72, size=14, line_h=21, fill=TOKENS["ink"])
     parts.append(r1t)
     parts.append(f'<line x1="{p1x+36}" y1="{y0+142}" x2="{p1x+pw-36}" y2="{y0+142}" stroke="{TOKENS["border"]}" stroke-width="1" />')
@@ -752,8 +752,8 @@ def build_s05() -> str:
     parts.append(text_el(p1x + pw / 2, ly1 + 174, "一键登录并继续收藏", size=13.5, fill="#FFFFFF", weight="700", anchor="middle"))
 
     parts.append(card(p1x + 22, ly1 + 234, pw - 44, 100, fill="#FFFFFF", stroke=TOKENS["border_strong"], stroke_w=1.2, rx=10, shadow=False))
-    parts.append(text_el(p1x + 36, ly1 + 260, "示例情景回放（故事二）", size=12.5, fill=TOKENS["teal"], weight="700"))
-    s5_n, _ = wrapped_text(p1x + 36, ly1 + 282, "小苏第一天只看没收藏；第二天从浏览器历史回来再收藏，说明「只看不发」与「按需收藏」互不冲突。", pw - 72, size=11.8, line_h=17, fill=TOKENS["ink_soft"])
+    parts.append(text_el(p1x + 36, ly1 + 260, "示例情景回放（故事三：小林收藏小苏回复）", size=12.5, fill=TOKENS["teal"], weight="700"))
+    s5_n, _ = wrapped_text(p1x + 36, ly1 + 282, "小林收到小苏回复通知后点开阅读，主动将其收藏回个人收藏室；若未登录则在此处按需触发登录。", pw - 72, size=11.8, line_h=17, fill=TOKENS["ink_soft"])
     parts.append(s5_n)
 
     # Arrow 1 -> 2
@@ -765,7 +765,7 @@ def build_s05() -> str:
     parts.append(card(p2x + 22, y0, pw - 44, 244, fill=TOKENS["purple_soft"], stroke=TOKENS["purple"], stroke_w=1.5, rx=12, shadow=False))
     p_tp, _ = pill(p2x + 36, y0 + 14, "类型：讨论（与普通片段区分）", TOKENS["purple"], "#FFFFFF", size=11.5, px=10, h=22)
     parts.append(p_tp)
-    parts.append(text_el(p2x + 36, y0 + 58, "作者：小苏 [示例]（支持匿名显示）", size=12.5, fill=TOKENS["ink_soft"], weight="600"))
+    parts.append(text_el(p2x + 36, y0 + 58, "原作者：小苏 [示例]（可匿名）｜收藏者：小林", size=12.5, fill=TOKENS["ink_soft"], weight="600"))
     d_q, _ = wrapped_text(p2x + 36, y0 + 84, "“我们那边的庙会是反过来，平时没人去，过年返乡才想起，情绪价值大于日常实用。”", pw - 72, size=13.5, line_h=20, fill=TOKENS["ink"], weight="600")
     parts.append(d_q)
     parts.append(card(p2x + 36, y0 + 162, pw - 72, 62, fill="#FFFFFF", stroke=TOKENS["border"], stroke_w=1, rx=8, shadow=False))
@@ -776,7 +776,7 @@ def build_s05() -> str:
     ny2 = y0 + 266
     parts.append(text_el(p2x + 24, ny2, "写一句「为什么存它」（可选批注）", size=12.5, fill=TOKENS["ink_soft"], weight="700"))
     parts.append(card(p2x + 22, ny2 + 14, pw - 44, 118, fill="#FFFFFF", stroke=TOKENS["purple"], stroke_w=1.8, rx=12, shadow=False))
-    parts.append(text_el(p2x + 36, ny2 + 48, "下次读书会可以聊这个反例。", size=14.5, fill=TOKENS["ink"], weight="600"))
+    parts.append(text_el(p2x + 36, ny2 + 48, "不同地区对庙会的体验差异，补足我之前的观察。", size=14.5, fill=TOKENS["ink"], weight="600"))
     parts.append(text_el(p2x + 36, ny2 + 104, "批注仅自己可见，归属个人收藏室", size=11.5, fill=TOKENS["ink_muted"]))
 
     parts.append(card(p2x + 22, ny2 + 154, pw - 44, 50, fill=TOKENS["purple"], stroke=TOKENS["purple"], stroke_w=1.4, rx=12, shadow=True))
@@ -800,14 +800,14 @@ def build_s05() -> str:
     p_vs, _ = pill(p3x + 46 + dw, y0 + 38, "区别于「片段」", TOKENS["bg_warm"], TOKENS["ink_muted"], size=11, px=9, h=22)
     parts.append(p_d)
     parts.append(p_vs)
-    parts.append(text_el(p3x + 36, y0 + 84, "我的批注：下次读书会可以聊这个反例。", size=13.5, fill=TOKENS["ink"], weight="700"))
-    parts.append(text_el(p3x + 36, y0 + 112, "引用：小苏 · EP.18 · 24:15 [示例]", size=12, fill=TOKENS["ink_soft"]))
+    parts.append(text_el(p3x + 36, y0 + 84, "小林批注：不同地区对庙会的体验差异…", size=13.5, fill=TOKENS["ink"], weight="700"))
+    parts.append(text_el(p3x + 36, y0 + 112, "原作者：小苏 · EP.18 · 24:15 [示例]", size=12, fill=TOKENS["ink_soft"]))
     parts.append(text_el(p3x + 36, y0 + 140, "“我们那边的庙会是反过来，平时没人去…”", size=12, fill=TOKENS["ink_muted"]))
     parts.append(text_el(p3x + 36, y0 + 176, "↗ 回到原讨论上下文", size=12, fill=TOKENS["purple"], weight="600"))
 
     # CRITICAL: Deleted / Hidden Original Discussion State
     dy3 = y0 + 226
-    parts.append(text_el(p3x + 24, dy3 + 12, "异常态：原作者删除或隐藏讨论后", size=12.5, fill=TOKENS["coral"], weight="700"))
+    parts.append(text_el(p3x + 24, dy3 + 12, "异常态：原作者（小苏）删除或隐藏讨论后", size=12.5, fill=TOKENS["coral"], weight="700"))
     parts.append(card(p3x + 22, dy3 + 24, pw - 44, 274, fill="#FFFFFF", stroke=TOKENS["coral"], stroke_w=2.0, rx=12, shadow=True))
     p_del, _ = pill(p3x + 36, dy3 + 38, "讨论 · 来源已失效", TOKENS["coral_bg"], TOKENS["coral"], size=11.5, px=10, h=22)
     parts.append(p_del)
@@ -820,14 +820,14 @@ def build_s05() -> str:
 
     # Intact user note
     parts.append(card(p3x + 36, dy3 + 162, pw - 72, 66, fill=TOKENS["indigo_soft"], stroke=TOKENS["indigo"], stroke_w=1.1, rx=8, shadow=False))
-    parts.append(text_el(p3x + 48, dy3 + 184, "保留我的批注（不静默消失）：", size=11.5, fill=TOKENS["indigo"], weight="700"))
-    parts.append(text_el(p3x + 48, dy3 + 208, "下次读书会可以聊这个反例。", size=13, fill=TOKENS["ink"], weight="600"))
+    parts.append(text_el(p3x + 48, dy3 + 184, "保留收藏者（小林）的批注（不静默消失）：", size=11.5, fill=TOKENS["indigo"], weight="700"))
+    parts.append(text_el(p3x + 48, dy3 + 208, "不同地区对庙会的体验差异，补足我之前的观察。", size=13, fill=TOKENS["ink"], weight="600"))
 
     parts.append(text_el(p3x + 36, dy3 + 260, "提供操作：编辑我的批注    |    删除这条收藏", size=12, fill=TOKENS["coral"], weight="600"))
 
     parts.append(card(p3x + 22, dy3 + 318, pw - 44, 62, fill=TOKENS["coral_soft"], stroke=TOKENS["coral"], stroke_w=1.2, rx=10, shadow=False))
     parts.append(text_el(p3x + 36, dy3 + 344, "M1 审阅硬约束", size=12, fill=TOKENS["coral"], weight="700"))
-    parts.append(text_el(p3x + 36, dy3 + 366, "严禁在原讨论删除后继续展示被删的完整原文。", size=11.8, fill=TOKENS["ink"]))
+    parts.append(text_el(p3x + 36, dy3 + 366, "原讨论删除或隐藏后停止展示完整原文。", size=11.8, fill=TOKENS["ink"]))
 
     # Right Panel: Capability Boundary & Hypothesis
     parts.append(right_spec_box(rx, py + 36, rw, 356, "为什么原帖删除后不能续展原文？", TOKENS["coral"], TOKENS["coral_bg"]))
@@ -842,11 +842,11 @@ def build_s05() -> str:
     )
     parts.append(s5_r1)
 
-    parts.append(right_spec_box(rx, py + 416, rw, 400, "画布映射与候选能力定性", TOKENS["gold"], TOKENS["gold_bg"]))
+    parts.append(right_spec_box(rx, py + 416, rw, 400, "画布映射与 P0 范围 / 假设定性", TOKENS["gold"], TOKENS["gold_bg"]))
     s5_r2, _ = wrapped_text(
         rx + 20,
         py + 476,
-        "• 对应画布模块：VP（讨论回流）、CR（数据归属与边界）、\n  KR（讨论关联）、RS（收藏讨论属于基础免费功能）。\n\n• 证据定性（HYPOTHESIS）：\n  M2 客户洞察明确指出，「把社区讨论收藏回收藏室」目前尚无真实访谈或行为证据支撑。\n\n• 范围界定：\n  本场景按「候选能力」呈现，不写进首版 P0 必需项；需在后续原型测试中观察「讨论收藏率」再决定优先级。",
+        "• 对应画布模块：VP（讨论回流）、CR（数据归属与边界）、\n  KR（讨论关联）、RS（收藏讨论属于基础免费功能）。\n\n• P0 冻结范围（依 phase-1-acceptance.md）：\n  「收藏讨论」属于 P0 已确定的产品设计能力。\n\n• 证据定性（HYPOTHESIS）：\n  M2 客户洞察尚无真实行为证据，其实际使用意愿与价值仍是待验证假设，需通过原型观察「讨论收藏率」。",
         rw - 40,
         size=13,
         line_h=21.5,
@@ -904,7 +904,7 @@ def build_s06() -> str:
 
     # Left half: Free basic export
     parts.append(card(gx2 + 22, gy1 + 94, 416, 166, fill=TOKENS["teal_soft"], stroke=TOKENS["teal"], stroke_w=1.5, rx=12, shadow=False))
-    pf, _ = pill(gx2 + 38, gy1 + 108, "基础导出 · 永久免费", TOKENS["teal"], "#FFFFFF", size=12, px=10, h=24)
+    pf, _ = pill(gx2 + 38, gy1 + 108, "基础导出 · 免费", TOKENS["teal"], "#FFFFFF", size=12, px=10, h=24)
     parts.append(pf)
     f_t, _ = wrapped_text(gx2 + 38, gy1 + 154, "• 一键导出 Markdown (.md) 或 HTML (.html)\n• 导出字段包含：个人随记正文、出处链接与锚点、保存时间\n• 随时可带走个人思考记录", 384, size=12.5, line_h=21, fill=TOKENS["ink"])
     parts.append(f_t)
@@ -919,7 +919,7 @@ def build_s06() -> str:
     # Export failure fallback
     parts.append(card(gx2 + 22, gy1 + 276, gw - 44, 76, fill=TOKENS["bg_warm"], stroke=TOKENS["border_strong"], stroke_w=1.2, rx=10, shadow=False))
     parts.append(text_el(gx2 + 38, gy1 + 302, "导出失败降级保护：", size=13, fill=TOKENS["coral"], weight="700"))
-    parts.append(text_el(gx2 + 170, gy1 + 302, "立即提供「重试导出」与「分批导出」入口，确保不丢失任何个人原文记录。", size=12.5, fill=TOKENS["ink_soft"]))
+    parts.append(text_el(gx2 + 170, gy1 + 302, "提供「重试导出」与「分批导出」入口，导出失败时保留个人随记与出处。", size=12.5, fill=TOKENS["ink_soft"]))
     parts.append(text_el(gx2 + 38, gy1 + 330, "依据：U08 提到新工具必须比截图更省事，无障碍导出是用户建立信任的前提之一（INFERENCE）。", size=12, fill=TOKENS["ink_muted"]))
 
     # Card 3: Delete Confirmation (Bottom-Left)
@@ -947,7 +947,7 @@ def build_s06() -> str:
     c3_r, _ = wrapped_text(
         gx1 + 572,
         gy2 + 114,
-        "• 为什么默认分开处理？\n  避免用户清理本地记录时意外抹掉正在进行的社区对话，同时把选择权明确交还给用户。\n\n• 社区侧删除同步规则：\n  若用户勾选或单独删除社区帖子，他人收藏室立即切换为「原内容已删除」，不再展示完整原文（与 S5 闭环）。\n\n• 不虚构「30天回收站恢复」等未确认承诺。",
+        "• 为什么默认分开处理？\n  避免用户清理本地记录时意外抹掉正在进行的社区对话，同时把选择权明确交还给用户。\n\n• 社区侧删除同步规则：\n  若用户勾选或单独删除社区帖子，原讨论删除后停止展示原文，他人收藏室显示「原内容已删除」（与 S5 闭环）。\n\n• 不虚构「30天回收站恢复」等未确认承诺。",
         304,
         size=12.5,
         line_h=20,

@@ -37,7 +37,7 @@
 <rect x="108.0" y="28.0" width="125.7" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="170.8" y="44.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">S3 · PATH B ENTRY</text>
 <text x="247.7" y="46.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="start">Echo · 客户旅程与关键交互场景视觉化</text>
 <text x="108.0" y="84.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="29" font-weight="700" fill="#1E293B" text-anchor="start">S3 关键交互场景：直接进入社区浏览讨论（路径 B 入口）</text>
-<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">不装 App 免登录可读｜只看不发即完成体验｜冷启动零讨论严禁展示私人收藏数</text>
+<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">不装 App 免登录可读｜只看不发即完成体验｜冷启动区分 0 条与 1—2 条讨论，不展示私人收藏数</text>
 
 <rect x="44.0" y="148.0" width="68.5" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="78.2" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">STEP 1–2</text>
 <text x="122.5" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">作品页直达（免登录可读）</text>
@@ -75,7 +75,7 @@
 <text x="80.0" y="784.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">昨天回复</text>
 <rect x="66.0" y="834.0" width="346.0" height="84.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
 <text x="80.0" y="860.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="start">首屏克制原则</text>
-<text x="80.0" y="880.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start"><tspan x="80.0" dy="0.0">首屏绝不放「登录解锁全部评论」或全屏下载遮罩，把阅读</tspan><tspan x="80.0" dy="16.5">当作一等公民。</tspan></text>
+<text x="80.0" y="880.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start"><tspan x="80.0" dy="0.0">首屏不放「登录解锁全部评论」或全屏下载遮罩，把阅读当</tspan><tspan x="80.0" dy="16.5">作一等公民。</tspan></text>
 <line x1="440" y1="568" x2="476" y2="568" stroke="#0D9488" stroke-width="2.8" marker-end="url(#arr-teal)" />
 <rect x="484.0" y="148.0" width="71.1" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="519.6" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">STEP 3–4</text>
 <text x="565.1" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">片段讨论串 · 看完即可离开</text>
@@ -111,7 +111,7 @@
 <text x="679.0" y="834.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="middle">想回复或收藏时 → 再触发按需登录</text>
 <line x1="880" y1="568" x2="916" y2="568" stroke="#DC2626" stroke-width="2.6" stroke-dasharray="6,4" marker-end="url(#arr-coral)" />
 <rect x="924.0" y="148.0" width="84.6" height="24.0" rx="12.0" fill="#FEE2E2" /><text x="966.3" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#DC2626" text-anchor="middle">COLD START</text>
-<text x="1018.6" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">冷启动 0 讨论降级态</text>
+<text x="1018.6" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">冷启动态（0 条 vs 1—2 条）</text>
 <rect x="928.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
 <rect x="924.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
 <rect x="932.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
@@ -125,8 +125,8 @@
 <text x="960.0" y="300.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">当前该片段暂无公开讨论</text>
 <rect x="949.0" y="360.0" width="346.0" height="260.0" rx="14" fill="#E8E0D2" opacity="0.65" />
 <rect x="946.0" y="356.0" width="346.0" height="260.0" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" />
-<text x="1119.0" y="412.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#1E293B" text-anchor="middle">这个片段还没有公开讨论</text>
-<text x="966.0" y="446.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="966.0" dy="0.0">不放置尴尬的空评论框，给出两个清晰、低压力的下一</tspan><tspan x="966.0" dy="18.0">步入口：</tspan></text>
+<text x="1119.0" y="412.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#1E293B" text-anchor="middle">暂无公开讨论</text>
+<text x="966.0" y="446.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="966.0" dy="0.0">0 条讨论时不放空评论框，给两个低压力入口（1—2 条</tspan><tspan x="966.0" dy="18.0">时正常展示已有讨论）：</tspan></text>
 <rect x="966.0" y="500.0" width="306.0" height="44.0" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4" />
 <text x="1119.0" y="527.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="middle">看看其他已有讨论的片段</text>
 <rect x="966.0" y="556.0" width="306.0" height="44.0" rx="10" fill="#0D9488" stroke="#0D9488" stroke-width="1.4" />
@@ -137,8 +137,8 @@
   <line x1="0" y1="-2.5" x2="0" y2="2" />
   <circle cx="0" cy="4.6" r="0.9" fill="#DC2626" stroke="none" />
 </g>
-<text x="992.0" y="677.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626" text-anchor="start">冷启动隐私红线（M1 审阅强制）</text>
-<text x="960.0" y="706.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="960.0" dy="0.0">× 严禁展示「已有 18 人私密收藏了此片段」</tspan><tspan x="960.0" dy="22.0">× 严禁泄露任何未公开的个人收藏数量</tspan><tspan x="960.0" dy="22.0">× 严禁伪造水军评论或虚构热度数值</tspan><tspan x="960.0" dy="22.0">✓ 仅展示真实的公开讨论状态</tspan></text>
+<text x="992.0" y="677.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626" text-anchor="start">冷启动展示边界（M1 审阅）</text>
+<text x="960.0" y="706.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="960.0" dy="0.0">• 0 条讨论：显示「暂无公开讨论」</tspan><tspan x="960.0" dy="22.0">• 1—2 条讨论：正常展示已有公开内容</tspan><tspan x="960.0" dy="22.0">× 不展示私人收藏数量或未公开互动</tspan><tspan x="960.0" dy="22.0">× 不虚构热度数值或模拟水军评论</tspan></text>
 <rect x="1371.0" y="188.0" width="508.0" height="356.0" rx="14" fill="#E8E0D2" opacity="0.65" />
 <rect x="1368.0" y="184.0" width="508.0" height="356.0" rx="14" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.6" />
 <rect x="1384.0" y="200.0" width="173.0" height="26.0" rx="13.0" fill="#CCFBF1" /><text x="1470.5" y="217.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#0D9488" text-anchor="middle">E-219 证据口径与指标定义</text>

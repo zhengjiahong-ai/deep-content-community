@@ -133,7 +133,7 @@
 <rect x="645.0" y="512.0" width="139.8" height="24.0" rx="12.0" fill="#7C3AED" /><text x="714.9" y="528.3" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">A → B 自愿分享（S4）</text>
 <text x="875.0" y="556.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="end">默认关闭 · 当次显式选公开范围</text>
 <rect x="1035.0" y="512.0" width="163.8" height="24.0" rx="12.0" fill="#7C3AED" /><text x="1116.9" y="528.3" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">B → A 自愿收藏讨论（S5）</text>
-<text x="1035.0" y="556.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="start">保留来源关联 · 候选能力（HYPOTHESIS）</text>
+<text x="1035.0" y="556.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.2" font-weight="600" fill="#7C3AED" text-anchor="start">P0 既定设计能力 · 使用意愿待验证（HYPOTHESIS）</text>
 <text x="1420.0" y="530.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">无强制跨空间转化漏斗</text>
 <text x="1420.0" y="552.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="1420.0" dy="0.0">只存不聊、只看不发均属有效完成状态；</tspan><tspan x="1420.0" dy="18.0">付费会员仅为可跳过节点，不阻断基础体验。</tspan></text>
 <rect x="44.0" y="600.0" width="1832.0" height="290.0" rx="16" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.6" />
@@ -158,7 +158,7 @@
 <text x="336.0" y="716.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start"><tspan x="336.0" dy="0.0">判断讨论有没有信息量</tspan></text>
 <text x="336.0" y="762.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="336.0" dy="0.0">作品页（不装 App 可读）</tspan><tspan x="336.0" dy="18.5">按片段/时间点组织</tspan></text>
 <line x1="336" y1="828" x2="542" y2="828" stroke="#E2E8F0" stroke-width="1" />
-<text x="336.0" y="852.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">冷启动不秀私人收藏数</text>
+<text x="336.0" y="852.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">冷启动不展示私人收藏数</text>
 <line x1="559" y1="762.0" x2="576" y2="762.0" stroke="#0D9488" stroke-width="2.4" marker-end="url(#arr-teal)" />
 <rect x="583.0" y="658.0" width="234.0" height="216.0" rx="12" fill="#E8E0D2" opacity="0.65" />
 <rect x="580.0" y="654.0" width="234.0" height="216.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
@@ -217,11 +217,11 @@
 </g>
 <text x="90.0" y="948.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#DC2626" text-anchor="start">三条关键失败路径与降级保护（避免只画理想顺利路径）</text>
 <text x="68.0" y="974.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">1. 锚点拿不到 / 链接失效</text>
-<text x="68.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="68.0" dy="0.0">自动降级为「标题 + 原链接 + 手工定位」，卡片显式标明「待补」或「链接可能失效」，保留本地快照，不</tspan><tspan x="68.0" dy="16.5">假装精确定位。</tspan></text>
-<text x="670.0" y="974.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">2. 社区冷启动（0–2 条讨论）</text>
-<text x="670.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="670.0" dy="0.0">仅展示「还没有公开讨论」，提供「看看其他片段」和「写下第一条」，绝不公开私人收藏数量或虚构热度。</tspan></text>
+<text x="68.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="68.0" dy="0.0">降级为「标题 + 原链接 + 手工定位」，卡片显式标明「待补」或「链接可能失效」，保留本地快照，不假装</tspan><tspan x="68.0" dy="16.5">精确定位。</tspan></text>
+<text x="670.0" y="974.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">2. 社区冷启动（区分 0 条与 1—2 条）</text>
+<text x="670.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="670.0" dy="0.0">0 条讨论显示「暂无公开讨论」并给「看看其他片段 / 写下第一条」；1—2 条正常展示已有内容；均不公开私</tspan><tspan x="670.0" dy="16.5">人收藏数或虚构热度。</tspan></text>
 <text x="1272.0" y="974.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">3. 用户只想存、不想聊</text>
-<text x="1272.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="1272.0" dy="0.0">路径 A 全程不插入社区强弹窗，分享按钮置于次要位置；原讨论被删除时收藏室仅留用户批注与失效态，不</tspan><tspan x="1272.0" dy="16.5">续展原文。</tspan></text>
+<text x="1272.0" y="994.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="1272.0" dy="0.0">路径 A 全程不插入社区强弹窗，分享按钮置于次要位置；原讨论被删除后收藏室停止展示原文，仅留用户批</tspan><tspan x="1272.0" dy="16.5">注与失效态。</tspan></text>
 
 <rect x="0" y="1036" width="1920" height="44" fill="#F3EDE2" opacity="0.92" />
 <line x1="0" y1="1036" x2="1920" y2="1036" stroke="#CBD5E1" stroke-width="1.2" />
