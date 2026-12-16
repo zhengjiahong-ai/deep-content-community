@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1240" viewBox="0 0 1920 1240">
+<defs>
+  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.15" fill="#DDD5C7" />
+  </pattern>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B" />
+  </marker>
+  <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB" />
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488" />
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED" />
+  </marker>
+  <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626" />
+  </marker>
+  <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706" />
+  </marker>
+</defs>
+<rect width="1920" height="1240" fill="#FAF7F2" />
+<rect width="1920" height="1240" fill="url(#dotGrid)" />
+<rect x="0" y="0" width="1920" height="106" fill="#F3EDE2" opacity="0.82" />
+<line x1="0" y1="106" x2="1920" y2="106" stroke="#CBD5E1" stroke-width="1.5" />
+<g transform="translate(62.0,54.0) scale(0.780)">
+  <circle cx="0" cy="0" r="29" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" />
+  <path d="M -7 -13 A 14 14 0 0 0 -7 13" fill="none" stroke="#2563EB" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M -14 -19 A 21 21 0 0 0 -14 19" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+  <circle cx="0" cy="0" r="4.8" fill="#D97706" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 7 -13 A 14 14 0 0 1 7 13" fill="none" stroke="#0D9488" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M 14 -19 A 21 21 0 0 1 14 19" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+</g>
+<rect x="108.0" y="28.0" width="154.0" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="185.0" y="44.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">TASK 1 · PATH B MATRIX</text>
+<text x="276.0" y="46.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="start">Echo · 客户旅程与关键交互场景视觉化</text>
+<text x="108.0" y="84.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="29" font-weight="700" fill="#1E293B" text-anchor="start">路径 B：内容社区七阶段详细旅程矩阵</text>
+<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">示例情景：小苏（24岁·研究生，合成角色）｜通过读书会群链接进入 EP.18 作品页</text>
+
+<rect x="47.0" y="130.0" width="1832.0" height="920.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="44.0" y="126.0" width="1832.0" height="920.0" rx="14" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.8" />
+<rect x="45" y="127" width="152" height="56" rx="12" fill="#1E293B" />
+<rect x="45" y="168" width="152" height="15" fill="#1E293B" />
+<rect x="182" y="127" width="15" height="56" fill="#1E293B" />
+<text x="120.0" y="160.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">旅程维度</text>
+<rect x="196" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="196" y1="126" x2="196" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="212.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">01  认知</text>
+<text x="212.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">CH / CR</text>
+<rect x="436" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="436" y1="126" x2="436" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="452.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">02  评估</text>
+<text x="452.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">VP / CH</text>
+<rect x="676" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="676" y1="126" x2="676" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="692.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">03  购买</text>
+<text x="692.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">RS / CH</text>
+<rect x="916" y="127" width="240" height="56" fill="#0D9488" />
+<line x1="916" y1="126" x2="916" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="932.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#FFFFFF" text-anchor="start">04  使用（含可选互动）</text>
+<text x="932.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="start" opacity="0.9">VP / KA / KR</text>
+<rect x="1156" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="1156" y1="126" x2="1156" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="1172.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">05  售后</text>
+<text x="1172.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">CR / KA</text>
+<rect x="1396" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="1396" y1="126" x2="1396" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="1412.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">06  评价</text>
+<text x="1412.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">CR / VP</text>
+<rect x="1636" y="127" width="240" height="56" fill="#CCFBF1" />
+<line x1="1636" y1="126" x2="1636" y2="1046" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="1652.0" y="152.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16.5" font-weight="700" fill="#0D9488" text-anchor="start">07  复购</text>
+<text x="1652.0" y="172.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start" opacity="0.9">RS / CR</text>
+<rect x="45" y="182" width="152" height="118" fill="#F3EDE2" />
+<line x1="44" y1="182" x2="1876" y2="182" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="246.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">用户目标</text>
+<rect x="197" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="210.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="210.0" dy="0.0">看到别人在聊自己关心的作品或片段</tspan></text>
+<rect x="437" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="450.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">快速判断这条讨论有没有信息量</tspan></text>
+<rect x="677" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="690.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="690.0" dy="0.0">零门槛获得浏览与参与资格</tspan></text>
+<rect x="917" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="930.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">看懂不同人的理解；愿意时再补充或</tspan><tspan x="930.0" dy="20.0">带走</tspan></text>
+<rect x="1157" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="1170.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="1170.0" dy="0.0">及时处理不适内容与个人隐私撤回</tspan></text>
+<rect x="1397" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="1410.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="1410.0" dy="0.0">判断这个社区值不值得再次回来</tspan></text>
+<rect x="1637" y="183" width="238" height="116" fill="#FFFFFF" />
+<text x="1650.0" y="210.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="1650.0" dy="0.0">形成持续回访习惯，或按需订阅会员</tspan></text>
+<rect x="45" y="300" width="152" height="148" fill="#F3EDE2" />
+<line x1="44" y1="300" x2="1876" y2="300" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="379.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">关键行为</text>
+<rect x="197" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="210.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="210.0" dy="0.0">在读书会群、创作者主页或朋友转发</tspan><tspan x="210.0" dy="20.0">中看到一条 Echo 讨论链接</tspan></text>
+<rect x="437" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="450.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">在浏览器打开作品页，浏览按时间点</tspan><tspan x="450.0" dy="20.0">排列的片段与回复</tspan></text>
+<rect x="677" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="690.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="690.0" dy="0.0">多数场景直接免费浏览；仅当要回复</tspan><tspan x="690.0" dy="20.0">或收藏讨论时按需登录；会员可选</tspan></text>
+<rect x="917" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="930.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">阅读片段讨论、点看上下文；看完可</tspan><tspan x="930.0" dy="20.0">直接离开，或自愿回复/收藏回收藏</tspan><tspan x="930.0" dy="20.0">室</tspan></text>
+<rect x="1157" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="1170.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1170.0" dy="0.0">举报违规讨论、删除自己发过的内容</tspan><tspan x="1170.0" dy="20.0">、修改公开范围或关闭通知</tspan></text>
+<rect x="1397" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="1410.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1410.0" dy="0.0">观察是否有真诚回应、是否持续出现</tspan><tspan x="1410.0" dy="20.0">有质量的片段讨论</tspan></text>
+<rect x="1637" y="301" width="238" height="146" fill="#FAF7F2" />
+<text x="1650.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1650.0" dy="0.0">持续免费回访阅读与交流；个人管理</tspan><tspan x="1650.0" dy="20.0">需求强时可选订阅会员</tspan></text>
+<rect x="45" y="448" width="152" height="136" fill="#F3EDE2" />
+<line x1="44" y1="448" x2="1876" y2="448" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="521.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">核心触点</text>
+<rect x="197" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="210.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="210.0" dy="0.0">微信、兴趣社群、创作者主页转发的</tspan><tspan x="210.0" dy="20.0">作品/片段链接</tspan></text>
+<rect x="437" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="450.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">社区作品页（无 App、免登录即可直</tspan><tspan x="450.0" dy="20.0">接阅读）</tspan></text>
+<rect x="677" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="690.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="690.0" dy="0.0">作品页底部轻量按需登录提示、可选</tspan><tspan x="690.0" dy="20.0">会员入口</tspan></text>
+<rect x="917" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="930.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">作品页、片段讨论串、上下文锚点、</tspan><tspan x="930.0" dy="20.0">收藏讨论按钮</tspan></text>
+<rect x="1157" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="1170.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1170.0" dy="0.0">每条内容的一级菜单（举报/删除）</tspan><tspan x="1170.0" dy="20.0">、隐私设置、通知中心</tspan></text>
+<rect x="1397" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="1410.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1410.0" dy="0.0">真实回复通知、作品页新讨论更新</tspan></text>
+<rect x="1637" y="449" width="238" height="134" fill="#FFFFFF" />
+<text x="1650.0" y="476.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1650.0" dy="0.0">作品页、社区规范页、可选个人会员</tspan><tspan x="1650.0" dy="20.0">入口</tspan></text>
+<rect x="45" y="584" width="152" height="140" fill="#F3EDE2" />
+<line x1="44" y1="584" x2="1876" y2="584" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="659.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#DC2626" text-anchor="middle">主要阻碍</text>
+<rect x="197" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="210.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="210.0" dy="0.0">警惕「又是一个要下载注册的新社区</tspan><tspan x="210.0" dy="20.0">」，缺乏进入理由</tspan></text>
+<rect x="437" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="450.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="450.0" dy="0.0">页面冷清、讨论太少，或脱离原文看</tspan><tspan x="450.0" dy="20.0">不懂别人在聊哪一段</tspan></text>
+<rect x="677" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="690.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="690.0" dy="0.0">一进页面就弹全屏注册墙，把只想看</tspan><tspan x="690.0" dy="20.0">讨论的读者挡在门外</tspan></text>
+<rect x="917" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="930.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="930.0" dy="0.0">讨论与原文对不上；怕说错不敢发；</tspan><tspan x="930.0" dy="20.0">发了没人回应</tspan></text>
+<rect x="1157" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="1170.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="1170.0" dy="0.0">找不到举报入口；不知如何撤回已发</tspan><tspan x="1170.0" dy="20.0">内容；被删帖后残留风险</tspan></text>
+<rect x="1397" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="1410.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="1410.0" dy="0.0">社区冷清、缺乏新讨论供给，导致看</tspan><tspan x="1410.0" dy="20.0">完一次不再回访</tspan></text>
+<rect x="1637" y="585" width="238" height="138" fill="#FEF2F2" />
+<text x="1650.0" y="612.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#DC2626" text-anchor="start"><tspan x="1650.0" dy="0.0">社区氛围恶化、出现广告或争吵；担</tspan><tspan x="1650.0" dy="20.0">心付费破坏社区公平</tspan></text>
+<rect x="45" y="724" width="152" height="184" fill="#F3EDE2" />
+<line x1="44" y1="724" x2="1876" y2="724" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="811.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#0D9488" text-anchor="middle">产品响应</text>
+<text x="120.0" y="832.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="middle">与兜底</text>
+<rect x="197" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="210.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="210.0" dy="0.0">链接自带作品与片段上下文预览，直</tspan><tspan x="210.0" dy="20.0">接传达讨论焦点，不必先装 App</tspan></text>
+<rect x="437" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="450.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">按整期节目或片段时间点组织讨论；</tspan><tspan x="450.0" dy="20.0">0 条显示「暂无公开讨论」，1—2 条</tspan><tspan x="450.0" dy="20.0">正常展示已有内容，不展示私人收藏</tspan><tspan x="450.0" dy="20.0">数</tspan></text>
+<rect x="677" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="690.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="690.0" dy="0.0">浏览不设账号门槛，首屏不做「注册</tspan><tspan x="690.0" dy="20.0">解锁更多」漏斗；基础回复与收藏均</tspan><tspan x="690.0" dy="20.0">不收费</tspan></text>
+<rect x="917" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="930.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">可讨论整期节目或具体片段；片段讨</tspan><tspan x="930.0" dy="20.0">论保留时间点；回复有通知，也可只</tspan><tspan x="930.0" dy="20.0">看或收藏</tspan></text>
+<rect x="1157" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="1170.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1170.0" dy="0.0">举报置于一级菜单并通过站内通知反</tspan><tspan x="1170.0" dy="20.0">馈；删除后他人收藏室停止展示原文</tspan><tspan x="1170.0" dy="20.0">，仅留批注与失效态</tspan></text>
+<rect x="1397" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="1410.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1410.0" dy="0.0">初期集中运营少量作品保障密度；仅</tspan><tspan x="1410.0" dy="20.0">在收到真实回复时提醒，不发营销推</tspan><tspan x="1410.0" dy="20.0">送</tspan></text>
+<rect x="1637" y="725" width="238" height="182" fill="#F0FDFA" />
+<text x="1650.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1650.0" dy="0.0">社区规范与治理机制前置；会员仅提</tspan><tspan x="1650.0" dy="20.0">供个人管理增值，不售卖「发言权」</tspan><tspan x="1650.0" dy="20.0">或流量加权</tspan></text>
+<rect x="45" y="908" width="152" height="138" fill="#F3EDE2" />
+<line x1="44" y1="908" x2="1876" y2="908" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="120.0" y="972.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="middle">待验证指标</text>
+<text x="120.0" y="993.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="600" fill="#1E293B" text-anchor="middle">(HYPOTHESIS)</text>
+<rect x="197" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="210.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="210.0" dy="0.0">链接打开率（未登录）、来源分布（</tspan><tspan x="210.0" dy="20.0">无目标值）</tspan></text>
+<rect x="437" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="450.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="450.0" dy="0.0">首屏跳出率、滚动深度、片段点击率</tspan><tspan x="450.0" dy="20.0">（无目标值）</tspan></text>
+<rect x="677" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="690.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="690.0" dy="0.0">注册墙触发率、因注册流失比例（无</tspan><tspan x="690.0" dy="20.0">目标值）</tspan></text>
+<rect x="917" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="930.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="930.0" dy="0.0">片段锚点点击率、浏览到回复转化率</tspan><tspan x="930.0" dy="20.0">（回复÷浏览）、讨论收藏率</tspan></text>
+<rect x="1157" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="1170.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="1170.0" dy="0.0">举报处理时长、撤回操作完成率（不</tspan><tspan x="1170.0" dy="20.0">虚构 SLA 承诺）</tspan></text>
+<rect x="1397" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="1410.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="1410.0" dy="0.0">7 日回访率、二次打开来源（无目标</tspan><tspan x="1410.0" dy="20.0">值）</tspan></text>
+<rect x="1637" y="909" width="238" height="136" fill="#FFFFFF" />
+<text x="1650.0" y="936.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="start"><tspan x="1650.0" dy="0.0">月度回访率、举报复发率（无目标值</tspan><tspan x="1650.0" dy="20.0">）</tspan></text>
+<rect x="44" y="126" width="1832" height="920" rx="14" fill="none" stroke="#1E293B" stroke-width="1.8" />
+<rect x="44.0" y="1068.0" width="1832.0" height="108.0" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+<rect x="66.0" y="1086.0" width="217.8" height="26.0" rx="13.0" fill="#0D9488" /><text x="174.9" y="1103.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">路径 B 核心设计判断与 E-219 口径</text>
+<text x="66.0" y="1132.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="66.0" dy="0.0">1) 多数场景下「购买」是 0 元且无账号的：把阅读当成一等公民，不设注册墙。2) 2024 年调查显示 54.6% 受访者阅读评论、19.4% 发表评论（E-219），两项可能重叠，不推算「80%纯浏览占比」；使用阶段指标采用 M1 定稿口径「浏览到回复转化率（回复人数÷浏览人数）」。</tspan></text>
+
+<rect x="0" y="1196" width="1920" height="44" fill="#F3EDE2" opacity="0.92" />
+<line x1="0" y1="1196" x2="1920" y2="1196" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="44.0" y="1223.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">依据：M4 customer-journey.md（经 M1 审阅修订）与 E-219｜设计预期路径，非真实社区实测；EP.18 / 12 条回复均为情景示例</text>
+<text x="1876.0" y="1223.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="500" fill="#64748B" text-anchor="end">Echo｜深度内容思考与共鸣社区 · M3 Phase 3</text>
+</svg>

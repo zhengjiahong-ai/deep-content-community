@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.15" fill="#DDD5C7" />
+  </pattern>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B" />
+  </marker>
+  <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB" />
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488" />
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED" />
+  </marker>
+  <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626" />
+  </marker>
+  <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706" />
+  </marker>
+</defs>
+<rect width="1920" height="1080" fill="#FAF7F2" />
+<rect width="1920" height="1080" fill="url(#dotGrid)" />
+<rect x="0" y="0" width="1920" height="106" fill="#F3EDE2" opacity="0.82" />
+<line x1="0" y1="106" x2="1920" y2="106" stroke="#CBD5E1" stroke-width="1.5" />
+<g transform="translate(62.0,54.0) scale(0.780)">
+  <circle cx="0" cy="0" r="29" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" />
+  <path d="M -7 -13 A 14 14 0 0 0 -7 13" fill="none" stroke="#2563EB" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M -14 -19 A 21 21 0 0 0 -14 19" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+  <circle cx="0" cy="0" r="4.8" fill="#D97706" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 7 -13 A 14 14 0 0 1 7 13" fill="none" stroke="#0D9488" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M 14 -19 A 21 21 0 0 1 14 19" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+</g>
+<rect x="108.0" y="28.0" width="133.8" height="24.0" rx="12.0" fill="#EDE9FE" /><text x="174.9" y="44.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">S4 · A → B OPTIONAL</text>
+<text x="255.8" y="46.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="start">Echo · 客户旅程与关键交互场景视觉化</text>
+<text x="108.0" y="84.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="29" font-weight="700" fill="#1E293B" text-anchor="start">S4 关键交互场景：从收藏室主动分享到社区（A → B 自愿连接）</text>
+<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">默认关闭、入口靠后｜发布前必须当次显式选择公开范围（默认不预选）｜取消即回到私密</text>
+
+<rect x="44.0" y="148.0" width="68.5" height="24.0" rx="12.0" fill="#EDE9FE" /><text x="78.2" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">STEP 1–2</text>
+<text x="122.5" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">主动点「带到社区」选挂载</text>
+<rect x="48.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="44.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="52.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="70.0" cy="208.0" r="3.5" fill="#7C3AED" />
+<text x="82.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 选择挂载位置</text>
+<text x="412.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="52.0" y1="226.0" x2="426.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="66.0" y="244.0" width="346.0" height="146.0" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3" />
+<g transform="translate(88.0,270.0) scale(0.95)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-6" y="-1" width="12" height="9" rx="2" fill="#2563EB" fill-opacity="0.12" />
+  <path d="M -3.5 -1 V -4.5 A 3.5 3.5 0 0 1 3.5 -4.5 V -1" />
+</g>
+<text x="106.0" y="275.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#2563EB" text-anchor="start">当前个人记录（仅自己可见）</text>
+<text x="80.0" y="308.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">庙会不是传统，是有人还需要它。</text>
+<text x="80.0" y="336.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="400" fill="#475569" text-anchor="start">来源：EP.18 · 24:15 [示例]</text>
+<text x="80.0" y="366.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#7C3AED" text-anchor="start">用户从详情页次要入口主动点击「带到社区」</text>
+<text x="68.0" y="412.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="start">选择要挂载到的社区位置：</text>
+<rect x="69.0" y="432.0" width="346.0" height="114.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="66.0" y="428.0" width="346.0" height="114.0" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="2.0" />
+<circle cx="90" cy="460" r="9" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2" />
+<circle cx="90" cy="460" r="4.5" fill="#7C3AED" />
+<text x="110.0" y="465.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#7C3AED" text-anchor="start">挂载到具体片段（推荐）</text>
+<text x="110.0" y="488.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="110.0" dy="0.0">EP.18 · 24:15 时间点讨论串，让读者直接看到对应片段</tspan><tspan x="110.0" dy="17.0">上下文。</tspan></text>
+<rect x="66.0" y="558.0" width="346.0" height="104.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+<circle cx="90" cy="590" r="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+<text x="110.0" y="595.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="600" fill="#1E293B" text-anchor="start">挂载到作品级（EP.18 整集）</text>
+<text x="110.0" y="618.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start"><tspan x="110.0" dy="0.0">适合谈论整期节目或跨段落的整体感受。</tspan></text>
+<rect x="66.0" y="688.0" width="346.0" height="48.0" rx="10" fill="#7C3AED" stroke="#7C3AED" stroke-width="1.4" />
+<text x="239.0" y="718.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">下一步：进入发布预览</text>
+<rect x="66.0" y="756.0" width="346.0" height="88.0" rx="10" fill="#F3EDE2" stroke="#E2E8F0" stroke-width="1" />
+<text x="80.0" y="782.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="start">独立发问备选（社区侧入口）</text>
+<text x="80.0" y="806.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start">只想问一句时，允许不带收藏记录直接在社区发帖。</text>
+<line x1="440" y1="568" x2="476" y2="568" stroke="#7C3AED" stroke-width="2.8" marker-end="url(#arr-purple)" />
+<rect x="484.0" y="148.0" width="57.7" height="24.0" rx="12.0" fill="#FEE2E2" /><text x="512.8" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#DC2626" text-anchor="middle">STEP 3</text>
+<text x="551.7" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">发布预览 · 显式选公开范围</text>
+<rect x="488.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="484.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="492.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="510.0" cy="208.0" r="3.5" fill="#DC2626" />
+<text x="522.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 发布预览与范围确认</text>
+<text x="852.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="492.0" y1="226.0" x2="866.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="506.0" y="244.0" width="346.0" height="88.0" rx="10" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="520.0" y="268.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#64748B" text-anchor="start">1. 引用片段与出处（独立区分）</text>
+<text x="520.0" y="292.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="13" font-weight="700" fill="#0D9488" text-anchor="start">EP.18 · 24:15 [示例]</text>
+<text x="520.0" y="314.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">“民俗其实是被需要才留下来的”</text>
+<rect x="506.0" y="344.0" width="346.0" height="114.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="520.0" y="368.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#64748B" text-anchor="start">2. 我的随记（可改标题 · 可选是否显示昵称）</text>
+<text x="520.0" y="396.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">庙会不是传统，是有人还需要它。</text>
+<text x="520.0" y="430.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start">[✓] 显示昵称（小林）    |    编辑标题</text>
+<rect x="509.0" y="478.0" width="346.0" height="214.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="506.0" y="474.0" width="346.0" height="214.0" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2.0" />
+<rect x="520.0" y="488.0" width="183.8" height="22.0" rx="11.0" fill="#DC2626" /><text x="611.9" y="503.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">必填 · 默认不预选任何公开选项</text>
+<text x="520.0" y="532.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="start">3. 请选择本次公开范围：</text>
+<rect x="520.0" y="546.0" width="318.0" height="56.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+<circle cx="542" cy="574" r="8.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" />
+<text x="560.0" y="570.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">仅链接可见</text>
+<text x="560.0" y="590.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">仅拿到此链接的朋友可阅读</text>
+<rect x="520.0" y="612.0" width="318.0" height="58.0" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+<circle cx="542" cy="641" r="8.5" fill="#FFFFFF" stroke="#DC2626" stroke-width="2" />
+<text x="560.0" y="637.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">所有可浏览该作品的人</text>
+<text x="560.0" y="657.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">挂载于作品页公开片段讨论区</text>
+<rect x="506.0" y="708.0" width="346.0" height="48.0" rx="10" fill="#CBD5E1" stroke="#64748B" stroke-width="1.2" />
+<text x="679.0" y="738.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#475569" text-anchor="middle">请先选择公开范围后发布</text>
+<text x="679.0" y="776.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#DC2626" text-anchor="middle">选择结果显示在发布按钮旁，确认后方可点亮</text>
+<rect x="506.0" y="792.0" width="346.0" height="42.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3" />
+<text x="679.0" y="818.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">取消分享（记录保持仅自己私密）</text>
+<line x1="880" y1="568" x2="916" y2="568" stroke="#7C3AED" stroke-width="2.8" marker-end="url(#arr-purple)" />
+<rect x="924.0" y="148.0" width="57.7" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="952.8" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">STEP 4</text>
+<text x="991.7" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">发布落位 · 原记录标「已分享」</text>
+<rect x="928.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="924.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="932.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="950.0" cy="208.0" r="3.5" fill="#0D9488" />
+<text x="962.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 发布完成</text>
+<text x="1292.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="932.0" y1="226.0" x2="1306.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="946.0" y="244.0" width="346.0" height="54.0" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.4" />
+<text x="960.0" y="277.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="start">✓ 已挂载至 EP.18 · 24:15 片段讨论</text>
+<rect x="949.0" y="322.0" width="346.0" height="174.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="946.0" y="318.0" width="346.0" height="174.0" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5" />
+<rect x="960.0" y="332.0" width="188.0" height="22.0" rx="11.0" fill="#CCFBF1" /><text x="1054.0" y="347.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.2" font-weight="600" fill="#0D9488" text-anchor="middle">本次选择：所有可浏览该作品的人</text>
+<text x="960.0" y="380.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">庙会不是传统，是有人还需要它。</text>
+<text x="960.0" y="408.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="400" fill="#475569" text-anchor="start">挂载位置：EP.18 · 24:15 [示例]</text>
+<text x="960.0" y="438.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">随时可修改公开范围或单独删除社区帖子</text>
+<text x="960.0" y="466.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#0D9488" text-anchor="start">有真实回复时才发站内通知（无营销推送）</text>
+<text x="950.0" y="516.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="start">个人收藏室原记录同步显示状态：</text>
+<rect x="946.0" y="530.0" width="346.0" height="128.0" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3" />
+<rect x="960.0" y="544.0" width="89.0" height="22.0" rx="11.0" fill="#EDE9FE" /><text x="1004.5" y="559.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#7C3AED" text-anchor="middle">已分享至社区</text>
+<text x="960.0" y="590.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">庙会不是传统，是有人还需要它。</text>
+<text x="960.0" y="618.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">删除个人记录时默认不联动删除社区帖（见 S6）</text>
+<rect x="946.0" y="680.0" width="346.0" height="134.0" rx="12" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="960.0" y="708.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="start">发布后克制约束</text>
+<text x="960.0" y="732.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="960.0" dy="0.0">• 不进入泛娱乐推荐信息流</tspan><tspan x="960.0" dy="20.0">• 不强制关注作者、不加好友、不设私信</tspan><tspan x="960.0" dy="20.0">• 下次分享仍须重新选择，不继承上次公开范围</tspan></text>
+<rect x="1371.0" y="188.0" width="508.0" height="286.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="184.0" width="508.0" height="286.0" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6" />
+<rect x="1384.0" y="200.0" width="202.0" height="26.0" rx="13.0" fill="#FEE2E2" /><text x="1485.0" y="217.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#DC2626" text-anchor="middle">异常降级 · 来源锚点失效时分享</text>
+<rect x="1388.0" y="242.0" width="468.0" height="120.0" rx="10" fill="#F3EDE2" stroke="#DC2626" stroke-width="1.2" />
+<rect x="1404.0" y="258.0" width="169.5" height="22.0" rx="11.0" fill="#FEE2E2" /><text x="1488.8" y="273.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#DC2626" text-anchor="middle">来源链接已失效（显式标注）</text>
+<text x="1404.0" y="304.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="start">仍允许用户发布该条思考讨论</text>
+<text x="1404.0" y="330.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">卡片上明示「来源链接失效」，避免读者误以为内容丢失</text>
+<text x="1388.0" y="392.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">同时保留「不带收藏记录直接发问」的社区独立入口，</text>
+<text x="1388.0" y="414.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">确保路径 B 发言不以路径 A 收藏为前置条件。</text>
+<rect x="1371.0" y="498.0" width="508.0" height="470.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="494.0" width="508.0" height="470.0" rx="14" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.6" />
+<rect x="1384.0" y="510.0" width="136.5" height="26.0" rx="13.0" fill="#EDE9FE" /><text x="1452.2" y="527.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#7C3AED" text-anchor="middle">隐私红线与访谈依据</text>
+<text x="1388.0" y="556.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1388.0" dy="0.0">• 访谈依据：U01、U04、U07 有交流与期待回应的动机线索；而 U05、U06 对公</tspan><tspan x="1388.0" dy="21.5">开讨论兴趣较弱。</tspan><tspan x="1388.0" dy="21.5"></tspan><tspan x="1388.0" dy="21.5">• 因此 S4 必须满足四项约束：</tspan><tspan x="1388.0" dy="21.5">  1) 默认关闭：保存完成后不主动弹分享；</tspan><tspan x="1388.0" dy="21.5">  2) 入口靠后：置于记录详情次要区域；</tspan><tspan x="1388.0" dy="21.5">  3) 显式选择：每次发布必须手动勾选「仅链接可见」或「所有可浏览该作品的</tspan><tspan x="1388.0" dy="21.5">人」，默认不预选；</tspan><tspan x="1388.0" dy="21.5">  4) 随时撤回：取消即回到私密，发布后仍可改范围或删除。</tspan><tspan x="1388.0" dy="21.5"></tspan><tspan x="1388.0" dy="21.5">• 对应画布模块：VP（分享是选项）、CR（公开范围自主）、KA（作品与片段讨</tspan><tspan x="1388.0" dy="21.5">论组织）。</tspan></text>
+
+<rect x="0" y="1036" width="1920" height="44" fill="#F3EDE2" opacity="0.92" />
+<line x1="0" y1="1036" x2="1920" y2="1036" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="44.0" y="1063.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">设计方案示意（非已上线产品）｜隐私约束：不默认预选「所有可浏览者」，不自动同步，不进入泛娱乐信息流</text>
+<text x="1876.0" y="1063.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="500" fill="#64748B" text-anchor="end">Echo｜深度内容思考与共鸣社区 · M3 Phase 3</text>
+</svg>

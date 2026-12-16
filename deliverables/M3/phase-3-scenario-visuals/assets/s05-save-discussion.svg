@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.15" fill="#DDD5C7" />
+  </pattern>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B" />
+  </marker>
+  <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB" />
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488" />
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED" />
+  </marker>
+  <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626" />
+  </marker>
+  <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706" />
+  </marker>
+</defs>
+<rect width="1920" height="1080" fill="#FAF7F2" />
+<rect width="1920" height="1080" fill="url(#dotGrid)" />
+<rect x="0" y="0" width="1920" height="106" fill="#F3EDE2" opacity="0.82" />
+<line x1="0" y1="106" x2="1920" y2="106" stroke="#CBD5E1" stroke-width="1.5" />
+<g transform="translate(62.0,54.0) scale(0.780)">
+  <circle cx="0" cy="0" r="29" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" />
+  <path d="M -7 -13 A 14 14 0 0 0 -7 13" fill="none" stroke="#2563EB" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M -14 -19 A 21 21 0 0 0 -14 19" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+  <circle cx="0" cy="0" r="4.8" fill="#D97706" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 7 -13 A 14 14 0 0 1 7 13" fill="none" stroke="#0D9488" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M 14 -19 A 21 21 0 0 1 14 19" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+</g>
+<rect x="108.0" y="28.0" width="133.8" height="24.0" rx="12.0" fill="#EDE9FE" /><text x="174.9" y="44.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">S5 · B → A OPTIONAL</text>
+<text x="255.8" y="46.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="start">Echo · 客户旅程与关键交互场景视觉化</text>
+<text x="108.0" y="84.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="29" font-weight="700" fill="#1E293B" text-anchor="start">S5 关键交互场景：将有启发的讨论收藏回个人收藏室（B → A 自愿连接）</text>
+<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">区分「讨论」与「片段」类型｜按需登录｜原讨论删除/隐藏后不续展完整原文，仅留用户批注与失效态</text>
+
+<rect x="44.0" y="148.0" width="55.0" height="24.0" rx="12.0" fill="#CCFBF1" /><text x="71.5" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#0D9488" text-anchor="middle">STEP 1</text>
+<text x="109.0" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">在讨论串点击「收藏讨论」</text>
+<rect x="48.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="44.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="52.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="70.0" cy="208.0" r="3.5" fill="#0D9488" />
+<text x="82.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · EP.18 讨论串</text>
+<text x="412.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="52.0" y1="226.0" x2="426.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="69.0" y="248.0" width="346.0" height="212.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="66.0" y="244.0" width="346.0" height="212.0" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.8" />
+<text x="80.0" y="272.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="start">原作者：小苏 [示例] · 回复于 EP.18 · 24:15</text>
+<text x="80.0" y="302.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="80.0" dy="0.0">我们那边的庙会是反过来，平时没人去，过年返乡</tspan><tspan x="80.0" dy="21.0">才想起，情绪价值大于日常实用。</tspan></text>
+<line x1="80" y1="386" x2="398" y2="386" stroke="#E2E8F0" stroke-width="1" />
+<rect x="240.0" y="400.0" width="156.0" height="38.0" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.8" />
+<g transform="translate(260.0,419.0) scale(0.90)" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-width="1.8" stroke-linejoin="round">
+  <path d="M -5 -7 H 5 V 7 L 0 3.5 L -5 7 Z" />
+</g>
+<text x="276.0" y="424.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#7C3AED" text-anchor="start">收藏这条讨论</text>
+<text x="80.0" y="424.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">回复</text>
+<rect x="69.0" y="492.0" width="346.0" height="210.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="66.0" y="488.0" width="346.0" height="210.0" rx="14" fill="#F3EDE2" stroke="#1E293B" stroke-width="1.5" />
+<rect x="80.0" y="504.0" width="198.9" height="22.0" rx="11.0" fill="#FEF3C7" /><text x="179.5" y="519.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#D97706" text-anchor="middle">按需登录触发点（仅收藏/回复时）</text>
+<text x="80.0" y="550.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">登录后可将讨论存入个人收藏室</text>
+<text x="80.0" y="576.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="80.0" dy="0.0">游客浏览无需登录；点击收藏涉及写入个人库，此时轻量引</tspan><tspan x="80.0" dy="18.0">导登录，登录完成后直接回到收藏卡。</tspan></text>
+<rect x="80.0" y="636.0" width="318.0" height="42.0" rx="8" fill="#1E293B" stroke="#1E293B" stroke-width="1.2" />
+<text x="239.0" y="662.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">一键登录并继续收藏</text>
+<rect x="66.0" y="722.0" width="346.0" height="100.0" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="80.0" y="748.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#0D9488" text-anchor="start">示例情景回放（故事三：小林收藏小苏回复）</text>
+<text x="80.0" y="770.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start"><tspan x="80.0" dy="0.0">小林收到小苏回复通知后点开阅读，主动将其收藏回个人收</tspan><tspan x="80.0" dy="17.0">藏室；若未登录则在此处按需触发登录。</tspan></text>
+<line x1="440" y1="568" x2="476" y2="568" stroke="#7C3AED" stroke-width="2.8" marker-end="url(#arr-purple)" />
+<rect x="484.0" y="148.0" width="71.1" height="24.0" rx="12.0" fill="#EDE9FE" /><text x="519.6" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="middle">STEP 2–3</text>
+<text x="565.1" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">讨论收藏卡 · 保留来源关联</text>
+<rect x="488.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="484.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="492.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="510.0" cy="208.0" r="3.5" fill="#7C3AED" />
+<text x="522.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 收藏讨论卡</text>
+<text x="852.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="492.0" y1="226.0" x2="866.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="506.0" y="244.0" width="346.0" height="244.0" rx="12" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5" />
+<rect x="520.0" y="258.0" width="181.0" height="22.0" rx="11.0" fill="#7C3AED" /><text x="610.5" y="273.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">类型：讨论（与普通片段区分）</text>
+<text x="520.0" y="302.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">原作者：小苏 [示例]（可匿名）｜收藏者：小林</text>
+<text x="520.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#1E293B" text-anchor="start"><tspan x="520.0" dy="0.0">“我们那边的庙会是反过来，平时没人去，过年返乡</tspan><tspan x="520.0" dy="20.0">才想起，情绪价值大于日常实用。”</tspan></text>
+<rect x="520.0" y="406.0" width="318.0" height="62.0" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+<text x="532.0" y="430.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#1E293B" text-anchor="start">所属作品：EP.18 日常民俗与当代生活</text>
+<text x="532.0" y="452.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#7C3AED" text-anchor="start">片段 24:15 · 保留原讨论入口链接</text>
+<text x="508.0" y="510.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="start">写一句「为什么存它」（可选批注）</text>
+<rect x="506.0" y="524.0" width="346.0" height="118.0" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.8" />
+<text x="520.0" y="558.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#1E293B" text-anchor="start">不同地区对庙会的体验差异，补足我之前的观察。</text>
+<text x="520.0" y="614.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">批注仅自己可见，归属个人收藏室</text>
+<rect x="509.0" y="668.0" width="346.0" height="50.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="506.0" y="664.0" width="346.0" height="50.0" rx="12" fill="#7C3AED" stroke="#7C3AED" stroke-width="1.4" />
+<text x="679.0" y="695.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">存入个人收藏室（标记为「讨论」）</text>
+<rect x="506.0" y="734.0" width="346.0" height="88.0" rx="10" fill="#F3EDE2" stroke="#E2E8F0" stroke-width="1" />
+<text x="520.0" y="760.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="start">不抄录全文副本原则</text>
+<text x="520.0" y="784.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start">保存的是讨论来源关联与上下文入口，尊重原作者</text>
+<text x="520.0" y="804.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start">后续的删除或隐藏权利。</text>
+<line x1="880" y1="568" x2="916" y2="568" stroke="#7C3AED" stroke-width="2.8" marker-end="url(#arr-purple)" />
+<rect x="924.0" y="148.0" width="96.6" height="24.0" rx="12.0" fill="#FEE2E2" /><text x="972.3" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#DC2626" text-anchor="middle">STEP 4 + 异常</text>
+<text x="1030.6" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">收藏室区分展示 &amp; 原帖删除态</text>
+<rect x="928.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="924.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="932.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="950.0" cy="208.0" r="3.5" fill="#DC2626" />
+<text x="962.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 收藏室（正常 vs 已删除）</text>
+<text x="1292.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="932.0" y1="226.0" x2="1306.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<text x="948.0" y="256.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#475569" text-anchor="start">正常态：与「片段」类型清晰区分</text>
+<rect x="949.0" y="272.0" width="346.0" height="178.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="946.0" y="268.0" width="346.0" height="178.0" rx="12" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5" />
+<rect x="960.0" y="282.0" width="43.0" height="22.0" rx="11.0" fill="#EDE9FE" /><text x="981.5" y="297.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#7C3AED" text-anchor="middle">讨论</text>
+<rect x="1013.0" y="282.0" width="95.0" height="22.0" rx="11.0" fill="#F3EDE2" /><text x="1060.5" y="297.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">区别于「片段」</text>
+<text x="960.0" y="328.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start">小林批注：不同地区对庙会的体验差异…</text>
+<text x="960.0" y="356.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">原作者：小苏 · EP.18 · 24:15 [示例]</text>
+<text x="960.0" y="384.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">“我们那边的庙会是反过来，平时没人去…”</text>
+<text x="960.0" y="420.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#7C3AED" text-anchor="start">↗ 回到原讨论上下文</text>
+<text x="948.0" y="482.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#DC2626" text-anchor="start">异常态：原作者（小苏）删除或隐藏讨论后</text>
+<rect x="949.0" y="498.0" width="346.0" height="274.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="946.0" y="494.0" width="346.0" height="274.0" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0" />
+<rect x="960.0" y="508.0" width="114.8" height="22.0" rx="11.0" fill="#FEE2E2" /><text x="1017.4" y="523.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#DC2626" text-anchor="middle">讨论 · 来源已失效</text>
+<rect x="960.0" y="544.0" width="318.0" height="74.0" rx="8" fill="#F3EDE2" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5,3" />
+<g transform="translate(980.0,574.0) scale(0.95)" fill="none" stroke="#DC2626" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M 0 -8 L 8 7 L -8 7 Z" fill="#DC2626" fill-opacity="0.12" />
+  <line x1="0" y1="-2.5" x2="0" y2="2" />
+  <circle cx="0" cy="4.6" r="0.9" fill="#DC2626" stroke="none" />
+</g>
+<text x="998.0" y="578.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626" text-anchor="start">原内容已删除</text>
+<text x="974.0" y="602.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">原讨论已被作者删除或隐藏，不再展示完整原文</text>
+<rect x="960.0" y="632.0" width="318.0" height="66.0" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.1" />
+<text x="972.0" y="654.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#2563EB" text-anchor="start">保留收藏者（小林）的批注（不静默消失）：</text>
+<text x="972.0" y="678.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="600" fill="#1E293B" text-anchor="start">不同地区对庙会的体验差异，补足我之前的观察。</text>
+<text x="960.0" y="730.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#DC2626" text-anchor="start">提供操作：编辑我的批注    |    删除这条收藏</text>
+<rect x="946.0" y="788.0" width="346.0" height="62.0" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.2" />
+<text x="960.0" y="814.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#DC2626" text-anchor="start">M1 审阅硬约束</text>
+<text x="960.0" y="836.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#1E293B" text-anchor="start">原讨论删除或隐藏后停止展示完整原文。</text>
+<rect x="1371.0" y="188.0" width="508.0" height="356.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="184.0" width="508.0" height="356.0" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6" />
+<rect x="1384.0" y="200.0" width="211.5" height="26.0" rx="13.0" fill="#FEE2E2" /><text x="1489.8" y="217.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#DC2626" text-anchor="middle">为什么原帖删除后不能续展原文？</text>
+<text x="1388.0" y="244.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1388.0" dy="0.0">• 隐私与撤回权对等：社区作者拥有撤回和删除自己发言的权利。如果他人收藏后</tspan><tspan x="1388.0" dy="21.5">仍保留完整原文副本，作者的删除权将被架空。</tspan><tspan x="1388.0" dy="21.5"></tspan><tspan x="1388.0" dy="21.5">• 正确处理方式（三件事同时做到）：</tspan><tspan x="1388.0" dy="21.5">  1) 不静默消失：明确告知「原内容已删除」；</tspan><tspan x="1388.0" dy="21.5">  2) 停止展示被删除的完整原文；</tspan><tspan x="1388.0" dy="21.5">  3) 完整保留收藏者自己写的批注与来源失效状态，并提供「删除这条收藏」入</tspan><tspan x="1388.0" dy="21.5">口。</tspan></text>
+<rect x="1371.0" y="568.0" width="508.0" height="400.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="564.0" width="508.0" height="400.0" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" />
+<rect x="1384.0" y="580.0" width="199.5" height="26.0" rx="13.0" fill="#FEF3C7" /><text x="1483.8" y="597.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#D97706" text-anchor="middle">画布映射与 P0 范围 / 假设定性</text>
+<text x="1388.0" y="624.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1388.0" dy="0.0">• 对应画布模块：VP（讨论回流）、CR（数据归属与边界）、</tspan><tspan x="1388.0" dy="21.5">  KR（讨论关联）、RS（收藏讨论属于基础免费功能）。</tspan><tspan x="1388.0" dy="21.5"></tspan><tspan x="1388.0" dy="21.5">• P0 冻结范围（依 phase-1-acceptance.md）：</tspan><tspan x="1388.0" dy="21.5">  「收藏讨论」属于 P0 已确定的产品设计能力。</tspan><tspan x="1388.0" dy="21.5"></tspan><tspan x="1388.0" dy="21.5">• 证据定性（HYPOTHESIS）：</tspan><tspan x="1388.0" dy="21.5">  M2 客户洞察尚无真实行为证据，其实际使用意愿与价值仍是待验证假设，需通</tspan><tspan x="1388.0" dy="21.5">过原型观察「讨论收藏率」。</tspan></text>
+
+<rect x="0" y="1036" width="1920" height="44" fill="#F3EDE2" opacity="0.92" />
+<line x1="0" y1="1036" x2="1920" y2="1036" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="44.0" y="1063.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">设计方案示意（非已上线产品）｜P0 已确定产品设计能力，实际使用意愿和价值仍是待验证的 HYPOTHESIS</text>
+<text x="1876.0" y="1063.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="500" fill="#64748B" text-anchor="end">Echo｜深度内容思考与共鸣社区 · M3 Phase 3</text>
+</svg>

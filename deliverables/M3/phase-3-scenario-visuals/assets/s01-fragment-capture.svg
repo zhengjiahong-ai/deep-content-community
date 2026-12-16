@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+  <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="12" cy="12" r="1.15" fill="#DDD5C7" />
+  </pattern>
+  <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#1E293B" />
+  </marker>
+  <marker id="arr-indigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2563EB" />
+  </marker>
+  <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0D9488" />
+  </marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7C3AED" />
+  </marker>
+  <marker id="arr-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#DC2626" />
+  </marker>
+  <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D97706" />
+  </marker>
+</defs>
+<rect width="1920" height="1080" fill="#FAF7F2" />
+<rect width="1920" height="1080" fill="url(#dotGrid)" />
+<rect x="0" y="0" width="1920" height="106" fill="#F3EDE2" opacity="0.82" />
+<line x1="0" y1="106" x2="1920" y2="106" stroke="#CBD5E1" stroke-width="1.5" />
+<g transform="translate(62.0,54.0) scale(0.780)">
+  <circle cx="0" cy="0" r="29" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2" />
+  <path d="M -7 -13 A 14 14 0 0 0 -7 13" fill="none" stroke="#2563EB" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M -14 -19 A 21 21 0 0 0 -14 19" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+  <circle cx="0" cy="0" r="4.8" fill="#D97706" stroke="#1E293B" stroke-width="1.5" />
+  <path d="M 7 -13 A 14 14 0 0 1 7 13" fill="none" stroke="#0D9488" stroke-width="3.4" stroke-linecap="round" />
+  <path d="M 14 -19 A 21 21 0 0 1 14 19" fill="none" stroke="#0D9488" stroke-width="2.2" stroke-linecap="round" opacity="0.65" />
+</g>
+<rect x="108.0" y="28.0" width="123.0" height="24.0" rx="12.0" fill="#DBEAFE" /><text x="169.5" y="44.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">S1 · PATH A ENTRY</text>
+<text x="245.0" y="46.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#64748B" text-anchor="start">Echo · 客户旅程与关键交互场景视觉化</text>
+<text x="108.0" y="84.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="29" font-weight="700" fill="#1E293B" text-anchor="start">S1 关键交互场景：保存一个播客片段（路径 A 入口）</text>
+<text x="1876.0" y="82.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="end">设计目标：3 步内在内容现场完成保存（HYPOTHESIS，非实测）｜默认私密，不弹分享</text>
+
+<rect x="44.0" y="148.0" width="55.0" height="24.0" rx="12.0" fill="#DBEAFE" /><text x="71.5" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">STEP 1</text>
+<text x="109.0" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">原播客现场点分享</text>
+<rect x="48.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="44.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="52.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="70.0" cy="208.0" r="3.5" fill="#2563EB" />
+<text x="82.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">外部播客 App（完整音频留在原平台）</text>
+<text x="412.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="52.0" y1="226.0" x2="426.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="66.0" y="244.0" width="346.0" height="210.0" rx="12" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<rect x="82.0" y="262.0" width="72.0" height="72.0" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4" />
+<text x="118.0" y="294.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="15" font-weight="700" fill="#D97706" text-anchor="middle">EP.18</text>
+<text x="118.0" y="314.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">示例</text>
+<text x="170.0" y="284.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1E293B" text-anchor="start">日常民俗与当代生活 [示例]</text>
+<text x="170.0" y="308.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">某文化播客 · 单集 52:10</text>
+<text x="170.0" y="330.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="700" fill="#2563EB" text-anchor="start">当前位置：24:15</text>
+<rect x="82.0" y="350.0" width="314.0" height="54.0" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+<text x="94.0" y="372.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="94.0" dy="0.0">“民俗其实是被需要才留下来的” [示例台词]</tspan></text>
+<rect x="82" y="420" width="314" height="6" rx="3" fill="#CBD5E1" />
+<rect x="82" y="420" width="142" height="6" rx="3" fill="#2563EB" />
+<circle cx="224" cy="423" r="6" fill="#2563EB" />
+<text x="82.0" y="442.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="start">24:15</text>
+<text x="396.0" y="442.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">52:10</text>
+<rect x="63.0" y="484.0" width="358.0" height="444.0" rx="18" fill="#E8E0D2" opacity="0.65" />
+<rect x="60.0" y="480.0" width="358.0" height="444.0" rx="18" fill="#FFFFFF" stroke="#1E293B" stroke-width="1.6" />
+<rect x="217.0" y="492" width="44" height="4" rx="2" fill="#CBD5E1" />
+<text x="78.0" y="524.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1E293B" text-anchor="start">系统分享菜单</text>
+<text x="78.0" y="546.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">不离开播客播放界面，直接选择 Echo</text>
+<rect x="78.0" y="572.0" width="66.0" height="66.0" rx="16" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="111.0" y="611.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">微信</text>
+<text x="111.0" y="658.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">微信</text>
+<rect x="160.0" y="572.0" width="66.0" height="66.0" rx="16" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.4" />
+<text x="193.0" y="611.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#2563EB" text-anchor="middle">Echo</text>
+<text x="193.0" y="658.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="700" fill="#2563EB" text-anchor="middle">Echo</text>
+<rect x="242.0" y="572.0" width="66.0" height="66.0" rx="16" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="275.0" y="611.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">备忘录</text>
+<text x="275.0" y="658.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">备忘录</text>
+<rect x="324.0" y="572.0" width="66.0" height="66.0" rx="16" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="357.0" y="611.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="500" fill="#475569" text-anchor="middle">复制</text>
+<text x="357.0" y="658.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">复制链接</text>
+<rect x="78.0" y="686.0" width="322.0" height="108.0" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.3" />
+<text x="92.0" y="712.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">为什么走系统分享入口？</text>
+<text x="92.0" y="734.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="92.0" dy="0.0">U05 反映「切去备忘录灵感就断了」，U07 反映「截图</tspan><tspan x="92.0" dy="17.5">省事但丢出处」。系统分享尝试在内容现场带入单集与</tspan><tspan x="92.0" dy="17.5">时间点参数。</tspan></text>
+<rect x="78.0" y="814.0" width="322.0" height="86.0" rx="10" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1" />
+<text x="92.0" y="838.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#1E293B" text-anchor="start">前置说明（CH 渠道通路）</text>
+<text x="92.0" y="858.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.8" font-weight="400" fill="#475569" text-anchor="start"><tspan x="92.0" dy="0.0">支持已装 App 分享、浏览器插件或直接粘贴链接；无账</tspan><tspan x="92.0" dy="16.5">号时允许先本地保存，不阻断。</tspan></text>
+<line x1="440" y1="568" x2="476" y2="568" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arr-indigo)" />
+<rect x="484.0" y="148.0" width="71.1" height="24.0" rx="12.0" fill="#DBEAFE" /><text x="519.6" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">STEP 2–3</text>
+<text x="565.1" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">弹出收藏卡 · 写一句即存</text>
+<rect x="488.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="484.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="492.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="510.0" cy="208.0" r="3.5" fill="#2563EB" />
+<text x="522.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 轻量收藏卡</text>
+<text x="852.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="492.0" y1="226.0" x2="866.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="506.0" y="244.0" width="346.0" height="152.0" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.4" />
+<rect x="520.0" y="258.0" width="135.0" height="22.0" rx="11.0" fill="#2563EB" /><text x="587.5" y="273.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">已自动带入出处与链接</text>
+<text x="520.0" y="302.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14.5" font-weight="700" fill="#1E293B" text-anchor="start">EP.18 日常民俗与当代生活 [示例]</text>
+<text x="520.0" y="326.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#2563EB" text-anchor="start">时间点：24:15   |   原链接已关联</text>
+<rect x="520.0" y="348.0" width="66.0" height="26.0" rx="13.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" /><text x="553.0" y="365.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">补时间点</text>
+<rect x="596.0" y="348.0" width="54.5" height="26.0" rx="13.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" /><text x="623.2" y="365.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">换封面</text>
+<text x="840.0" y="366.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11" font-weight="400" fill="#64748B" text-anchor="end">次要操作不展开成表单</text>
+<text x="508.0" y="418.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">写点什么（可选，光标默认停留此处）</text>
+<rect x="506.0" y="430.0" width="346.0" height="148.0" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8" />
+<text x="522.0" y="460.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="500" fill="#1E293B" text-anchor="start"><tspan x="522.0" dy="0.0">庙会不是传统，是有人还需要它。</tspan></text>
+<line x1="762" y1="444" x2="762" y2="464" stroke="#2563EB" stroke-width="2" />
+<text x="522.0" y="556.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">可直接跳过随记；不强制选分类、不强制打标签</text>
+<rect x="506.0" y="600.0" width="346.0" height="62.0" rx="10" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<g transform="translate(530.0,631.0) scale(1.05)" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="-6" y="-1" width="12" height="9" rx="2" fill="#2563EB" fill-opacity="0.12" />
+  <path d="M -3.5 -1 V -4.5 A 3.5 3.5 0 0 1 3.5 -4.5 V -1" />
+</g>
+<text x="552.0" y="628.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#1E293B" text-anchor="start">可见范围：仅自己可见（默认私密）</text>
+<text x="552.0" y="648.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="start">保存默认私密，不默认勾选「同步到社区」</text>
+<rect x="509.0" y="690.0" width="346.0" height="52.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="506.0" y="686.0" width="346.0" height="52.0" rx="12" fill="#2563EB" stroke="#2563EB" stroke-width="1.5" />
+<text x="679.0" y="718.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">保存到个人收藏室</text>
+<rect x="506.0" y="758.0" width="346.0" height="108.0" rx="10" fill="#F3EDE2" stroke="#E2E8F0" stroke-width="1" />
+<text x="679.0" y="800.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="middle">系统输入法区域（地铁通勤单手可点）</text>
+<text x="679.0" y="824.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB" text-anchor="middle">目标：在地铁进站前 3 步内完成（HYPOTHESIS）</text>
+<line x1="880" y1="568" x2="916" y2="568" stroke="#2563EB" stroke-width="2.8" marker-end="url(#arr-indigo)" />
+<rect x="924.0" y="148.0" width="46.9" height="24.0" rx="12.0" fill="#DBEAFE" /><text x="947.4" y="164.3" font-family="Noto Sans Mono CJK SC, monospace" font-size="12" font-weight="600" fill="#2563EB" text-anchor="middle">DONE</text>
+<text x="980.9" y="165.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E293B" text-anchor="start">轻提示完成 · 不弹分享</text>
+<rect x="928.0" y="189.0" width="390.0" height="780.0" rx="24" fill="#E8E0D2" opacity="0.7" />
+<rect x="924.0" y="184.0" width="390.0" height="780.0" rx="24" fill="#FFFFFF" stroke="#1E293B" stroke-width="2" />
+<rect x="932.0" y="192.0" width="374.0" height="32" rx="14" fill="#F3EDE2" />
+<circle cx="950.0" cy="208.0" r="3.5" fill="#2563EB" />
+<text x="962.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">Echo · 个人收藏室</text>
+<text x="1292.0" y="213.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">08:24</text>
+<line x1="932.0" y1="226.0" x2="1306.0" y2="226.0" stroke="#E2E8F0" stroke-width="1" />
+
+<rect x="946.0" y="244.0" width="346.0" height="58.0" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.5" />
+<text x="964.0" y="270.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D9488" text-anchor="start">✓ 已保存至个人收藏室（仅自己可见）</text>
+<text x="964.0" y="290.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="400" fill="#475569" text-anchor="start">可返回播客继续收听</text>
+<rect x="949.0" y="330.0" width="346.0" height="214.0" rx="12" fill="#E8E0D2" opacity="0.65" />
+<rect x="946.0" y="326.0" width="346.0" height="214.0" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.4" />
+<rect x="960.0" y="342.0" width="91.8" height="22.0" rx="11.0" fill="#DBEAFE" /><text x="1005.9" y="357.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#2563EB" text-anchor="middle">片段 · 仅自己</text>
+<text x="1278.0" y="358.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.5" font-weight="400" fill="#64748B" text-anchor="end">刚刚 · 24:15</text>
+<text x="960.0" y="390.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="15" font-weight="700" fill="#1E293B" text-anchor="start">庙会不是传统，是有人还需要它。</text>
+<rect x="960.0" y="410.0" width="318.0" height="66.0" rx="8" fill="#F3EDE2" stroke="#E2E8F0" stroke-width="1" />
+<text x="972.0" y="434.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#475569" text-anchor="start">出处：EP.18 日常民俗与当代生活 [示例]</text>
+<text x="972.0" y="458.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="11.8" font-weight="400" fill="#2563EB" text-anchor="start">原链接已存 · 锚点 24:15</text>
+<text x="960.0" y="510.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#64748B" text-anchor="start">仅保存即完成个人价值闭环</text>
+<rect x="946.0" y="564.0" width="346.0" height="152.0" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="6,4" />
+<text x="962.0" y="592.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#DC2626" text-anchor="start">× 严禁出现的打扰弹窗</text>
+<text x="962.0" y="616.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="962.0" dy="0.0">• 不弹「要不要顺便分享到社区？」</tspan><tspan x="962.0" dy="21.0">• 不弹「先注册账号才能保存」</tspan><tspan x="962.0" dy="21.0">• 不要求先选文件夹或打满标签</tspan><tspan x="962.0" dy="21.0">分享入口靠后收纳于详情页（S4）</tspan></text>
+<rect x="946.0" y="738.0" width="346.0" height="108.0" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3" />
+<text x="962.0" y="766.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="700" fill="#D97706" text-anchor="start">无账号用户处理（对应购买阶段）</text>
+<text x="962.0" y="790.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start"><tspan x="962.0" dy="0.0">未登录时先完成本地保存，随后轻提示「创建账号以跨设备</tspan><tspan x="962.0" dy="18.0">同步」，对应指标「保存后账号创建率」。</tspan></text>
+<rect x="1371.0" y="188.0" width="508.0" height="250.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="184.0" width="508.0" height="250.0" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6" />
+<rect x="1384.0" y="200.0" width="188.2" height="26.0" rx="13.0" fill="#FEE2E2" /><text x="1478.1" y="217.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#DC2626" text-anchor="middle">降级态 A · 拿不到时间点参数</text>
+<rect x="1388.0" y="242.0" width="468.0" height="114.0" rx="10" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="1404.0" y="268.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="14" font-weight="700" fill="#1E293B" text-anchor="start">EP.18 日常民俗与当代生活 [示例]</text>
+<rect x="1404.0" y="282.0" width="189.1" height="24.0" rx="12.0" fill="#FEE2E2" /><text x="1498.5" y="298.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#DC2626" text-anchor="middle">时间点：待补（可手工填 24:15）</text>
+<text x="1404.0" y="334.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="400" fill="#475569" text-anchor="start">原链接已保留 · 不填写时间点保存照样成立</text>
+<text x="1388.0" y="378.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="1388.0" dy="0.0">原因：第三方播客 App 是否传递时间点参数需逐平台实测，系统不假装精确定位。</tspan></text>
+<rect x="1371.0" y="460.0" width="508.0" height="224.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="456.0" width="508.0" height="224.0" rx="14" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.6" />
+<rect x="1384.0" y="472.0" width="188.2" height="26.0" rx="13.0" fill="#FEE2E2" /><text x="1478.1" y="489.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#DC2626" text-anchor="middle">降级态 B · 拿不到任何元数据</text>
+<rect x="1388.0" y="514.0" width="468.0" height="96.0" rx="10" fill="#F3EDE2" stroke="#CBD5E1" stroke-width="1.2" />
+<rect x="1404.0" y="530.0" width="181.0" height="24.0" rx="12.0" fill="#FEE2E2" /><text x="1494.5" y="546.1" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#DC2626" text-anchor="middle">出处：未记录（可稍后补链接）</text>
+<text x="1404.0" y="582.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#1E293B" text-anchor="start">允许仅保存一段随记文字，不因解析失败阻断灵感</text>
+<text x="1388.0" y="634.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="1388.0" dy="0.0">支持随时回到记录详情页补充标题、作品归属或外部来源链接。</tspan></text>
+<rect x="1371.0" y="706.0" width="508.0" height="262.0" rx="14" fill="#E8E0D2" opacity="0.65" />
+<rect x="1368.0" y="702.0" width="508.0" height="262.0" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="1.6" />
+<rect x="1384.0" y="718.0" width="136.5" height="26.0" rx="13.0" fill="#FEF3C7" /><text x="1452.2" y="735.5" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#D97706" text-anchor="middle">画布映射与假设边界</text>
+<text x="1388.0" y="764.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.8" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1388.0" dy="0.0">• 对应模块：CH（分享入口）、VP（片段+出处+随记）、KA（解析定位）、KR（来</tspan><tspan x="1388.0" dy="20.0">源信息）。</tspan><tspan x="1388.0" dy="20.0"></tspan><tspan x="1388.0" dy="20.0">• 真实访谈线索：U05（切工具灵感断）、U07（截图丢出处）。</tspan><tspan x="1388.0" dy="20.0"></tspan><tspan x="1388.0" dy="20.0">• 待验证假设（HYPOTHESIS）：</tspan><tspan x="1388.0" dy="20.0">  1) 「3 步内完成」是设计目标，需原型任务实测；</tspan><tspan x="1388.0" dy="20.0">  2) 各播客平台分享参数覆盖率待逐一测试。</tspan></text>
+
+<rect x="0" y="1036" width="1920" height="44" fill="#F3EDE2" opacity="0.92" />
+<line x1="0" y1="1036" x2="1920" y2="1036" stroke="#CBD5E1" stroke-width="1.2" />
+<text x="44.0" y="1063.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#64748B" text-anchor="start">设计方案示意（非已上线产品）｜示例：小林（合成）、EP.18、24:15、「民俗其实是被需要才留下来的」均为情景示例</text>
+<text x="1876.0" y="1063.0" font-family="Noto Sans Mono CJK SC, monospace" font-size="12.5" font-weight="500" fill="#64748B" text-anchor="end">Echo｜深度内容思考与共鸣社区 · M3 Phase 3</text>
+</svg>
