@@ -2,7 +2,7 @@
 
 > 项目仓库：zhengjiahong-ai/deep-content-community  
 > 项目负责人：M1  
-> 当前任务：Phase 2 商业模式构建与视觉化表达（Phase 1 已验收）  
+> 当前任务：Phase 4 总报告整合与交叉审查（Phase 1–3 已验收）  
 > 官方提交期限：2026-12-28 20:00（北京时间）  
 > 内部推进：按交付物和阶段验收推进，不设成员内部硬截止。
 
@@ -21,7 +21,8 @@
 ## 2. 当前阶段任务
 
 - [阶段一验收与冻结记录](deliverables/M1/phase-1-ideation/phase-1-acceptance.md)（2026-12-08，PASS）
-- [九模块商业模式画布 v0.1](deliverables/M1/phase-2-business-model/business-model-canvas.md) / [商业模式说明 v0.1](deliverables/M1/phase-2-business-model/business-model-explanation.md)：M1 工作稿，供 M2 客户侧复核、M3 视觉化及 M4 市场潜力估算并行使用。
+- [九模块商业模式画布 v1.0](deliverables/M1/phase-2-business-model/business-model-canvas.md) / [商业模式说明 v1.0](deliverables/M1/phase-2-business-model/business-model-explanation.md)；[阶段二视频](https://www.bilibili.com/video/BV1EnyNzgEHW/)已验收。
+- [阶段三验收与阶段四交接](deliverables/M1/phase-3-team-story/phase-3-acceptance.md)。
 
 六项交付：
 1. 客户洞察：两个典型客户群体及两张移情图；
