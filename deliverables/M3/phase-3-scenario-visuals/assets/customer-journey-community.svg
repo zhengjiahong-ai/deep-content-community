@@ -148,11 +148,11 @@
 <rect x="197" y="725" width="238" height="182" fill="#F0FDFA" />
 <text x="210.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="210.0" dy="0.0">链接自带作品与片段上下文预览，直</tspan><tspan x="210.0" dy="20.0">接传达讨论焦点，不必先装 App</tspan></text>
 <rect x="437" y="725" width="238" height="182" fill="#F0FDFA" />
-<text x="450.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">按作品/章节/时间点组织讨论；0 条</tspan><tspan x="450.0" dy="20.0">显示「暂无公开讨论」，1—2 条正常</tspan><tspan x="450.0" dy="20.0">展示已有内容，不展示私人收藏数</tspan></text>
+<text x="450.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="450.0" dy="0.0">按整期节目或片段时间点组织讨论；</tspan><tspan x="450.0" dy="20.0">0 条显示「暂无公开讨论」，1—2 条</tspan><tspan x="450.0" dy="20.0">正常展示已有内容，不展示私人收藏</tspan><tspan x="450.0" dy="20.0">数</tspan></text>
 <rect x="677" y="725" width="238" height="182" fill="#F0FDFA" />
 <text x="690.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="690.0" dy="0.0">浏览不设账号门槛，首屏不做「注册</tspan><tspan x="690.0" dy="20.0">解锁更多」漏斗；基础回复与收藏均</tspan><tspan x="690.0" dy="20.0">不收费</tspan></text>
 <rect x="917" y="725" width="238" height="182" fill="#F0FDFA" />
-<text x="930.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">每条讨论绑定片段锚点与上下文；真</tspan><tspan x="930.0" dy="20.0">实回复触发通知；允许只看不发，也</tspan><tspan x="930.0" dy="20.0">允许先收藏不发言</tspan></text>
+<text x="930.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="930.0" dy="0.0">可讨论整期节目或具体片段；片段讨</tspan><tspan x="930.0" dy="20.0">论保留时间点；回复有通知，也可只</tspan><tspan x="930.0" dy="20.0">看或收藏</tspan></text>
 <rect x="1157" y="725" width="238" height="182" fill="#F0FDFA" />
 <text x="1170.0" y="752.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13" font-weight="400" fill="#1E293B" text-anchor="start"><tspan x="1170.0" dy="0.0">举报置于一级菜单并通过站内通知反</tspan><tspan x="1170.0" dy="20.0">馈；删除后他人收藏室停止展示原文</tspan><tspan x="1170.0" dy="20.0">，仅留批注与失效态</tspan></text>
 <rect x="1397" y="725" width="238" height="182" fill="#F0FDFA" />

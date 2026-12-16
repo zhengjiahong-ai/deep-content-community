@@ -61,7 +61,7 @@
 <rect x="65" y="243" width="232" height="38" rx="11" fill="#DBEAFE" />
 <rect x="65" y="268" width="232" height="13" fill="#DBEAFE" />
 <text x="78.0" y="268.0" font-family="Noto Serif CJK SC, Georgia, serif" font-size="16" font-weight="700" fill="#2563EB" text-anchor="start">01  认知</text>
-<text x="78.0" y="304.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start"><tspan x="78.0" dy="0.0">听播客/读长文时产生想法</tspan></text>
+<text x="78.0" y="304.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#1E293B" text-anchor="start"><tspan x="78.0" dy="0.0">听中文播客时产生想法</tspan></text>
 <text x="78.0" y="350.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start"><tspan x="78.0" dy="0.0">原平台系统分享菜单</tspan><tspan x="78.0" dy="18.5">或粘贴链接入口</tspan></text>
 <line x1="78" y1="416" x2="284" y2="416" stroke="#E2E8F0" stroke-width="1" />
 <text x="78.0" y="440.0" font-family="Noto Sans CJK SC, system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B" text-anchor="start">不离开原播放现场</text>
